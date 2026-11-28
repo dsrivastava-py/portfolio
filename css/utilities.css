@@ -1,8 +1,7 @@
 /* ============================================================
-   utilities.css — Cross-cutting helpers: toast notification,
+   utilities.css - Cross-cutting helpers: toast notification,
    reveal-on-scroll animation, and all responsive breakpoints.
    Loaded last so its media queries win the cascade.
-   Extracted verbatim from index.html.
    ============================================================ */
 
 /* ============ TOAST ============ */
@@ -16,8 +15,10 @@
 #toast.show { opacity: 1; transform: translateY(0); }
 
 /* ============ REVEAL ON SCROLL ============ */
-.reveal-on-scroll { opacity: 0; transform: translateY(24px); transition: opacity 700ms ease, transform 700ms cubic-bezier(0.2,0.8,0.2,1); }
+.reveal-on-scroll { opacity: 0; transform: translateY(24px); transition: opacity 700ms ease, transform 700ms cubic-bezier(0.2,0.8,0.2,1); transition-delay: calc(var(--i, 0) * 90ms); }
 .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+/* Without JS nothing would ever reveal, so show content. */
+.no-js .reveal-on-scroll { opacity: 1; transform: none; }
 
 /* ============ RESPONSIVE ============ */
 @media (max-width: 900px) {
@@ -29,7 +30,8 @@
   .stat-strip { grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .projects-grid { grid-template-columns: 1fr; }
-  .module-grid { grid-template-columns: 1fr; }
+  .lead-grid { grid-template-columns: 1fr; }
+  .achv-layout { grid-template-columns: 1fr; }
   .edu-grid { grid-template-columns: 1fr; }
   section { padding: 70px 20px; }
   .hero { padding: 100px 20px 60px; }
@@ -47,7 +49,7 @@
   .header-actions .theme-toggle { display: flex; }
   .hero h1 { font-size: 44px; }
   .cf-row { flex-direction: column; }
-  /* blur(60px) is costly on mobile GPUs — shrink dots + blur radius */
+  /* blur(60px) is costly on mobile GPUs - shrink dots + blur radius */
   .float-dot { filter: blur(42px); }
   .float-dot.d1 { width: 240px; height: 240px; }
   .float-dot.d2 { width: 210px; height: 210px; }
@@ -59,6 +61,8 @@
     animation-duration: 0.001ms !important; animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important; scroll-behavior: auto !important;
   }
-  .marquee-track, .float-dot, .avail-dot { animation: none !important; }
+  .marquee-track, .float-dot, .avail-dot, .tw-caret { animation: none !important; }
+  .glow-card::after { display: none; }
+  .magnetic { transform: none !important; }
   .reveal-on-scroll { opacity: 1 !important; transform: none !important; }
 }

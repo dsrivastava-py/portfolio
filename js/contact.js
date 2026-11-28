@@ -1,8 +1,8 @@
 /* ============================================================
-   contact.js — Contact form submit handler.
+   contact.js - Contact form submit handler.
    POSTs to the Vercel serverless function /api/contact, which
    emails Devansh (Resend). If the API is unreachable or not yet
-   configured, it falls back to opening LinkedIn — so the form is
+   configured, it falls back to opening LinkedIn - so the form is
    never a dead end. Depends on global showToast() from ui.js.
    ============================================================ */
 (function contactForm() {
@@ -29,11 +29,11 @@
         body: JSON.stringify({ name, email, message })
       });
       if (!res.ok) throw new Error('bad-status');
-      showToast('Message sent ✓ — I’ll get back to you');
+      showToast('Message sent ✓ - I’ll get back to you');
       form.reset();
     } catch (err) {
       // graceful fallback → LinkedIn (per spec) so the visitor is never stuck
-      showToast('Server unavailable — opening LinkedIn');
+      showToast('Server unavailable - opening LinkedIn');
       window.open(LINKEDIN, '_blank', 'noopener');
     } finally {
       submit.disabled = false;

@@ -1,5 +1,5 @@
 /* ============================================================
-   tokens.css — Design tokens & the three theme palettes
+   tokens.css - Design tokens & the three theme palettes
    (Console / Whitepaper / Terminal).
    Loaded first so every later stylesheet can consume these
    CSS custom properties. Extracted verbatim from index.html.
@@ -46,7 +46,7 @@
   --accent-5: #7c2d12;
   --glow-1: rgba(180,83,9,0.14);
   --glow-2: rgba(14,116,144,0.12);
-  /* warm, soft shadows tuned for a cream bg — not the muddy pure-black of the dark themes */
+  /* warm, soft shadows tuned for a cream bg - not the muddy pure-black of the dark themes */
   --shadow-1: 0 8px 24px rgba(90,70,40,0.16);
   --shadow-2: 0 24px 70px rgba(90,70,40,0.22);
   --scanline: transparent;
@@ -69,6 +69,6 @@
   --glow-2: rgba(78,255,150,0.12);
   --shadow-1: 0 8px 24px rgba(0,0,0,0.55);
   --shadow-2: 0 24px 80px rgba(0,0,0,0.7);
-  /* CRT scanline overlay — the signature that makes Terminal a *theme*, not a recolor */
+  /* CRT scanline overlay - the signature that makes Terminal a *theme*, not a recolor */
   --scanline: repeating-linear-gradient(0deg, rgba(78,255,150,0.05) 0px, rgba(78,255,150,0.05) 1px, transparent 1px, transparent 3px);
 }

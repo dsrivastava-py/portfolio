@@ -1,7 +1,7 @@
 /* ============================================================
-   ui.js — Page chrome behaviours: scroll-progress bar, mobile
+   ui.js - Page chrome behaviours: scroll-progress bar, mobile
    nav toggle, IntersectionObserver reveal-on-scroll, the toast
-   helper (showToast — used by contact.js), and anchor smooth-scroll.
+   helper (showToast - used by contact.js), and anchor smooth-scroll.
    Load BEFORE contact.js, which depends on the global showToast().
    Extracted verbatim from index.html.
    ============================================================ */
@@ -29,7 +29,7 @@ function recalcDocH() { docH = document.documentElement.scrollHeight - window.in
 window.addEventListener('resize', recalcDocH, { passive: true });
 window.addEventListener('load', recalcDocH);
 
-/* ============ whenVisible — defer below-the-fold module init ============
+/* ============ whenVisible - defer below-the-fold module init ============
    Runs cb the first time el nears the viewport; falls back to immediate. */
 window.whenVisible = function (el, cb, opts) {
   if (!el) return;
