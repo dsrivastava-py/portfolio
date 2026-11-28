@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /docs/
 
-Sitemap: https://devanshsrivastava.vercel.app/sitemap.xml
+Sitemap: https://dsrivastava.in/sitemap.xml
