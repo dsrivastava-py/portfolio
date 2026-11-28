@@ -24,7 +24,8 @@
     if (!sdkPromise) {
       sdkPromise = new Promise((resolve, reject) => {
         const s = document.createElement('script');
-        s.src = ejs.sdkUrl || 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
+        s.src = ejs.sdkUrl || 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js';
+        if (ejs.sdkIntegrity) { s.integrity = ejs.sdkIntegrity; s.crossOrigin = 'anonymous'; }
         s.async = true;
         s.onload = () => (window.emailjs ? resolve(window.emailjs) : reject(new Error('sdk-missing')));
         s.onerror = () => reject(new Error('sdk-load'));
@@ -64,7 +65,12 @@
     const message = form.message.value.trim();
     const trap = form.website ? form.website.value.trim() : '';
 
-    if (trap) { form.reset(); return; }  // bots fill the honeypot; pretend success
+    if (trap) {
+      // Autofill can fill the hidden field for a real person, so never reset the form or
+      // drop the message. Nothing is sent; point to the direct routes instead.
+      showFallback('This message was not sent because a hidden field was filled in (browser autofill can do that). Your text is still in the form.');
+      return;
+    }
     if (!name || !email || !message) { toast('Fill in name, email and message'); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { toast('That email looks off'); return; }
     if (message.length > 4000) { toast('That message is a bit long. Keep it under 4000 characters'); return; }

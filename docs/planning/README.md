@@ -1,6 +1,6 @@
 # Planning artefacts
 
-Working documents from the original build and the rebuild. They are history, not part of the site.
+Working documents from the original build and the rebuild. They are history, kept in git but excluded from the deploy by `.vercelignore`.
 
 - `master_prompt.md`, `GOD_LEVEL_ANALYSIS_REPORT.md`: the original brief and analysis.
 - `ans.txt`: the owner's answers to the open questions (repo URLs, availability, certificate links).

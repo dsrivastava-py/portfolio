@@ -18,6 +18,18 @@
   const T = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; n.textContent = text; return n; };
 
   let current = null, opener = null, sim = null, closing = false;
+  const inerted = [];
+
+  function setBackgroundInert(on) {
+    if (on) {
+      [].forEach.call(document.body.children, n => {
+        if (n === modal || n.tagName === 'SCRIPT' || n.id === 'toast' || n.inert) return;
+        n.inert = true; inerted.push(n);
+      });
+    } else {
+      inerted.splice(0).forEach(n => { n.inert = false; });
+    }
+  }
 
   function block(title, child) {
     const b = E('section', 'cs-block');
@@ -102,6 +114,7 @@
     modal.setAttribute('aria-hidden', 'false');
     panel.setAttribute('aria-labelledby', 'cs-title');
     document.documentElement.classList.add('cs-lock');
+    setBackgroundInert(true);
     requestAnimationFrame(() => modal.classList.add('show'));
     closeBtn.focus({ preventScroll: true });
   }
@@ -115,6 +128,7 @@
       modal.classList.remove('open');
       modal.setAttribute('aria-hidden', 'true');
       document.documentElement.classList.remove('cs-lock');
+      setBackgroundInert(false);
       content.innerHTML = '';
       current = null; closing = false;
       if (opener && opener.focus) { try { opener.focus({ preventScroll: true }); } catch (e) {} }
@@ -125,7 +139,11 @@
     if (!fromHash && /^#case-/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search + '#work');
   }
 
-  function go(slug) { history.replaceState(null, '', '#case-' + slug); open(slug); }
+  function go(slug) {
+    history.replaceState(null, '', '#case-' + slug);
+    open(slug);
+    closeBtn.focus({ preventScroll: true });
+  }
 
   function fromHash() {
     const m = /^#case-([a-z]+)$/.exec(location.hash);

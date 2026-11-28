@@ -2,10 +2,12 @@
 
 Static files served alongside the site.
 
-## resume.pdf
+## Resume PDF
 
-The site no longer links this file. The resume buttons open `resume.html` (print to PDF). This PDF is older
-than the current resume. Replace it with your latest PDF if you want a direct download, then link it.
+There is no resume PDF here on purpose. The resume buttons open `resume.html` (print to PDF). To offer a direct
+download, drop your latest PDF as `assets/resume-latest.pdf` and link it from `index.html`. PDFs are served with
+`must-revalidate`, so replacing the file is picked up without renaming. The old PDF is kept in
+`docs/planning/resume-old.pdf` and is not deployed.
 
 ## Project diagrams (generated, swappable)
 

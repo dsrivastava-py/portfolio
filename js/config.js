@@ -10,7 +10,8 @@ window.SITE_CONFIG = {
     publicKey: 'YOUR_EMAILJS_PUBLIC_KEY',
     serviceId: 'YOUR_SERVICE_ID',
     templateId: 'YOUR_TEMPLATE_ID',
-    sdkUrl: 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js'
+    sdkUrl: 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js',
+    sdkIntegrity: 'sha384-SALc35EccAf6RzGw4iNsyj7kTPr33K7RoGzYu+7heZhT8s0GZouafRiCg1qy44AS'  // must match sdkUrl; recompute if you change the version
   },
   email: 'devansh.kmc@gmail.com',
   linkedin: 'https://linkedin.com/in/connectwithdevansh',

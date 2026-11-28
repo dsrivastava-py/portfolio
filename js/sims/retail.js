@@ -67,7 +67,7 @@
       K.segmented('Seasonality', [{ value: 1, label: 'On' }, { value: 0, label: 'Off' }], 1, v => { useSeason = !!v; draw(); }),
       K.segmented('Show what happened', [{ value: 1, label: 'Yes' }, { value: 0, label: 'No' }], 1, v => { reveal = !!v; draw(); })
     ]));
-    host.appendChild(K.note('With one year of history the band is too confident, because the model has seen each month only once and mistakes noise for season. Give it three years and the miss shrinks. The repo fits on all its data and never tests on a held-out stretch, so it cannot tell you this. That is the first thing I would add.'));
+    host.appendChild(K.note('With one year of history the band is too confident, because the model has seen each month only once and mistakes noise for season. With more years each month is seen several times, so the band tends to be a more honest width, but the miss itself depends on the trend and season settings, so try them. The repo fits on all its data and never tests on a held-out stretch, so it cannot tell you this. That is the first thing I would add.'));
     draw();
     const off = K.onTheme(draw);
     return { destroy() { cv.destroy(); off(); } };

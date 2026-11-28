@@ -31,7 +31,7 @@ js/
   sims/<slug>.js      One simulation per case study
   easter.js           Console greeting and Konami code
 assets/               Resume, certificates, diagrams, screenshots, favicon, OG image
-docs/planning/        Old briefs and conversations (not part of the site, noindexed)
+docs/planning/        Old briefs, conversations and the old resume PDF (kept in git, not deployed)
 docs/design-references/  The two reference sites the visual style came from
 ```
 
@@ -39,7 +39,7 @@ Load order matters: scripts are plain globals. `ui.js` and `config.js` before `c
 
 ## Editing
 
-- **Page copy:** edit `index.html` directly. Search for `TODO(user)` to find things only the owner can confirm.
+- **Page copy:** edit `index.html` directly. Open questions for the owner are in `docs/OWNER-TODO.md`.
 - **A case study:** edit its object in `js/cases.js`. The simulation is `js/sims/<slug>.js`.
 - **Add a project:** add an object to `window.CASES` and its slug to `window.CASE_ORDER`, add `js/sims/<slug>.js` and its `<script>` tag, then add a card in the Work section with a `data-case="<slug>"` button.
 - Open any case study from a link with `#case-<slug>`, for example `#case-debt`.
@@ -71,8 +71,8 @@ The form sends mail straight from the browser through [EmailJS](https://www.emai
 
 ## Resume
 
-`resume.html` is the current resume. Open it and press **Print / Save as PDF**. The header icon links to it. `assets/resume.pdf` is an older file and is not linked. Replace it with your latest PDF if you want a direct download. The phone number is deliberately not on the page.
+`resume.html` is the current resume. Open it and press **Print / Save as PDF**. The header icon links to it. The old PDF is in `docs/planning/resume-old.pdf` and is not deployed. For a direct download, drop your latest PDF as `assets/resume-latest.pdf` and link it. The phone number is deliberately not on the page.
 
 ## Deploy
 
-Import the repo into Vercel (framework preset **Other**, no build command). Turn on Web Analytics in the project if you want the page-view counts. `docs/` is disallowed in `robots.txt` and served with `noindex`.
+Import the repo into Vercel (framework preset **Other**, no build command). Turn on Web Analytics in the project if you want the page-view counts. `docs/` and `.agents/` are excluded from the deploy by `.vercelignore`, so planning files are kept in git but not served.
