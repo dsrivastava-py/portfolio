@@ -1,0 +1,57 @@
+/* ============================================================
+   base.css — Global reset, <body> defaults, and the three
+   font-family helper classes (Fraunces display / JetBrains Mono).
+   Extracted verbatim from index.html.
+   ============================================================ */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  margin: 0;
+  overflow-x: hidden;
+  transition: background 250ms ease, color 250ms ease;
+  -webkit-font-smoothing: antialiased;
+}
+/* Richer theme transition: also eases SVG fill/stroke and box-shadow so graphics
+   and elevations glide during a switch instead of snapping. */
+body.theme-anim * {
+  transition: background-color 260ms ease, color 260ms ease, border-color 260ms ease,
+              fill 260ms ease, stroke 260ms ease, box-shadow 260ms ease !important;
+}
+
+/* ============ CRT SCANLINE OVERLAY (Terminal theme only) ============
+   --scanline is `transparent` on Console/Whitepaper, a repeating gradient on Terminal. */
+body::after {
+  content: ''; position: fixed; inset: 0; z-index: 90; pointer-events: none;
+  background: var(--scanline); mix-blend-mode: overlay; opacity: 0.7;
+}
+
+/* ============ THEMED SCROLLBAR + SELECTION ============ */
+::selection { background: color-mix(in srgb, var(--accent) 32%, transparent); color: var(--fg); }
+html { scrollbar-color: var(--border-strong) transparent; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--bg-elev); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border: 3px solid var(--bg-elev); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+.font-display { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 144; letter-spacing: -0.02em; }
+.font-mono { font-family: 'JetBrains Mono', monospace; }
+.font-display em { font-style: italic; color: var(--accent); font-variation-settings: 'opsz' 144, 'SOFT' 100; }
+
+/* ============ INLINE SVG ICONS ============ */
+.icon {
+  width: 1em; height: 1em; display: inline-block; vertical-align: -0.125em;
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round;
+  stroke-linejoin: round; flex-shrink: 0;
+}
+
+/* ============ SKIP LINK (a11y) ============ */
+.skip-link {
+  position: fixed; top: 0; left: 0; z-index: 400; transform: translateY(-120%);
+  background: var(--accent); color: var(--bg); font-family: 'JetBrains Mono', monospace;
+  font-size: 13px; font-weight: 600; padding: 12px 18px; text-decoration: none;
+  border-radius: 0 0 8px 0; transition: transform 160ms ease;
+}
+.skip-link:focus { transform: translateY(0); outline: none; }

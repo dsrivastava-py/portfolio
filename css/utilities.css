@@ -1,0 +1,64 @@
+/* ============================================================
+   utilities.css — Cross-cutting helpers: toast notification,
+   reveal-on-scroll animation, and all responsive breakpoints.
+   Loaded last so its media queries win the cascade.
+   Extracted verbatim from index.html.
+   ============================================================ */
+
+/* ============ TOAST ============ */
+#toast {
+  position: fixed; bottom: 24px; right: 24px; z-index: 200;
+  background: var(--bg-card); border: 1px solid var(--border-strong); border-left: 3px solid var(--accent);
+  padding: 14px 20px; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  color: var(--fg); opacity: 0; transform: translateY(20px); pointer-events: none;
+  transition: all 320ms var(--spring); box-shadow: var(--shadow-1);
+}
+#toast.show { opacity: 1; transform: translateY(0); }
+
+/* ============ REVEAL ON SCROLL ============ */
+.reveal-on-scroll { opacity: 0; transform: translateY(24px); transition: opacity 700ms ease, transform 700ms cubic-bezier(0.2,0.8,0.2,1); }
+.reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .header-actions .btn-ghost { display: none; }
+  .menu-btn { display: flex; align-items: center; justify-content: center; }
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-viz { max-width: 380px; margin: 0 auto; }
+  .stat-strip { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .module-grid { grid-template-columns: 1fr; }
+  .edu-grid { grid-template-columns: 1fr; }
+  section { padding: 70px 20px; }
+  .hero { padding: 100px 20px 60px; }
+}
+@media (max-width: 900px) {
+  /* featured project card stacks like a regular card */
+  .project-card.featured { flex-direction: column; gap: 0; }
+  .project-card.featured .project-media { margin: -28px -28px 20px; width: auto; min-width: 0; border-radius: 14px 14px 0 0; border-right: none; border-bottom: 1px solid var(--border); }
+  .project-card.featured .project-media img { height: auto; }
+  .cs-content { padding: 24px 20px; }
+}
+@media (max-width: 560px) {
+  .stat-strip { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .header-actions .icon-link { display: none; }
+  .header-actions .theme-toggle { display: flex; }
+  .hero h1 { font-size: 44px; }
+  .cf-row { flex-direction: column; }
+  /* blur(60px) is costly on mobile GPUs — shrink dots + blur radius */
+  .float-dot { filter: blur(42px); }
+  .float-dot.d1 { width: 240px; height: 240px; }
+  .float-dot.d2 { width: 210px; height: 210px; }
+}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important; scroll-behavior: auto !important;
+  }
+  .marquee-track, .float-dot, .avail-dot { animation: none !important; }
+  .reveal-on-scroll { opacity: 1 !important; transform: none !important; }
+}

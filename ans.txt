@@ -1,0 +1,43 @@
+1. Real AUC of debt-recovery model + did you check leakage? (kills the 0.99 problem) - yes, i checked it through 5 fold cv and it was perfect, but still I would suggest to remove it and add something else that's relevant
+2. Real Deccan AI job title — official title on offer letter/LinkedIn - AI Data Consultant
+3. "18% CTR lift" — real test or estimate? give real method/number - remove it
+4. GitHub handle confirm + real repo URL for each of 8 projects (or which are private) - 
+    a. profile - https://github.com/dsrivastava-py
+    b. AI-based Dynamic Demand Heatmap & Ad Optimization Assistant - https://github.com/dsrivastava-py/Demand-Heatmap
+    c. RAG based AI Teaching Assistant - https://github.com/dsrivastava-py/RagTeachingAssistant
+    d. AI-driven Loan Collection Analytics Pipeline - https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-
+    e. Automated Face Detection & Attendance Counter - https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem
+    f. ChanakyaOS - https://github.com/dsrivastava-py/ChanakyaOS
+    g. Railway Management System - https://github.com/dsrivastava-py/RailwayManagementSystem
+    h. ETL Pipeline & Sales Forecasting for a Retail Client - https://github.com/dsrivastava-py/RetailSalesForecast
+    i. Credit Default - https://github.com/dsrivastava-py/CreditDefault
+5. Resume PDF — you drop real assets/resume.pdf, or give me resume file to
+  build from - added
+6. Project screenshots/images — dashboards, heatmaps, confusion matrix, RAG
+  diagram. Me cannot fabricate. You export, drop in assets/ - generate them by evaluating the codebase through github repos.
+7. RAG corpus for "Ask My Work" module — sample lecture transcript or your
+  project write-ups (text), so me pre-embed - SKIP THIS PART FOR NOW, ADD A DUMMY FRONTEND, WILL BUILD THE ENTIRE BACKEND LATER
+8. Which claims true vs aspirational — "production" pipelines? DevsCrest,
+  180DC, venture scope — confirm real weight- Production, 180DC, Deccan AI and 110x ROI are all real and validated work, all the claims are true, but you may add or remove or transform them as per the relevance and if they are suitable to be on their places. Also, remove everything about DevsCrest AS I do not wish to disclose it.
+9. Availability line — open to what? intern/role? remote/Delhi? start when? - Open to Projects, Internships, Jobs, Remote and in Delhi and Delhi NCR
+10. Deploy target — GitHub Pages / Vercel / Netlify? (affects paths, OG url) - Vercel for the entire website, email notifications for each contact us form fillup, else redirect to LinkedIN. Let me know if MlOps is also required.
+
+Data Analysis by Microsoft and LinkedIn - https://www.linkedin.com/learning/certificates/4ef72169e762fbba4d88c8efb96fd6e4d1c54441ffc94d45e18f39ebddef5053?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3DS
+
+Machine Learning Specialization by DeepLearning.AI - https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.deeplearning.ai%2Fcertificates%2F22c5928f-5769-4d7d-8c8d-827f01ef2f89&urlhash=kl0h&mt=Tvv5Rh-ame1rpBAqy_sY42bmxXwBj8F2wBPpVYq8omCncJlQuSbndPC9ni8x3FINazxU2jldAF6zIoVIvSo2ClsTevg&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3D
+
+Unsupervised Learning, Recommenders, Reinforcement Learning by DeepLearning.AI - https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.deeplearning.ai%2Fcertificates%2F8b2bdda9-3136-46ea-aa6c-1fb50b38cfc8&urlhash=9FrT&mt=TVVhZLjLCVPgPlSY6PyKq5NhVT9eLidtADIG_mz1K_NgogdOQREYNDTH8bAfoC8KvFD7t2MP63XaIOyPXAg6hh1ROsc&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3D
+
+Advanced Learning Algorithms by DeepLearning.AI - https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.deeplearning.ai%2Fcertificates%2F3c7398c4-6957-4b6d-9951-3d928f81cffd&urlhash=cQYV&mt=6iQzfZq32_RUBhWZtgZjMyfBQgFDz9J7zXKWHPgbcK8ITn0dpstQLV-ygToqsc-MdihmOLpQI97wrAG6sh6-nj-GchA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3D
+
+Supervised Machine Learning: Regression and Classification by DeepLearning.AI - https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.deeplearning.ai%2Fcertificates%2F3c7dd159-d9e1-49ba-87c1-f20771c24fdd&urlhash=IZqM&mt=R2qktDes5d_khKVmrFnhBKq_ViompzOtDchmkJL4HUqWIXX6tNZFcG7zMYovYF0rAhD0PoSZFMW0hRiSTDc2CicXWhw&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3D
+
+Build & Deploy Apps with Google AI Studio by HCL GUVI - https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.guvi.in%2Fshare-certificate%2F939477v6Hx5037q1L7&urlhash=UprF&mt=znLXrB60FwpnKcso69kpOj9Yu-oYKbUqB0TOpR1A_zDTg1lBd43uZzxIGTdJgaxeGVooDLc2zewFMYpc_QyZtNhO_9o&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BCeyfxcNKTyKLnqG%2B0fINnA%3D%3D
+
+Data Science Certification by Code with Harry
+
+Python Bootcamp Certification by Code with Harry
+
+Data Analytics Specialization by DeepLearning [UPCOMING]
+
+Advanced Excel Specialization by Tute Dude [UPCOMING]

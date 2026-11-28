@@ -1,0 +1,138 @@
+/* ============================================================
+   layout.css — Page chrome & scaffolding: fixed header + nav,
+   theme toggle, buttons, mobile nav, hero, marquee, and the
+   shared numbered section-header pattern.
+   Extracted verbatim from index.html.
+   ============================================================ */
+
+/* ============ HEADER ============ */
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  background: color-mix(in srgb, var(--bg) 75%, transparent);
+  border-bottom: 1px solid var(--border);
+  transition: background 250ms ease, border-color 250ms ease;
+}
+.header-inner { max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 20px; }
+.logo { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 18px; color: var(--fg); text-decoration: none; white-space: nowrap; }
+.logo .slash { color: var(--accent); }
+.nav-links { display: flex; gap: 4px; margin-left: auto; }
+.nav-links a {
+  font-size: 13px; color: var(--muted); text-decoration: none; padding: 8px 12px;
+  border-radius: 6px; transition: all 180ms ease; font-weight: 500;
+}
+.nav-links a:hover { color: var(--fg); background: var(--bg-card); }
+.header-actions { display: flex; align-items: center; gap: 8px; margin-left: 8px; }
+.theme-toggle { display: flex; gap: 4px; padding: 4px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; }
+.theme-btn {
+  width: 30px; height: 30px; display: flex; align-items: center; justify-content: center;
+  background: transparent; border: none; color: var(--muted); cursor: pointer; border-radius: 5px;
+  font-size: 13px; transition: all 180ms ease;
+}
+.theme-btn:hover { color: var(--fg); }
+.theme-btn.active { background: var(--accent); color: var(--bg); }
+.btn-primary {
+  font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; padding: 8px 14px;
+  background: var(--accent); color: var(--bg); border: none; border-radius: 6px; cursor: pointer;
+  text-decoration: none; transition: all 200ms var(--spring); display: inline-flex; align-items: center; gap: 6px;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 16px var(--glow-1); }
+.btn-ghost {
+  font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; padding: 8px 14px;
+  background: transparent; color: var(--fg); border: 1px solid var(--border-strong); border-radius: 6px;
+  cursor: pointer; text-decoration: none; transition: all 200ms var(--spring); display: inline-flex; align-items: center; gap: 6px;
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.icon-link {
+  width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;
+  color: var(--muted); text-decoration: none; border-radius: 6px; transition: all 180ms ease;
+}
+.icon-link:hover { color: var(--accent); background: var(--bg-card); }
+
+.nav-progress {
+  position: absolute; bottom: 0; left: 0; height: 2px; background: var(--accent);
+  width: 0%; transition: width 80ms linear; box-shadow: 0 0 8px var(--accent);
+}
+
+.menu-btn { display: none; background: none; border: 1px solid var(--border-strong); color: var(--fg); width: 36px; height: 36px; border-radius: 6px; cursor: pointer; font-size: 16px; }
+.mobile-nav {
+  display: none; position: fixed; top: 64px; left: 0; right: 0; z-index: 99;
+  background: var(--bg-elev); border-bottom: 1px solid var(--border);
+  padding: 16px 24px; flex-direction: column; gap: 4px;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav a { padding: 10px 12px; color: var(--fg); text-decoration: none; font-size: 15px; border-radius: 6px; }
+.mobile-nav a:hover { background: var(--bg-card); }
+
+/* ============ HERO ============ */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; position: relative; overflow: hidden;
+  padding: 120px 24px 80px;
+}
+.bg-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 56px 56px;
+  opacity: 0.4; pointer-events: none;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 30%, transparent 75%);
+}
+.float-dot {
+  position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none;
+  animation: drift 18s ease-in-out infinite; will-change: transform;
+}
+.float-dot.d1 { width: 380px; height: 380px; background: var(--glow-1); top: 10%; left: -5%; }
+.float-dot.d2 { width: 320px; height: 320px; background: var(--glow-2); bottom: 5%; right: -3%; animation-delay: -6s; }
+@keyframes drift {
+  0%,100% { transform: translate(0,0); }
+  50% { transform: translate(40px, -30px); }
+}
+/* Cursor-follow radial glow — tracks the mouse via --mx/--my set in hero.js.
+   Opacity is toggled by JS (kept off on touch / reduced-motion). */
+.hero-glow {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0;
+  transition: opacity 500ms ease;
+  background: radial-gradient(600px circle at var(--mx, 50%) var(--my, 38%), var(--glow-1), transparent 62%);
+}
+.hero-inner { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; position: relative; z-index: 2; width: 100%; }
+.eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 24px; text-transform: uppercase; min-height: 1.2em; }
+.eyebrow .tw-prefix { opacity: 0.7; }
+.tw-caret { display: inline-block; margin-left: 1px; color: var(--accent); animation: caret-blink 1.05s step-end infinite; }
+@keyframes caret-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.hero h1 { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 144; font-size: clamp(48px, 7vw, 92px); line-height: 0.96; letter-spacing: -0.03em; margin: 0 0 28px; font-weight: 500; }
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero-sub { font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 560px; margin: 0 0 36px; }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; }
+.stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; border-top: 1px solid var(--border); padding-top: 28px; max-width: 620px; }
+.stat-strip .stat-val { font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+.stat-strip .stat-val .unit { color: var(--accent); }
+.stat-strip .stat-lbl { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 6px; line-height: 1.3; }
+
+.hero-viz { position: relative; width: 100%; aspect-ratio: 1/1; max-width: 520px; margin-left: auto; }
+.hero-viz svg { width: 100%; height: 100%; }
+
+/* ============ MARQUEE ============ */
+.marquee {
+  border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  overflow: hidden; padding: 14px 0; background: var(--bg-elev);
+}
+.marquee-track {
+  display: flex; gap: 32px; white-space: nowrap;
+  animation: marquee 38s linear infinite; will-change: transform;
+  font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--muted); letter-spacing: 0.06em;
+}
+.marquee-track span.sep { color: var(--accent); }
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============ SECTION STRUCTURE ============ */
+section { padding: 100px 24px; position: relative; }
+.section-inner { max-width: 1280px; margin: 0 auto; }
+.section-num { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+.section-title { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 144; font-size: clamp(36px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.025em; margin: 0 0 12px; font-weight: 500; }
+.section-title em { font-style: italic; color: var(--accent); }
+.section-kicker { font-size: 17px; color: var(--muted); max-width: 640px; line-height: 1.5; margin: 0; font-style: italic; }

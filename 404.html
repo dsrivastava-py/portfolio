@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="console">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Anti-FOUC: apply the saved theme before first paint (matches index.html). -->
+<script>try{var t=localStorage.getItem('ds-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<title>404 — this route never shipped · Devansh Srivastava</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0e14">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<style>
+  .nf-wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px; gap: 26px; position: relative; overflow: hidden; }
+  .nf-grid { position: absolute; inset: 0; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 44px 44px; opacity: 0.35; mask-image: radial-gradient(circle at 50% 42%, #000 0%, transparent 72%); -webkit-mask-image: radial-gradient(circle at 50% 42%, #000 0%, transparent 72%); }
+  .nf-inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 22px; max-width: 620px; }
+  .nf-code { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 144; font-weight: 500; font-size: clamp(96px, 22vw, 200px); line-height: 0.9; color: var(--fg); letter-spacing: -0.02em; }
+  .nf-code em { color: var(--accent); font-style: normal; }
+  .nf-term { font-family: 'JetBrains Mono', monospace; font-size: 13.5px; text-align: left; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 18px 20px; color: var(--muted); box-shadow: var(--shadow-1); max-width: 100%; overflow-x: auto; }
+  .nf-term .p { color: var(--accent); }
+  .nf-term .err { color: var(--accent-4, #e0b341); }
+  .nf-term .ok { color: var(--accent-3, #7dd3a8); }
+  .nf-msg { font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: var(--muted); line-height: 1.6; }
+  .nf-msg strong { color: var(--fg); }
+  .nf-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .nf-btn { font-family: 'JetBrains Mono', monospace; font-size: 13px; text-decoration: none; padding: 12px 22px; border-radius: 10px; border: 1px solid var(--border-strong); color: var(--fg); transition: all 200ms ease; }
+  .nf-btn.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .nf-btn:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .nf-btn.primary:hover { color: var(--bg); filter: brightness(1.06); }
+  @media (prefers-reduced-motion: reduce) { .nf-btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+  <div class="nf-wrap">
+    <div class="nf-grid" aria-hidden="true"></div>
+    <div class="nf-inner">
+      <div class="nf-code">4<em>0</em>4</div>
+      <div class="nf-term">
+        <div><span class="p">$</span> cd <span class="ok">.<span id="nf-path">/wherever-you-were-going</span></span></div>
+        <div><span class="err">bash: cd: no such route — it never shipped (or already rolled off the book).</span></div>
+        <div><span class="p">$</span> suggest --next</div>
+      </div>
+      <p class="nf-msg"><strong>This page defaulted.</strong> The model would’ve flagged it early — but you can still recover the account.</p>
+      <div class="nf-actions">
+        <a href="/" class="nf-btn primary">← Back to the homepage</a>
+        <a href="/#projects" class="nf-btn">See the projects</a>
+        <a href="/#playground" class="nf-btn">Open the playground</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Show the path the visitor actually mistyped (read-only, escaped by textContent).
+    try { document.getElementById('nf-path').textContent = location.pathname + location.search; } catch (e) {}
+    try { console.log('%c404 — this route never shipped. Home: /', 'color:#7dd3a8;font-family:monospace;font-size:13px'); } catch (e) {}
+  </script>
+  <!-- Vercel Web Analytics -->
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

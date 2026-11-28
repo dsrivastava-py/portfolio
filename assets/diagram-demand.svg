@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="DBSCAN demand clustering">
+  <defs>
+    <marker id="ah2" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a"/></marker>
+  </defs>
+  <rect width="640" height="360" rx="16" fill="#14161f" stroke="rgba(255,255,255,0.08)"/>
+  <text x="28" y="42" font-family="'JetBrains Mono', monospace" font-size="14" letter-spacing="2" fill="#d4ff3a">DEMAND MAP · DBSCAN CLUSTERING</text>
+  <text x="28" y="64" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a8f9e">density finds the zones — no "number of clusters" knob</text>
+
+  <!-- scatter panel -->
+  <rect x="28" y="82" width="360" height="234" rx="12" fill="#10121a" stroke="rgba(255,255,255,0.08)"/>
+  <!-- cluster A (lime) -->
+  <circle cx="120" cy="150" r="52" fill="#d4ff3a" fill-opacity="0.07" stroke="#d4ff3a" stroke-opacity="0.5" stroke-dasharray="4,4"/>
+  <g fill="#d4ff3a"><circle cx="108" cy="138" r="5"/><circle cx="132" cy="146" r="5"/><circle cx="118" cy="164" r="5"/><circle cx="140" cy="160" r="5"/><circle cx="100" cy="158" r="5"/><circle cx="126" cy="128" r="5"/></g>
+  <!-- cluster B (mint) -->
+  <circle cx="290" cy="140" r="46" fill="#4dd4ac" fill-opacity="0.07" stroke="#4dd4ac" stroke-opacity="0.5" stroke-dasharray="4,4"/>
+  <g fill="#4dd4ac"><circle cx="280" cy="130" r="5"/><circle cx="300" cy="138" r="5"/><circle cx="288" cy="152" r="5"/><circle cx="308" cy="150" r="5"/><circle cx="272" cy="146" r="5"/></g>
+  <!-- cluster C (amber) -->
+  <circle cx="200" cy="250" r="50" fill="#ffb627" fill-opacity="0.07" stroke="#ffb627" stroke-opacity="0.5" stroke-dasharray="4,4"/>
+  <g fill="#ffb627"><circle cx="188" cy="240" r="5"/><circle cx="210" cy="246" r="5"/><circle cx="196" cy="262" r="5"/><circle cx="218" cy="258" r="5"/><circle cx="180" cy="256" r="5"/><circle cx="206" cy="230" r="5"/></g>
+  <!-- noise -->
+  <g fill="#8a8f9e" opacity="0.4"><circle cx="330" cy="230" r="4"/><circle cx="70" cy="240" r="4"/><circle cx="340" cy="100" r="4"/><circle cx="150" cy="300" r="4"/></g>
+
+  <!-- readout / pipeline on right -->
+  <g font-family="'JetBrains Mono', monospace">
+    <text x="410" y="112" font-size="13" fill="#eef0f5">3 demand zones</text>
+    <text x="410" y="136" font-size="12" fill="#8a8f9e">noise greyed out</text>
+    <rect x="410" y="156" width="202" height="60" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.10)"/>
+    <text x="424" y="182" font-size="11" fill="#8a8f9e">AD-BUDGET SPLIT</text>
+    <text x="424" y="204" font-size="20" font-weight="700" fill="#d4ff3a">50 / 30 / 20</text>
+
+    <rect x="410" y="238" width="202" height="78" rx="10" fill="#10121a" stroke="rgba(255,255,255,0.08)"/>
+    <text x="424" y="262" font-size="11" fill="#8a8f9e">pings</text>
+    <text x="470" y="262" font-size="11" fill="#d4ff3a">→ DBSCAN</text>
+    <text x="424" y="284" font-size="11" fill="#8a8f9e">zones</text>
+    <text x="470" y="284" font-size="11" fill="#d4ff3a">→ LLM rules</text>
+    <text x="424" y="306" font-size="11" fill="#8a8f9e">Streamlit · Folium · DSP export</text>
+  </g>
+</svg>

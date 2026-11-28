@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devanshsrivastava.vercel.app/sitemap.xml

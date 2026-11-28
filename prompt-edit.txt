@@ -1,0 +1,4 @@
+Now I want you to proceed with Phase 4 as per the @GOD_LEVEL_ANALYSIS_REPORT.md and implement all the changes in the entire codebase. 
+Step 1 - Go through @GOD_LEVEL_ANALYSIS_REPORT.md deeply and analyze it thoroughly. , 
+Step 2 - go through the relevant data that you need to build the above if you find any at @C
+Step 3 - Execute the Phase 4 and transform the codebase. REMEMBER, THE @GOD_LEVEL_ANALYSIS_REPORT.md IS THE BIIBLE OF THIS PROJECT, FOLLOW IT'S PHILOSOPHY FOR THIS ENTIRE TASK. ASK QUESTIONS BEFORE BEGINNING IF ANYTHING REMAINS FROM MY SIDE, DO CONFIRM ME THAT YOU HAVE UNDERSTOOD THE TASK. /caveman:caveman

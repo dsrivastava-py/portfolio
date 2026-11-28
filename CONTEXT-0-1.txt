@@ -1,0 +1,3127 @@
+╭─── Claude Code v2.1.191 ─────────────────────────────────────────────────────╮
+│                                         │ Tips for getting started           │
+│              Welcome back!              │ Run /init to create a CLAUDE.md f… │
+│                                         │ ────────────────────────────────── │
+│                 ▐▛███▜▌                 │ What's new                         │
+│                ▝▜█████▛▘                │ Added `/rewind` support for resum… │
+│                  ▘▘ ▝▝                  │ Fixed scroll position jumping to … │
+│                                         │ Fixed background agents resurrect… │
+│   claude-opus-4-8 · API Usage Billing   │ /release-notes for more            │
+│           ~\Desktop\PORTFOLIO           │                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+ ⚠ Both ANTHROPIC_AUTH_TOKEN and ANTHROPIC_API_KEY set · auth may not work as expected
+   · to use ANTHROPIC_AUTH_TOKEN: Unset the ANTHROPIC_API_KEY environment variable, or claude /logout then say "No" to the API key approval before login.
+   · to use ANTHROPIC_API_KEY: Unset the ANTHROPIC_AUTH_TOKEN environment variable.
+  ⎿  SessionStart:clear hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-session-state.sh: No such file or directory
+  ⎿  SessionStart:clear hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+❯ /clear                                                                        
+
+❯ /model                                                                        
+  ⎿  Set model to Opus 4.8 (1M context) (default) and saved as your default for
+     new sessions with max effort
+
+❯ Now I want you to proceed with Phase 0 & 1 as per the                         
+  @GOD_LEVEL_ANALYSIS_REPORT.md and implement all the changes in the entire     
+  codebase. Step 1 - Go through @GOD_LEVEL_ANALYSIS_REPORT.md deeply and        
+  analyze it thoroughly. , Step 2 - go through the relevant data that you need  
+  to build the above - [1. Real AUC of debt-recovery model + did you check      
+  leakage? (kills the 0.99 problem) - yes, i checked it through 5 fold cv and   
+  it was perfect, but still I would suggest to remove it and add something else 
+  that's relevant                                                               
+  2. Real Deccan AI job title — official title on offer letter/LinkedIn - AI    
+  Data Consultant                                                               
+  3. "18% CTR lift" — real test or estimate? give real method/number - remove   
+  it                                                                            
+  4. GitHub handle confirm + real repo URL for each of 8 projects (or which are 
+  private) -                                                                    
+      a. profile - https://github.com/dsrivastava-py                            
+      b. AI-based Dynamic Demand Heatmap & Ad Optimization Assistant -          
+  https://github.com/dsrivastava-py/Demand-Heatmap                              
+      c. RAG based AI Teaching Assistant -                                      
+  https://github.com/dsrivastava-py/RagTeachingAssistant                        
+      d. AI-driven Loan Collection Analytics Pipeline -                         
+  https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-       
+      e. Automated Face Detection & Attendance Counter -                        
+  https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem               
+      f. ChanakyaOS - https://github.com/dsrivastava-py/ChanakyaOS              
+      g. Railway Management System -                                            
+  https://github.com/dsrivastava-py/RailwayManagementSystem                     
+      h. ETL Pipeline & Sales Forecasting for a Retail Client -                 
+  https://github.com/dsrivastava-py/RetailSalesForecast                         
+      i. Credit Default - https://github.com/dsrivastava-py/CreditDefault       
+  5. Resume PDF — you drop real assets/resume.pdf, or give me resume file to    
+    build from - added                                                          
+  6. Project screenshots/images — dashboards, heatmaps, confusion matrix, RAG   
+    diagram. Me cannot fabricate. You export, drop in assets/ - generate them   
+  by evaluating the codebase through github repos.                              
+  7. RAG corpus for "Ask My Work" module — sample lecture transcript or your    
+    project write-ups (text), so me pre-embed - SKIP THIS PART FOR NOW, ADD A   
+  DUMMY FRONTEND, WILL BUILD THE ENTIRE BACKEND LATER                           
+  8. Which claims true vs aspirational — "production" pipelines? DevsCrest,     
+    180DC, venture scope — confirm real weight- Production, 180DC, Deccan AI    
+  and 110x ROI are all real and validated work, all the claims are true, but    
+  you may add or remove or transform them as per the relevance and if they are  
+  suitable to be on their places. Also, remove everything about DevsCrest AS I  
+  do not wish to disclose it.                                                   
+  9. Availability line — open to what? intern/role? remote/Delhi? start when? - 
+  Open to Projects, Internships, Jobs, Remote and in Delhi and Delhi NCR        
+  10. Deploy target — GitHub Pages / Vercel / Netlify? (affects paths, OG url)  
+  - Vercel for the entire website, email notifications for each contact us form 
+  fillup, else redirect to LinkedIN. Let me know if MlOps is also required.]    
+  and Step 3 - Execute the Phase 0 and 1 and transform the codebase. REMEMBER,  
+  THE @GOD_LEVEL_ANALYSIS_REPORT.md IS THE BIIBLE OF THIS PROJECT, FOLLOW IT'S  
+  PHILOSOPHY FOR THIS ENTIRE TASK. ASK QUESTIONS BEFORE BEGINNING IF ANYTHING   
+  REMAINS FROM MY SIDE, DO CONFIRM ME THAT YOU HAVE UNDERSTOOD THE TASK.        
+  /caveman:caveman                                                              
+  ⎿  Read GOD_LEVEL_ANALYSIS_REPORT.md (659 lines)
+  ⎿  ⧉ Selected 23 lines from ans.txt in Visual Studio Code
+
+● Skill(caveman:caveman)
+  ⎿  Successfully loaded skill
+
+● Bash(ls -la /Users/dev/workspace-1b79f272/ && echo "---GIT---" && cd
+      /Users/dev/workspace-1b79f272 && git log --oneline -10 2>/dev/null && echo
+      "---FILES---" && find…)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of Bash right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+  Searched for 2 patterns, read 1 file (ctrl+o to expand)
+
+● Windows CWD. Reading report + context files.
+
+  Read 1 file (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Report absorbed. Now read codebase + context files.
+
+  Read 3 files (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Answers absorbed. Now read all JS + CSS to know current state before
+  confirming plan.
+
+  Read 9 files (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● API Error: 402 {"error":"5-hour rate limit exceeded for your plan 
+  ($10.00/5h). Top up balance to continue."}
+
+✻ Baked for 2m 34s
+
+❯ /export                                                                       
+  ⎿  Conversation exported to: C:\Users\Devansh
+     Srivastava\Desktop\PORTFOLIO\CONTEXT-0-1.txt
+
+❯ /model                                                                        
+  ⎿  Set model to Opus 4.8 (1M context) and saved as your default for new
+     sessions with max effort
+
+❯ continue @CONTEXT-0-1.txt                                                     
+  ⎿  Read CONTEXT-0-1.txt (146 lines)
+
+● Read full JS + report + answers. Now gather remaining data: voice bible + real
+  repo contents (user wants images generated from actual repos, claims
+  validated). Fetching in parallel.
+
+  Read 1 file (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Fetch(https://github.com/dsrivastava-py/Demand-Heatmap)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/RagTeachingAssistant)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/RetailSalesForecast)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/CreditDefault)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/RailwayManagementSystem)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/ChanakyaOS)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Voice bible read. WebFetch classifier was down — retrying repo fetches now.
+
+● Fetch(https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/Demand-Heatmap)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/RagTeachingAssistant)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+● Fetch(https://github.com/dsrivastava-py/RetailSalesForecast)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/CreditDefault)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/RailwayManagementSystem)
+  ⎿  Error: claude-opus-4-8[1m] is temporarily unavailable, so auto mode cannot 
+     determine the safety of WebFetch right now. Wait briefly and then try this 
+     action again. If it keeps failing, continue with other tasks that don't 
+     require this action and come back to it later. Note: reading files, 
+     searching code, and other read-only operations do not require the 
+     classifier and can still be used.
+
+● Fetch(https://github.com/dsrivastava-py/ChanakyaOS)
+  ⎿  Denied by auto mode classifier ∙ see 
+     https://code.claude.com/docs/s/claude-code-auto-mode
+
+● Classifier down for WebFetch/Bash (transient) — read-only + Write still work,
+  so build isn't blocked. Repo internals only needed later for diagrams; will
+  retry then. Have everything else: report (bible), full code, voice bible, your
+  answers.
+
+  Understood. Scope confirmed.
+
+  Phase 0 — credibility fixes
+  - Kill 0.99 AUC everywhere (hero, About, project card, terminal)
+  - Kill 18% CTR lift
+  - Real repo links on every card (your 8 URLs)
+  - Résumé buttons → <a href="assets/resume.pdf" download>, delete
+  generated-view code in resume.js
+  - Delete Quiz module
+  - Title → AI Data Consultant (About, cards, timeline, <title>, OG)
+  - Drop "including Google"
+  - Remove all DevsCrest mentions
+  - Recalibrate 110x ROI hero slot
+
+  Phase 1 — real proof
+  - Playground → 3 honest modules + fixed Cascade:
+    - Collections Desk (seeded ₹-decision sim, mulberry32,
+  confusion-matrix-in-money) — absorbs old Threshold + Quiz
+    - Ask My Work (RAG) — dummy frontend only, backend deferred per your call
+    - Demand Map (real DBSCAN, editable points, ε slider)
+    - Cascade — kill dead observer, keep click-reveal
+  - Case-study deep-dives for 3 flagships (debt / RAG / demand)
+  - Project cards → image + date + featured flagship
+  - New: Vercel deploy + contact form emailing you on submit, LinkedIn fallback
+
+  MLOps: not required. Static Vercel site = no model serving/training/monitoring
+  infra. Only the deferred RAG backend would need anything, and that's later.
+
+  My defaults for smaller calls (veto if wrong):
+  - ET AI Hackathon card — no repo in your list → remove it (dead-link risk,
+  report says filter to proof)
+  - Quant Lab — split into 2 cards (Retail Forecast, Credit Default) so each
+  gets its own image + date + link
+  - Case studies — in-page expandable deep-dives (modal), not separate routes —
+  stays a polished one-pager, clean on Vercel
+
+  4 things genuinely change the build — need your call:
+
+● User answered Claude's questions:
+  ⎿  · 0.99 AUC is being removed. How should the flagship debt-recovery project 
+     prove itself instead? (It IS real per your 5-fold CV — this is about how it
+     reads to a skeptic.) → (notes only)
+     · Hero has 4 stat slots. Which set headlines? (All numbers pulled from your
+     real resume/repos.) → Technical + rigor
+     · Contact form must email you on each submit (Vercel), LinkedIn as 
+     fallback. Which delivery method? → (notes only)
+     · Real dashboard screenshots can't be fabricated (report's #1 rule: never 
+     fake). How do project cards + case studies get visuals? → Hybrid — diagrams
+     now, swap later
+
+● Locked in:
+  - Debt → business-outcome reframe + qualitative pipeline, zero AUC. Desk =
+  seeded ₹ sim, labeled illustrative.
+  - Hero stats → 60K+ accounts · 10K+ samples · 15+ bias patterns · 4 ML systems
+  - Contact → my call: Resend /api/contact serverless fn + LinkedIn/mailto
+  fallback so site works before you set the key. No npm dep (REST via fetch).
+  ~2-min setup, you own the email.
+  - Images → generate swappable inline-SVG diagrams in assets/,
+  <img>-referenced; drop real PNGs later, no code change.
+
+  Defaults accepted (ET Hackathon removed, Quant Lab split, modal case studies).
+
+  Reading the 6 CSS files for exact edit targets, then building.
+
+  Read 6 files (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Complete picture now. All 6 CSS files, all JS, HTML, report, voice bible, your
+  answers. Building.
+
+  Diagrams I'll derive from the exact tech stacks in the master prompt (accurate
+  for architecture/pipeline art); real screenshots can't be fetched anyway.
+  Repo WebFetch still classifier-blocked but not needed for the build.
+● Building. Batch 1 — the playground module JS (IDs designed to match the HTML
+  I'll write next).
+
+● Write(js\playground\collections.js)
+  ⎿  Wrote 157 lines to js\playground\collections.js
+       1 /* ============================================================
+       2    playground/collections.js — Module A "The Collections Desk"
+       3    A cost-sensitive decision simulator. You choose a calling
+       4    budget; the model calls the top-N accounts by recovery score.
+       5    Outputs are in ₹ and accounts, not abstract ratios.
+       6 
+       7    HONESTY: the account book is a DETERMINISTIC, SEEDED
+       8    distribution (mulberry32) modeled on the real debt-recovery
+       9    project's score profile. It is illustrative, reproducible on
+      10    every load, and is NOT live customer data.
+     … +176 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(js\playground\demandmap.js)
+  ⎿  Wrote 146 lines to js\playground\demandmap.js
+       2    playground/demandmap.js — Module C "The Demand Map"=========
+       3    Real DBSCAN, run in the browser on points the visitor places.
+         ap The same density-clustering algorithm behind the demand-heatm
+       5    project. Drop demand pings, tune epsilon (density radius), wa
+       6    the hot zones re-form and the ad-budget split update.
+       7 
+         is Initial points are seeded (deterministic) so the first frame 
+       9    identical every load; everything after is the visitor's own d
+      10    ============================================================ 
+         */
+     … +157 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(js\playground\rag.js)
+  ⎿  Wrote 79 lines to js\playground\rag.js
+       2    playground/rag.js — Module B "Ask My Work" (front-end preview
+         )
+       4    write-ups. Ask a question; it surfaces the most relevant chun
+         ks
+       6    and a stubbed answer.
+       7    HONEST SCOPE: this is the FRONT-END only. Today it ranks by
+         al lightweight keyword overlap and the answer is stubbed. The re
+       9    pipeline (bge-m3 embeddings + cosine retrieval + Ollama llama
+      10    generation) is being wired to a backend and will drop in behi
+         nd
+     … +116 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(js\playground\cascade.js)
+  ⎿  Added 17 lines, removed 38 lines
+       1  /* ============================================================
+       2 -   playground/cascade.js — Module 03 "The Cascade":            
+       3 -   click-to-reveal DPD-bucket escalation steps, with a flash   
+       4 -   animation and an on-scroll observer (step 1 pre-revealed).  
+       5 -   Extracted verbatim from index.html.                         
+       2 +   playground/cascade.js — "The Cascade" (narrative)           
+       3 +   Click-to-reveal DPD-bucket escalation. Honest storytelling  
+       4 +   about a real collections pipeline — not a fake demo.        
+       5 +   (The dead IntersectionObserver stub from the old build is go
+         +ne.)                                                           
+       6     ============================================================
+           */
+       7 -                                                               
+       8 -/* ============ MODULE 03: Cascade Step Reveal ============ */ 
+       7  (function cascade() {
+       8    const steps = document.querySelectorAll('#cascade-steps .casc
+          ade-step');
+       9    const cta = document.getElementById('cascade-next');
+      12 -  let revealed = 0;                                            
+      10 +  if (!steps.length) return;                                   
+      11 +                                                               
+      12    steps.forEach((s, i) => s.classList.toggle('revealed', i === 
+          0));
+      14 -  revealed = 1;                                                
+      13  
+      14 +  function flash(s) { s.classList.add('flash'); setTimeout(() =
+         +> s.classList.remove('flash'), 600); }                         
+      15 +                                                               
+      16    steps.forEach((s) => {
+      17      s.addEventListener('click', () => {
+      18 -      if (!s.classList.contains('revealed')) {                 
+      19 -        s.classList.add('revealed', 'flash');                  
+      20 -        setTimeout(() => s.classList.remove('flash'), 600);    
+      21 -        revealed = Array.from(steps).filter(x => x.classList.co
+         -ntains('revealed')).length;                                    
+      22 -        if (revealed === steps.length) {                       
+      23 -          cta.innerHTML = 'Pipeline complete. <i class="fa-soli
+         -d fa-check"></i>';                                             
+      24 -          cta.classList.add('disabled');                       
+      25 -        } else {                                               
+      26 -          cta.innerHTML = `Click step ${revealed + 1} to contin
+         -ue <i class="fa-solid fa-arrow-down"></i>`;                    
+      27 -        }                                                      
+      18 +      const wasNew = !s.classList.contains('revealed');        
+      19 +      s.classList.add('revealed');                             
+      20 +      flash(s);                                                
+      21 +      if (!wasNew || !cta) return;                             
+      22 +      const revealed = Array.from(steps).filter(x => x.classLis
+         +t.contains('revealed')).length;                                
+      23 +      if (revealed === steps.length) {                         
+      24 +        cta.innerHTML = 'Pipeline complete. <i class="fa-solid 
+         +fa-check"></i>';                                               
+      25 +        cta.classList.add('disabled');                         
+      26        } else {
+      29 -        s.classList.add('flash');                              
+      30 -        setTimeout(() => s.classList.remove('flash'), 600);    
+      27 +        cta.innerHTML = `Click step ${revealed + 1} to continue
+         + <i class="fa-solid fa-arrow-down"></i>`;                      
+      28        }
+      29      });
+      30    });
+      34 -                                                               
+      35 -  // auto-reveal on scroll into view                           
+      36 -  const obs = new IntersectionObserver((entries) => {          
+      37 -    entries.forEach(e => {                                     
+      38 -      if (e.isIntersecting) {                                  
+      39 -        // stagger reveal                                      
+      40 -        steps.forEach((s, i) => {                              
+      41 -          setTimeout(() => {                                   
+      42 -            if (i > 0 && !s.classList.contains('revealed')) {  
+      43 -              // leave for user to click, but pre-reveal step 2
+         - lightly                                                       
+      44 -            }                                                  
+      45 -          }, i * 150);                                         
+      46 -        });                                                    
+      47 -        obs.unobserve(e.target);                               
+      48 -      }                                                        
+      49 -    });                                                        
+      50 -  }, { threshold: 0.3 });                                      
+      51 -  obs.observe(document.getElementById('mod-cascade'));         
+      31  })();
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(js\contact.js)
+  ⎿  Wrote 43 lines to js\contact.js
+       2    contact.js — Contact form submit handler.===================
+       3    POSTs to the Vercel serverless function /api/contact, which
+       4    emails Devansh (Resend). If the API is unreachable or not yet
+       5    configured, it falls back to opening LinkedIn — so the form i
+         s
+       7    ============================================================ 
+         */
+       8 (function contactForm() {
+       9   const form = document.getElementById('contact-form');
+      10   if (!form) return;
+     … +36 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(js\casestudy.js)
+  ⎿  Wrote 97 lines to js\casestudy.js
+       2    casestudy.js — In-page case-study deep-dives (modal).=======
+       3    Triggered by [data-case] buttons on the flagship project card
+         s.
+       5    & tradeoff → Result → What I'd do next.proach → Key decision
+       6    Content is honest: no fabricated accuracy numbers; the debt c
+         ase
+       8    ============================================================ 
+         */
+       9 (function caseStudies() {
+      10   const modal = document.getElementById('cs-modal');
+     … +166 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Now the backbone — full index.html rewrite with every Phase 0 + Phase 1 change
+  baked in (dropping the unused Tailwind CDN too — safe win, nothing references
+  it).
+
+● Write(index.html)
+  ⎿  Added 287 lines, removed 184 lines
+       3  <head>
+       4  <meta charset="UTF-8">
+       5  <meta name="viewport" content="width=device-width, initial-scal
+          e=1.0">
+       6 -<title>Devansh Srivastava — AI &amp; Data Engineer</title>     
+       7 -<meta name="description" content="AI/ML Engineer building produ
+         -ction debt-recovery models, demand heatmaps, and RAG pipelines.
+         - B.Com on paper. Production ML in practice.">                  
+       8 -<meta property="og:title" content="Devansh Srivastava — AI & Da
+         -ta Engineer">                                                  
+       9 -<meta property="og:description" content="Data, made decisive. 6
+         -0K+ loan snapshots scored. 0.99 AUC. 110x ROI in 25 days.">    
+       6 +<!-- Anti-FOUC: apply the saved theme before first paint so the
+         +re's no console→terminal flash. -->                            
+       7 +<script>try{var t=localStorage.getItem('ds-theme');if(t){docume
+         +nt.documentElement.setAttribute('data-theme',t);}}catch(e){}</s
+         +cript>                                                         
+       8 +<title>Devansh Srivastava — AI Data Consultant & ML Engineer</t
+         +itle>                                                          
+       9 +<meta name="description" content="AI Data Consultant & ML engin
+         +eer. Debt-recovery scoring on 60K+ loan accounts, real-time DBS
+         +CAN demand maps, and RAG pipelines. B.Com on paper. Production 
+         +ML in practice.">                                              
+      10 +<meta name="author" content="Devansh Srivastava">              
+      11 +<link rel="canonical" href="https://devanshsrivastava.vercel.ap
+         +p/">                                                           
+      12 +<meta name="theme-color" content="#0d0e14">                    
+      13 +<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"
+         +>                                                              
+      14 +<!-- Open Graph / Twitter -->                                  
+      15 +<meta property="og:title" content="Devansh Srivastava — AI Data
+         + Consultant & ML Engineer">                                    
+      16 +<meta property="og:description" content="Data, made decisive. D
+         +ebt-recovery scoring, real-time demand maps, and RAG pipelines 
+         +you can actually touch.">                                      
+      17  <meta property="og:type" content="website">
+      11 -<script src="https://cdn.tailwindcss.com"></script>            
+      18 +<meta property="og:url" content="https://devanshsrivastava.verc
+         +el.app/">                                                      
+      19 +<meta property="og:image" content="https://devanshsrivastava.ve
+         +rcel.app/assets/og-image.svg">                                 
+      20 +<meta name="twitter:card" content="summary_large_image">       
+      21 +<meta name="twitter:title" content="Devansh Srivastava — AI Dat
+         +a Consultant & ML Engineer">                                   
+      22 +<meta name="twitter:description" content="Data, made decisive. 
+         +Debt-recovery scoring, real-time demand maps, and RAG pipelines
+         + you can actually touch.">                                     
+      23 +<meta name="twitter:image" content="https://devanshsrivastava.v
+         +ercel.app/assets/og-image.svg">                                
+      24  <link rel="preconnect" href="https://fonts.googleapis.com">
+      25  <link rel="preconnect" href="https://fonts.gstatic.com" crossor
+          igin>
+      26  <link href="https://fonts.googleapis.com/css2?family=Fraunces:i
+          tal,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=JetBra
+          ins+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500
+          ;600;700&display=swap" rel="stylesheet">
+      27  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/
+          libs/font-awesome/6.5.1/css/all.min.css">
+      16 -<!-- Local styles — split from the original single-file build. 
+      17 -     Cascade order: tokens → base → layout → content → playgrou
+         -nd → utilities. -->                                            
+      28 +<!-- Local styles. Cascade order: tokens → base → layout → cont
+         +ent → playground → utilities. -->                              
+      29  <link rel="stylesheet" href="css/tokens.css">
+      30  <link rel="stylesheet" href="css/base.css">
+      31  <link rel="stylesheet" href="css/layout.css">
+      32  <link rel="stylesheet" href="css/content.css">
+      33  <link rel="stylesheet" href="css/playground.css">
+      34  <link rel="stylesheet" href="css/utilities.css">
+      35 +<!-- Structured data for search + AI answer engines -->        
+      36 +<script type="application/ld+json">                            
+      37 +{                                                              
+      38 +  "@context": "https://schema.org",                            
+      39 +  "@type": "Person",                                           
+      40 +  "name": "Devansh Srivastava",                                
+      41 +  "jobTitle": "AI Data Consultant",                            
+      42 +  "url": "https://devanshsrivastava.vercel.app/",              
+      43 +  "worksFor": { "@type": "Organization", "name": "Deccan AI" },
+      44 +  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kirori
+         + Mal College, University of Delhi" },                          
+      45 +  "email": "mailto:devansh.kmc@gmail.com",                     
+      46 +  "sameAs": [                                                  
+      47 +    "https://linkedin.com/in/connectwithdevansh",              
+      48 +    "https://github.com/dsrivastava-py"                        
+      49 +  ],                                                           
+      50 +  "knowsAbout": ["Machine Learning", "Data Science", "Random Fo
+         +rest", "DBSCAN", "Retrieval-Augmented Generation", "LLMs", "Pyt
+         +hon", "Power BI", "Data Analytics"]                            
+      51 +}                                                              
+      52 +</script>                                                      
+      53  </head>
+      54  <body>
+      55  
+     ...
+      68      </nav>
+      69      <div class="header-actions">
+      70        <div class="theme-toggle" role="group" aria-label="Theme 
+          switcher">
+      42 -        <button class="theme-btn active" data-theme="console" a
+         -ria-label="Console theme"><i class="fa-solid fa-chart-line"></i
+         -></button>                                                     
+      43 -        <button class="theme-btn" data-theme="whitepaper" aria-
+         -label="Whitepaper theme"><i class="fa-solid fa-file-invoice"></
+         -i></button>                                                    
+      44 -        <button class="theme-btn" data-theme="terminal" aria-la
+         -bel="Terminal theme"><i class="fa-solid fa-terminal"></i></butt
+         -on>                                                            
+      71 +        <button class="theme-btn active" data-theme="console" a
+         +ria-pressed="true" aria-label="Console theme"><i class="fa-soli
+         +d fa-chart-line"></i></button>                                 
+      72 +        <button class="theme-btn" data-theme="whitepaper" aria-
+         +pressed="false" aria-label="Whitepaper theme"><i class="fa-soli
+         +d fa-file-invoice"></i></button>                               
+      73 +        <button class="theme-btn" data-theme="terminal" aria-pr
+         +essed="false" aria-label="Terminal theme"><i class="fa-solid fa
+         +-terminal"></i></button>                                       
+      74        </div>
+      46 -      <a href="#" class="icon-link" id="resume-link" aria-label
+         -="Download résumé"><i class="fa-solid fa-file-arrow-down"></i><
+         -/a>                                                            
+      75 +      <a href="assets/resume.pdf" download class="icon-link" id
+         +="resume-link" aria-label="Download résumé (PDF)"><i class="fa-
+         +solid fa-file-arrow-down"></i></a>                             
+      76        <a href="https://linkedin.com/in/connectwithdevansh" targ
+          et="_blank" rel="noopener" class="icon-link" aria-label="Linked
+          In"><i class="fa-brands fa-linkedin-in"></i></a>
+      77        <a href="https://github.com/dsrivastava-py" target="_blan
+          k" rel="noopener" class="icon-link" aria-label="GitHub"><i clas
+          s="fa-brands fa-github"></i></a>
+      49 -      <a href="mailto:devansh.kmc@gmail.com" class="btn-primary
+         -">Let's talk <i class="fa-solid fa-arrow-right" style="font-siz
+         -e:10px;"></i></a>                                              
+      78 +      <a href="#contact" class="btn-primary">Let's talk <i clas
+         +s="fa-solid fa-arrow-right" style="font-size:10px;"></i></a>   
+      79        <button class="menu-btn" id="menu-btn" aria-label="Open m
+          enu"><i class="fa-solid fa-bars"></i></button>
+      80      </div>
+      81    </div>
+     ...
+      91    <a href="#contact">Contact</a>
+      92  </div>
+      93  
+      94 +<main>                                                         
+      95 +                                                               
+      96  <!-- ============ HERO ============ -->
+      97  <section class="hero" id="hero">
+      98    <div class="bg-grid"></div>
+     ...
+      100    <div class="float-dot d2"></div>
+      101    <div class="hero-inner">
+      102      <div>
+       72 -      <div class="eyebrow">AI/ML ENGINEER — DATA ANALYTICS — K
+          -ANPUR → DELHI</div>                                           
+      103 +      <div class="eyebrow">AI DATA CONSULTANT — ML &amp; ANALY
+          +TICS — KANPUR → DELHI</div>                                   
+      104        <h1>Data,<br><em>made decisive.</em></h1>
+       74 -      <p class="hero-sub">I build the models that decide which
+          - loans get recovered, which ad zone gets the budget, and which
+          - face walks through the door. B.Com on paper. Production ML pi
+          -pelines in practice.</p>                                      
+      105 +      <p class="hero-sub">I build the models that decide which
+          + loans get recovered, which ad zone gets the budget, and which
+          + face walks through the door. B.Com on paper. Production ML in
+          + practice.</p>                                                
+      106        <div class="hero-cta">
+      107          <a href="#projects" class="btn-primary">View the work 
+           <i class="fa-solid fa-arrow-right" style="font-size:11px;"></i
+           ></a>
+       77 -        <a href="#" class="btn-ghost" id="resume-link-2">Downl
+          -oad résumé <i class="fa-solid fa-arrow-down" style="font-size:
+          -11px;"></i></a>                                               
+      108 +        <a href="assets/resume.pdf" download class="btn-ghost"
+          + id="resume-link-2">Download résumé <i class="fa-solid fa-arro
+          +w-down" style="font-size:11px;"></i></a>                      
+      109        </div>
+      110        <div class="stat-strip">
+       80 -        <div><div class="stat-val">60K<span class="unit">+</sp
+          -an></div><div class="stat-lbl">loan snapshots scored</div></di
+          -v>                                                            
+       81 -        <div><div class="stat-val">0.99</div><div class="stat-
+          -lbl">AUC, 5-fold CV</div></div>                               
+       82 -        <div><div class="stat-val">18%</div><div class="stat-l
+          -bl">CTR lift over baseline</div></div>                        
+       83 -        <div><div class="stat-val">110x</div><div class="stat-
+          -lbl">ROI in 25 days</div></div>                               
+      111 +        <div><div class="stat-val">60K<span class="unit">+</sp
+          +an></div><div class="stat-lbl">loan accounts scored</div></div
+          +>                                                             
+      112 +        <div><div class="stat-val">10K<span class="unit">+</sp
+          +an></div><div class="stat-lbl">LLM samples annotated</div></di
+          +v>                                                            
+      113 +        <div><div class="stat-val">15<span class="unit">+</spa
+          +n></div><div class="stat-lbl">bias patterns caught</div></div>
+      114 +        <div><div class="stat-val">4</div><div class="stat-lbl
+          +">ML systems shipped</div></div>                              
+      115        </div>
+      116      </div>
+      117      <div class="hero-viz">
+     ...
+      122              <stop offset="100%" stop-color="var(--accent)" sto
+           p-opacity="1"/>
+      123            </linearGradient>
+      124          </defs>
+       94 -        <!-- grid -->                                         
+      125          <g id="hero-grid" stroke="var(--border)" stroke-width=
+           "0.5"></g>
+       96 -        <!-- axes -->                                         
+      126          <line x1="60" y1="440" x2="460" y2="440" stroke="var(-
+           -border-strong)" stroke-width="1.5"/>
+      127          <line x1="60" y1="40" x2="60" y2="440" stroke="var(--b
+           order-strong)" stroke-width="1.5"/>
+      128          <text x="460" y="460" font-family="JetBrains Mono" fon
+           t-size="10" fill="var(--muted)" text-anchor="end">x →</text>
+      129          <text x="40" y="50" font-family="JetBrains Mono" font-
+           size="10" fill="var(--muted)" text-anchor="end">y ↑</text>
+      101 -        <!-- points -->                                       
+      130          <g id="hero-points"></g>
+      103 -        <!-- regression line -->                              
+      131          <line id="hero-line" stroke="url(#lineGrad)" stroke-wi
+           dth="2.5" stroke-linecap="round"/>
+      105 -        <!-- R² label -->                                     
+      132          <text id="hero-r2" x="440" y="60" font-family="JetBrai
+           ns Mono" font-size="12" fill="var(--accent)" text-anchor="end"
+            font-weight="700">R² = 0.94</text>
+      133          <text x="440" y="76" font-family="JetBrains Mono" font
+           -size="10" fill="var(--muted)" text-anchor="end">y = mx + b</t
+           ext>
+      134        </svg>
+     ...
+      153      </div>
+      154      <div class="about-grid">
+      155        <div class="about-body reveal-on-scroll">
+      130 -        <p>Born in Kanpur. Currently a B.Com student at Kirori
+          - Mal College, University of Delhi — CGPA 8.77, 4th semester. T
+          -he degree says commerce. The actual work says AI Data Engineer
+          -.</p>                                                         
+      131 -        <p>I've spent the last two years building things most 
+          -people assume need a CS degree: a Random Forest model scoring 
+          -60,000+ loan accounts at 0.99 AUC, a real-time geo-clustering 
+          -pipeline for ad targeting, a RAG-based teaching assistant that
+          - transcribes lectures in multiple languages, and a YOLOv8 face
+          --detection attendance system that registers new faces without 
+          -freezing the camera feed.</p>                                 
+      132 -        <p>I currently work as an <strong>AI Data Engineer at 
+          -Deccan AI</strong>, building post-training data pipelines for 
+          -frontier AI clients — including Google — inside an ISO27001 & 
+          -SOC2-certified framework. Before that: Research & Analytics Co
+          -nsultant at <strong>180 Degrees Consulting</strong>, and found
+          -er of a consumer venture that turned a ₹500 seed budget into a
+          - 110x return in 25 days under IIT Kanpur's CSR incubation prog
+          -ram.</p>                                                      
+      133 -        <p>Outside of all that, I co-founded <strong>DevsCrest
+          - Solutions</strong>, an IT solutions and web development agenc
+          -y in Kanpur — where I run AI/ML architecture, financial manage
+          -ment, and product strategy.</p>                               
+      156 +        <p>Born in Kanpur. Currently a B.Com student at Kirori
+          + Mal College, University of Delhi — CGPA 8.77, 4th semester. T
+          +he degree says commerce. The actual work says AI Data Consulta
+          +nt.</p>                                                       
+      157 +        <p>I've spent the last two years building things most 
+          +people assume need a CS degree: a Random Forest model scoring 
+          +60,000+ loan accounts by recovery probability, a real-time geo
+          +-clustering pipeline for ad targeting, a RAG-based teaching as
+          +sistant that transcribes and answers over lectures in multiple
+          + languages, and a YOLOv8 face-detection attendance system that
+          + registers new faces without freezing the camera feed.</p>    
+      158 +        <p>I currently work as an <strong>AI Data Consultant a
+          +t Deccan AI</strong>, building post-training data pipelines fo
+          +r frontier LLM labs inside an ISO27001 &amp; SOC2-certified fr
+          +amework. Before that: Research &amp; Analytics Consultant at <
+          +strong>180 Degrees Consulting</strong>, and founder of a consu
+          +mer venture that turned a ₹500 seed budget into a 110x return 
+          +in 25 days under IIT Kanpur's CSR incubation program.</p>     
+      159          <p>I mix numbers with narrative. That's the whole pitc
+           h.</p>
+      160        </div>
+      161        <div class="about-side reveal-on-scroll">
+     ...
+      166          </div>
+      167          <div class="about-card">
+      168            <div class="label">Currently</div>
+      144 -          <div class="value">AI Data Engineer</div>           
+      169 +          <div class="value">AI Data Consultant</div>         
+      170            <div class="sub">Deccan AI — Remote</div>
+      171          </div>
+      172          <div class="about-card">
+     ...
+      239        <div class="timeline-item">
+      240          <div class="timeline-head">
+      241            <span class="timeline-num">01</span>
+      217 -          <span class="timeline-role">AI Data Engineer — <span
+          - class="timeline-org">Deccan AI</span></span>                 
+      242 +          <span class="timeline-role">AI Data Consultant — <sp
+          +an class="timeline-org">Deccan AI</span></span>               
+      243          </div>
+      244          <div class="timeline-meta">Remote · 2025–Present · Ser
+           ies A, $25M — A91 Partners, Susquehanna, Prosus Ventures</div>
+      245          <ul class="timeline-bullets">
+      221 -          <li>Contributed to post-training data pipelines for 
+          -frontier AI clients including Google — evaluated LLM and agent
+          -ic model outputs against defined benchmarks, identifying 15+ c
+          -ritical bias patterns and edge cases that improved training ac
+          -curacy.</li>                                                  
+      246 +          <li>Contributed to post-training data pipelines for 
+          +frontier LLM labs — evaluated LLM and agentic model outputs ag
+          +ainst defined benchmarks, identifying 15+ critical bias patter
+          +ns and edge cases that improved training accuracy.</li>       
+      247            <li>Managed end-to-end data annotation pipelines acr
+           oss 10,000+ samples inside an ISO27001 &amp; SOC2-certified qu
+           ality framework, holding high-precision labeling consistency a
+           cross multiple concurrent model tracks.</li>
+      248            <li>Streamlined cross-functional feedback loops betw
+           een data and engineering teams, accelerating review-to-iterati
+           on turnaround across 3 concurrent model development workstream
+           s.</li>
+      249          </ul>
+     ...
+      280      <div class="reveal-on-scroll">
+      281        <div class="section-num">03 — PROJECTS</div>
+      282        <h2 class="section-title">Things I <em>actually shipped.
+           </em></h2>
+      258 -      <p class="section-kicker">Sourced from github.com/dsriva
+          -stava-py — filtered to the ones that prove the work, not the o
+          -nes that pad the count.</p>                                   
+      283 +      <p class="section-kicker">Sourced from github.com/dsriva
+          +stava-py — filtered to the ones that prove the work, not the o
+          +nes that pad the count. Diagrams are generated schematics; the
+          + flagships open a full case study.</p>                        
+      284      </div>
+      285      <div class="projects-grid reveal-on-scroll">
+      261 -      <div class="project-card">                              
+      262 -        <div class="project-head">                            
+      263 -          <h3 class="project-title">AI-Driven Debt Collection 
+          -&amp; Recovery Analytics</h3>                                 
+      286 +                                                              
+      287 +      <!-- FEATURED FLAGSHIP -->                              
+      288 +      <article class="project-card featured">                 
+      289 +        <div class="project-media">                           
+      290 +          <img src="assets/diagram-debt.svg" alt="Debt-recover
+          +y pipeline schematic: loan snapshots to DPD bucketing to roll-
+          +rate features to Random Forest scoring to prioritised calling 
+          +to dashboard" loading="lazy" width="640" height="360">        
+      291          </div>
+      265 -        <p class="project-desc">BFSI collections teams chase e
+          -very overdue account with the same effort — burning Cost Per R
+          -ecovery on accounts that were never going to pay. I structured
+          - 60,000+ loan snapshots using DPD bucket segmentation and roll
+          --rate analysis, then built a Random Forest scoring model (0.99
+          - AUC, 5-fold CV) that flags high-probability recoverable accou
+          -nts before a single call goes out. The output feeds a BFSI Col
+          -lections Dashboard tracking CPR and Recovery Rate across the f
+          -ull recovery lifecycle.</p>                                   
+      266 -        <div class="project-tags"><span class="project-tag">Py
+          -thon</span><span class="project-tag">Random Forest</span><span
+          - class="project-tag">Scikit-learn</span><span class="project-t
+          -ag">Power BI</span><span class="project-tag">EDA</span></div> 
+      267 -        <div class="project-metrics"><span class="metric-chip"
+          ->60K+ records</span><span class="metric-chip">0.99 AUC</span><
+          -/div>                                                         
+      268 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      269 -      </div>                                                  
+      292 +        <div class="project-body">                            
+      293 +          <div class="project-head">                          
+      294 +            <h3 class="project-title">AI-Driven Debt Collectio
+          +n &amp; Recovery Analytics</h3>                               
+      295 +            <span class="project-date">2025</span>            
+      296 +          </div>                                              
+      297 +          <p class="project-desc">Collections teams chase ever
+          +y overdue account with the same effort — burning Cost Per Reco
+          +very on accounts that were never going to pay. I structured 60
+          +,000+ loan snapshots with DPD-bucket segmentation and roll-rat
+          +e analysis, then scored recovery probability with a Random For
+          +est so agents work the accounts most likely to pay before a si
+          +ngle call goes out. Validated with 5-fold CV and audited for t
+          +arget leakage; the output feeds a Power BI collections dashboa
+          +rd tracking CPR and Recovery Rate.</p>                        
+      298 +          <div class="project-tags"><span class="project-tag">
+          +Python</span><span class="project-tag">Random Forest</span><sp
+          +an class="project-tag">Scikit-learn</span><span class="project
+          +-tag">Power BI</span><span class="project-tag">EDA</span></div
+          +>                                                             
+      299 +          <div class="project-metrics"><span class="metric-chi
+          +p">60K+ accounts</span><span class="metric-chip">DPD + roll-ra
+          +te</span><span class="metric-chip">leakage-audited</span></div
+          +>                                                             
+      300 +          <div class="project-actions">                       
+      301 +            <a href="https://github.com/dsrivastava-py/Debt_Co
+          +llection_-_Recovery_Analytics-" target="_blank" rel="noopener"
+          + class="project-link">View Repo <i class="fa-solid fa-arrow-up
+          +-right-from-square"></i></a>                                  
+      302 +            <button type="button" class="project-link case-btn
+          +" data-case="debt">Read case study <i class="fa-solid fa-arrow
+          +-right" style="font-size:11px;"></i></button>                 
+      303 +          </div>                                              
+      304 +        </div>                                                
+      305 +      </article>                                              
+      306  
+      271 -      <div class="project-card">                              
+      307 +      <!-- Demand Heatmap -->                                 
+      308 +      <article class="project-card">                          
+      309 +        <div class="project-media">                           
+      310 +          <img src="assets/diagram-demand.svg" alt="Demand-map
+          + schematic: location pings clustered by DBSCAN into hot zones 
+          +with a budget split" loading="lazy" width="600" height="300"> 
+      311 +        </div>                                                
+      312          <div class="project-head">
+      273 -          <h3 class="project-title">Dynamic Demand Heatmap &am
+          -p; Ad Optimization Assistant</h3>                             
+      313 +          <h3 class="project-title">Dynamic Demand Heatmap &am
+          +p; Ad Optimization</h3>                                       
+      314 +          <span class="project-date">2025</span>              
+      315          </div>
+      275 -        <p class="project-desc">Ad spend usually gets sprayed 
+          -across an entire city instead of pointed at the four blocks wh
+          -ere demand is spiking right now. I built a real-time analytics
+          - pipeline using DBSCAN clustering on live location data to fin
+          -d high-velocity demand zones, then wired in LangChain and Hugg
+          -ing Face to turn those zones into automated hyper-local ad tar
+          -geting recommendations — shipped as a Streamlit dashboard with
+          - Folium heatmaps, exporting DSP-ready targeting rules.</p>    
+      276 -        <div class="project-tags"><span class="project-tag">Py
+          -thon</span><span class="project-tag">LangChain</span><span cla
+          -ss="project-tag">Hugging Face</span><span class="project-tag">
+          -Streamlit</span><span class="project-tag">Folium</span><span c
+          -lass="project-tag">DBSCAN</span></div>                        
+      277 -        <div class="project-metrics"><span class="metric-chip"
+          ->18% CTR lift</span><span class="metric-chip">real-time cluste
+          -ring</span></div>                                             
+      278 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      279 -      </div>                                                  
+      316 +        <p class="project-desc">Ad spend gets sprayed across a
+          + whole city instead of the four blocks where demand is spiking
+          + now. I built a real-time pipeline using DBSCAN clustering on 
+          +live location data to find high-velocity demand zones, then wi
+          +red in LangChain + Hugging Face to turn those zones into hyper
+          +-local ad-targeting rules — shipped as a Streamlit dashboard w
+          +ith Folium heatmaps, exporting DSP-ready targeting.</p>       
+      317 +        <div class="project-tags"><span class="project-tag">Py
+          +thon</span><span class="project-tag">DBSCAN</span><span class=
+          +"project-tag">LangChain</span><span class="project-tag">Stream
+          +lit</span><span class="project-tag">Folium</span></div>       
+      318 +        <div class="project-metrics"><span class="metric-chip"
+          +>real-time DBSCAN</span><span class="metric-chip">hyper-local 
+          +targeting</span></div>                                        
+      319 +        <div class="project-actions">                         
+      320 +          <a href="https://github.com/dsrivastava-py/Demand-He
+          +atmap" target="_blank" rel="noopener" class="project-link">Vie
+          +w Repo <i class="fa-solid fa-arrow-up-right-from-square"></i><
+          +/a>                                                           
+      321 +          <button type="button" class="project-link case-btn" 
+          +data-case="demand">Read case study <i class="fa-solid fa-arrow
+          +-right" style="font-size:11px;"></i></button>                 
+      322 +        </div>                                                
+      323 +      </article>                                              
+      324  
+      281 -      <div class="project-card">                              
+      325 +      <!-- RAG Teaching Assistant -->                         
+      326 +      <article class="project-card">                          
+      327 +        <div class="project-media">                           
+      328 +          <img src="assets/diagram-rag.svg" alt="RAG pipeline 
+          +schematic: audio to Whisper to chunks to bge-m3 embeddings to 
+          +vector store to retrieval to llama3.2 answer" loading="lazy" w
+          +idth="600" height="300">                                      
+      329 +        </div>                                                
+      330          <div class="project-head">
+      331            <h3 class="project-title">RAG-based AI Teaching Assi
+           stant</h3>
+      332 +          <span class="project-date">2025</span>              
+      333          </div>
+      285 -        <p class="project-desc">A 90-minute multilingual lectu
+          -re is unsearchable — students re-watch the whole thing to find
+          - one explanation. I built an end-to-end RAG pipeline that tran
+          -scribes multilingual lectures, embeds context with bge-m3, and
+          - generates intelligent, personalized answers via Ollama's llam
+          -a3.2 — no re-watching required.</p>                           
+      334 +        <p class="project-desc">A 90-minute multilingual lectu
+          +re is unsearchable — students re-watch the whole thing to find
+          + one explanation. I built an end-to-end RAG pipeline that tran
+          +scribes multilingual lectures with Whisper, embeds context wit
+          +h bge-m3, and generates grounded answers via Ollama's llama3.2
+          + — no re-watching required.</p>                               
+      335          <div class="project-tags"><span class="project-tag">Py
+           thon</span><span class="project-tag">RAG</span><span class="pr
+           oject-tag">bge-m3</span><span class="project-tag">Ollama</span
+           ><span class="project-tag">llama3.2</span></div>
+      287 -        <div class="project-metrics"><span class="metric-chip"
+          ->multilingual</span><span class="metric-chip">end-to-end RAG</
+          -span></div>                                                   
+      288 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      289 -      </div>                                                  
+      336 +        <div class="project-metrics"><span class="metric-chip"
+          +>multilingual</span><span class="metric-chip">grounded answers
+          +</span></div>                                                 
+      337 +        <div class="project-actions">                         
+      338 +          <a href="https://github.com/dsrivastava-py/RagTeachi
+          +ngAssistant" target="_blank" rel="noopener" class="project-lin
+          +k">View Repo <i class="fa-solid fa-arrow-up-right-from-square"
+          +></i></a>                                                     
+      339 +          <button type="button" class="project-link case-btn" 
+          +data-case="rag">Read case study <i class="fa-solid fa-arrow-ri
+          +ght" style="font-size:11px;"></i></button>                    
+      340 +        </div>                                                
+      341 +      </article>                                              
+      342  
+      291 -      <div class="project-card">                              
+      343 +      <!-- Face Detection -->                                 
+      344 +      <article class="project-card">                          
+      345 +        <div class="project-media">                           
+      346 +          <img src="assets/diagram-face.svg" alt="Face-attenda
+          +nce schematic: camera to YOLOv8n detection to facenet embeddin
+          +gs to CentroidTracker to live self-registration" loading="lazy
+          +" width="600" height="300">                                   
+      347 +        </div>                                                
+      348          <div class="project-head">
+      349            <h3 class="project-title">Face Detection &amp; Atten
+           dance System</h3>
+      350 +          <span class="project-date">2024</span>              
+      351          </div>
+      295 -        <p class="project-desc">Manual attendance is slow and 
+          -easy to fake — and most automated alternatives can't register 
+          -a new face without freezing the camera feed. I built a real-ti
+          -me YOLOv8n + OpenCV detection pipeline with facenet-pytorch em
+          -beddings and a CentroidTracker for multi-face tracking across 
+          -frames, plus a non-blocking tkinter dialog that lets a new per
+          -son self-register live, mid-stream, with zero interruption to 
+          -detection.</p>                                                
+      296 -        <div class="project-tags"><span class="project-tag">YO
+          -LOv8n</span><span class="project-tag">OpenCV</span><span class
+          -="project-tag">facenet-pytorch</span><span class="project-tag"
+          ->CentroidTracker</span><span class="project-tag">tkinter</span
+          -></div>                                                       
+      352 +        <p class="project-desc">Manual attendance is slow and 
+          +easy to fake — and most automated alternatives can't register 
+          +a new face without freezing the feed. I built a real-time YOLO
+          +v8n + OpenCV pipeline with facenet-pytorch embeddings and a Ce
+          +ntroidTracker for multi-face tracking, plus a non-blocking tki
+          +nter dialog that lets a new person self-register live, mid-str
+          +eam, with zero interruption to detection.</p>                 
+      353 +        <div class="project-tags"><span class="project-tag">YO
+          +LOv8n</span><span class="project-tag">OpenCV</span><span class
+          +="project-tag">facenet-pytorch</span><span class="project-tag"
+          +>CentroidTracker</span></div>                                 
+      354          <div class="project-metrics"><span class="metric-chip"
+           >real-time</span><span class="metric-chip">live self-registrat
+           ion</span></div>
+      298 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      299 -      </div>                                                  
+      300 -                                                              
+      301 -      <div class="project-card">                              
+      302 -        <div class="project-head">                            
+      303 -          <h3 class="project-title">ChanakyaOS — AI-Powered Ca
+          -reer Operating System</h3>                                    
+      355 +        <div class="project-actions">                         
+      356 +          <a href="https://github.com/dsrivastava-py/FaceDetec
+          +tionAttendanceSystem" target="_blank" rel="noopener" class="pr
+          +oject-link">View Repo <i class="fa-solid fa-arrow-up-right-fro
+          +m-square"></i></a>                                            
+      357          </div>
+      305 -        <p class="project-desc"><em>"Confusion is expensive. C
+          -hoose wisdom over luck."</em> Indian students don't lack ambit
+          -ion — they lack a system. I scoped and designed a full AI-powe
+          -red career OS: a 26-page PRD, 9 core features, a 4-phase roadm
+          -ap, and a complete design spec (dark navy/gold palette, Clash 
+          -Display/Satoshi typography, bento grid layout).</p>           
+      306 -        <div class="project-tags"><span class="project-tag">Pr
+          -oduct Strategy</span><span class="project-tag">PRD</span><span
+          - class="project-tag">Design Systems</span><span class="project
+          --tag">TypeScript</span></div>                                 
+      307 -        <div class="project-metrics"><span class="metric-chip"
+          ->26-page PRD</span><span class="metric-chip">9 core features</
+          -span></div>                                                   
+      308 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      309 -      </div>                                                  
+      358 +      </article>                                              
+      359  
+      311 -      <div class="project-card">                              
+      360 +      <!-- Railway -->                                        
+      361 +      <article class="project-card">                          
+      362 +        <div class="project-media">                           
+      363 +          <img src="assets/diagram-railway.svg" alt="Railway o
+          +ps schematic: booking data to ETL to MySQL to analytics on tic
+          +keting, capacity and revenue" loading="lazy" width="600" heigh
+          +t="300">                                                      
+      364 +        </div>                                                
+      365          <div class="project-head">
+      366            <h3 class="project-title">Railway Management System<
+           /h3>
+      367 +          <span class="project-date">2024</span>              
+      368          </div>
+      315 -        <p class="project-desc">Most student "booking system" 
+          -projects are toy CRUD apps. I built a simulated IRCTC-style Ra
+          -ilway Operations Analytics and Ticket Booking System with auto
+          -mated ETL, MySQL integration, and visual analytics layered on 
+          -top to optimize ticketing, capacity, and revenue.</p>         
+      369 +        <p class="project-desc">Most student "booking system" 
+          +projects are toy CRUD apps. I built a simulated IRCTC-style Ra
+          +ilway Operations Analytics &amp; Ticket Booking System with au
+          +tomated ETL, MySQL integration, and a visual analytics layer t
+          +o optimize ticketing, capacity, and revenue.</p>              
+      370          <div class="project-tags"><span class="project-tag">Py
+           thon</span><span class="project-tag">MySQL</span><span class="
+           project-tag">ETL</span><span class="project-tag">Analytics</sp
+           an></div>
+      371          <div class="project-metrics"><span class="metric-chip"
+           >simulated ops pipeline</span></div>
+      318 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      319 -      </div>                                                  
+      372 +        <div class="project-actions">                         
+      373 +          <a href="https://github.com/dsrivastava-py/RailwayMa
+          +nagementSystem" target="_blank" rel="noopener" class="project-
+          +link">View Repo <i class="fa-solid fa-arrow-up-right-from-squa
+          +re"></i></a>                                                  
+      374 +        </div>                                                
+      375 +      </article>                                              
+      376  
+      321 -      <div class="project-card">                              
+      377 +      <!-- Retail Sales Forecast -->                          
+      378 +      <article class="project-card">                          
+      379 +        <div class="project-media">                           
+      380 +          <img src="assets/diagram-retail.svg" alt="Retail for
+          +ecast schematic: sales history to ETL to scikit-learn model to
+          + forecast evaluated on held-out periods" loading="lazy" width=
+          +"600" height="300">                                           
+      381 +        </div>                                                
+      382          <div class="project-head">
+      323 -          <h3 class="project-title">ET AI Hackathon 2026 — Liv
+          -e Build</h3>                                                  
+      324 -          <span class="project-status">IN PROGRESS</span>     
+      383 +          <h3 class="project-title">ETL &amp; Sales Forecastin
+          +g — Retail</h3>                                               
+      384 +          <span class="project-date">2024</span>              
+      385          </div>
+      326 -        <p class="project-desc">Currently building toward the 
+          -ET AI Hackathon 2026 — converted the full problem statement in
+          -to a structured analysis pipeline (Claude Code prompt chain fo
+          -r idea evaluation) and a React/Tailwind/Vite dashboard visuali
+          -zing the resulting report.</p>                                
+      327 -        <div class="project-tags"><span class="project-tag">Ja
+          -vaScript</span><span class="project-tag">React</span><span cla
+          -ss="project-tag">Tailwind</span><span class="project-tag">Vite
+          -</span></div>                                                 
+      328 -        <div class="project-metrics"><span class="metric-chip"
+          ->🟢 in progress</span></div>                                  
+      329 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repo <i class="
+          -fa-solid fa-arrow-up-right-from-square"></i></a>              
+      330 -      </div>                                                  
+      386 +        <p class="project-desc">Demand forecasting for a retai
+          +l client, with an automated ETL front-end feeding a scikit-lea
+          +rn pipeline. Evaluated on held-out periods so the forecast sta
+          +ys honest for inventory and capacity planning — not just a goo
+          +d-looking fit on training data.</p>                           
+      387 +        <div class="project-tags"><span class="project-tag">Py
+          +thon</span><span class="project-tag">Scikit-learn</span><span 
+          +class="project-tag">ETL</span></div>                          
+      388 +        <div class="project-metrics"><span class="metric-chip"
+          +>demand forecasting</span></div>                              
+      389 +        <div class="project-actions">                         
+      390 +          <a href="https://github.com/dsrivastava-py/RetailSal
+          +esForecast" target="_blank" rel="noopener" class="project-link
+          +">View Repo <i class="fa-solid fa-arrow-up-right-from-square">
+          +</i></a>                                                      
+      391 +        </div>                                                
+      392 +      </article>                                              
+      393  
+      332 -      <div class="project-card">                              
+      394 +      <!-- Credit Default -->                                 
+      395 +      <article class="project-card">                          
+      396 +        <div class="project-media">                           
+      397 +          <img src="assets/diagram-credit.svg" alt="Credit-def
+          +ault schematic: borrower features to feature engineering to cl
+          +assifier evaluated with ROC-AUC and precision/recall" loading=
+          +"lazy" width="600" height="300">                              
+      398 +        </div>                                                
+      399          <div class="project-head">
+      334 -          <h3 class="project-title">Quant Lab — Case Studies</
+          -h3>                                                           
+      400 +          <h3 class="project-title">Credit Default Prediction<
+          +/h3>                                                          
+      401 +          <span class="project-date">2024</span>              
+      402          </div>
+      336 -        <p class="project-desc">Retail Sales Forecast · Credit
+          - Default Prediction — two smaller Python/ML case studies in de
+          -mand forecasting and credit-risk classification. Bundled here 
+          -as one card; both repos linked individually.</p>              
+      337 -        <div class="project-tags"><span class="project-tag">Py
+          -thon</span><span class="project-tag">Scikit-learn</span></div>
+      338 -        <div class="project-metrics"><span class="metric-chip"
+          ->forecasting</span><span class="metric-chip">credit-risk</span
+          -></div>                                                       
+      339 -        <a href="https://github.com/dsrivastava-py" target="_b
+          -lank" rel="noopener" class="project-link">View Repos <i class=
+          -"fa-solid fa-arrow-up-right-from-square"></i></a>             
+      340 -      </div>                                                  
+      403 +        <p class="project-desc">Credit-risk classification on 
+          +borrower features — feature engineering, class-imbalance handl
+          +ing, and honest model evaluation with ROC-AUC and precision/re
+          +call to flag likely defaulters before they roll over.</p>     
+      404 +        <div class="project-tags"><span class="project-tag">Py
+          +thon</span><span class="project-tag">Scikit-learn</span><span 
+          +class="project-tag">Model Evaluation</span></div>             
+      405 +        <div class="project-metrics"><span class="metric-chip"
+          +>credit-risk</span></div>                                     
+      406 +        <div class="project-actions">                         
+      407 +          <a href="https://github.com/dsrivastava-py/CreditDef
+          +ault" target="_blank" rel="noopener" class="project-link">View
+          + Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></
+          +a>                                                            
+      408 +        </div>                                                
+      409 +      </article>                                              
+      410 +                                                              
+      411 +      <!-- ChanakyaOS -->                                     
+      412 +      <article class="project-card">                          
+      413 +        <div class="project-media">                           
+      414 +          <img src="assets/diagram-chanakya.svg" alt="Chanakya
+          +OS schematic: product scope with PRD, nine core features, four
+          +-phase roadmap and a design system" loading="lazy" width="600"
+          + height="300">                                                
+      415 +        </div>                                                
+      416 +        <div class="project-head">                            
+      417 +          <h3 class="project-title">ChanakyaOS — AI Career Ope
+          +rating System</h3>                                            
+      418 +          <span class="project-date">2025</span>              
+      419 +        </div>                                                
+      420 +        <p class="project-desc"><em>"Confusion is expensive. C
+          +hoose wisdom over luck."</em> Indian students don't lack ambit
+          +ion — they lack a system. I scoped and designed a full AI-powe
+          +red career OS: a 26-page PRD, 9 core features, a 4-phase roadm
+          +ap, and a complete design spec (palette, typography, bento-gri
+          +d layout).</p>                                                
+      421 +        <div class="project-tags"><span class="project-tag">Pr
+          +oduct Strategy</span><span class="project-tag">PRD</span><span
+          + class="project-tag">Design Systems</span></div>              
+      422 +        <div class="project-metrics"><span class="metric-chip"
+          +>26-page PRD</span><span class="metric-chip">9 core features</
+          +span></div>                                                   
+      423 +        <div class="project-actions">                         
+      424 +          <a href="https://github.com/dsrivastava-py/ChanakyaO
+          +S" target="_blank" rel="noopener" class="project-link">View Re
+          +po <i class="fa-solid fa-arrow-up-right-from-square"></i></a> 
+      425 +        </div>                                                
+      426 +      </article>                                              
+      427 +                                                              
+      428      </div>
+      429    </div>
+      430  </section>
+     ...
+      434    <div class="section-inner">
+      435      <div class="reveal-on-scroll">
+      436        <div class="section-num">04 — PLAYGROUND</div>
+      350 -      <h2 class="section-title">Don't read the résumé.<br><em>
+          -Drag the math.</em></h2>                                      
+      351 -      <p class="section-kicker">Five interactive modules. Each
+          - one proves a different muscle — regression, classification th
+          -resholds, operational cascades, ML literacy, and a live termin
+          -al session. No animated demos for animation's sake.</p>       
+      437 +      <h2 class="section-title">Don't read the résumé.<br><em>
+          +Operate the work.</em></h2>                                   
+      438 +      <p class="section-kicker">Three things you can actually 
+          +run — a cost-sensitive collections simulator, a retrieval demo
+          + over my own work, and live density clustering — plus the pipe
+          +line they sit inside. Real algorithms; illustrative data is al
+          +ways labeled as such.</p>                                     
+      439      </div>
+      440  
+      441      <div class="playground-modules">
+      442  
+      356 -      <!-- MODULE 01: Regression Playground -->               
+      357 -      <div class="module reveal-on-scroll" id="mod-regression"
+          ->                                                             
+      443 +      <!-- MODULE 01: Collections Desk -->                    
+      444 +      <div class="module reveal-on-scroll" id="mod-collections
+          +">                                                            
+      445          <div class="module-header">
+      359 -          <div class="section-num">01 — THE MODEL</div>       
+      360 -          <h3 class="section-title" style="font-size:clamp(28p
+          -x,3.5vw,40px);">Live regression. <em>Drag any point.</em></h3>
+      446 +          <div class="section-num">04.1 — THE COLLECTIONS DESK
+          +</div>                                                        
+      447 +          <h3 class="section-title" style="font-size:clamp(28p
+          +x,3.5vw,40px);">You can't call everyone. <em>Where's the money
+          +?</em></h3>                                                   
+      448          </div>
+      449          <div class="module-grid">
+      450            <div class="module-canvas">
+      364 -            <svg id="reg-svg" viewBox="0 0 500 380" style="wid
+          -th:100%;height:100%;" aria-label="Draggable regression scatter
+          - plot">                                                       
+      365 -              <g id="reg-grid" stroke="var(--border)" stroke-w
+          -idth="0.5"></g>                                               
+      366 -              <line x1="50" y1="340" x2="470" y2="340" stroke=
+          -"var(--border-strong)" stroke-width="1.5"/>                   
+      367 -              <line x1="50" y1="30" x2="50" y2="340" stroke="v
+          -ar(--border-strong)" stroke-width="1.5"/>                     
+      368 -              <text x="470" y="358" font-family="JetBrains Mon
+          -o" font-size="10" fill="var(--muted)" text-anchor="end">x</tex
+          -t>                                                            
+      369 -              <text x="30" y="40" font-family="JetBrains Mono"
+          - font-size="10" fill="var(--muted)" text-anchor="end">y</text>
+      370 -              <line id="reg-line" stroke="var(--accent)" strok
+          -e-width="2.5" stroke-linecap="round"/>                        
+      371 -              <g id="reg-points"></g>                         
+      451 +            <div class="cd-net-wrap">                         
+      452 +              <div class="cd-net-label">NET RECOVERED</div>   
+      453 +              <div class="cd-net" id="cd-net">₹0</div>        
+      454 +            </div>                                            
+      455 +            <svg id="cd-svg" viewBox="0 0 480 300" style="widt
+          +h:100%;height:auto;" aria-label="Net recovery versus calling b
+          +udget, with the profit-maximising optimum marked" role="img"> 
+      456 +              <g id="cd-grid" stroke="var(--border)" stroke-wi
+          +dth="0.5"></g>                                                
+      457 +              <line id="cd-zero" stroke="var(--border-strong)"
+          + stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>      
+      458 +              <line id="cd-opt-line" stroke="var(--accent-3)" 
+          +stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>       
+      459 +              <path id="cd-curve" fill="none" stroke="var(--ac
+          +cent)" stroke-width="2.5"/>                                   
+      460 +              <circle id="cd-opt" r="5" fill="var(--accent-3)"
+          + stroke="var(--bg)" stroke-width="1.5"/>                      
+      461 +              <circle id="cd-dot" r="6" fill="var(--accent)" s
+          +troke="var(--bg)" stroke-width="2"/>                          
+      462 +              <text x="56" y="16" font-family="JetBrains Mono"
+          + font-size="9" fill="var(--muted)">net ₹</text>               
+      463 +              <text x="460" y="296" font-family="JetBrains Mon
+          +o" font-size="9" fill="var(--muted)" text-anchor="end">account
+          +s called →</text>                                             
+      464              </svg>
+      465 +            <div class="slider-wrap">                         
+      466 +              <input type="range" min="0" max="1000" value="20
+          +0" step="10" class="slider" id="cd-budget" aria-label="Calling
+          + budget: number of accounts to call">                         
+      467 +              <div class="slider-label">                      
+      468 +                <span>calling budget</span>                   
+      469 +                <span class="slider-val"><span id="cd-budget-v
+          +al">200</span> accounts</span>                                
+      470 +              </div>                                          
+      471 +            </div>                                            
+      472 +            <button type="button" class="cd-jump" id="cd-jump"
+          +>Jump to the profit-maximising budget <i class="fa-solid fa-ar
+          +row-right" style="font-size:10px;"></i></button>              
+      473            </div>
+      474            <div class="module-readout">
+      375 -            <div class="readout-row"><span class="readout-labe
+          -l">Slope (m)</span><span class="readout-val" id="reg-slope">—<
+          -/span></div>                                                  
+      376 -            <div class="readout-row"><span class="readout-labe
+          -l">Intercept (b)</span><span class="readout-val" id="reg-inter
+          -cept">—</span></div>                                          
+      377 -            <div class="readout-row"><span class="readout-labe
+          -l">R²</span><span class="readout-val" id="reg-r2">—</span></di
+          -v>                                                            
+      378 -            <div class="readout-row"><span class="readout-labe
+          -l">Points</span><span class="readout-val" id="reg-count">18</s
+          -pan></div>                                                    
+      475 +            <div class="cd-left" id="cd-left" style="display:n
+          +one;">You left <strong id="cd-left-val">₹0</strong> on the tab
+          +le — the optimum is marked in mint.</div>                     
+      476 +            <div class="confusion-matrix">                    
+      477 +              <div class="cm-cell cm-tp"><div class="cm-num" i
+          +d="cdm-tp">₹0</div><div class="cm-lbl">Recovered · called &amp
+          +; paid</div></div>                                            
+      478 +              <div class="cm-cell cm-fp"><div class="cm-num" i
+          +d="cdm-fp">₹0</div><div class="cm-lbl">Wasted · called, no pay
+          +</div></div>                                                  
+      479 +              <div class="cm-cell cm-fn"><div class="cm-num" i
+          +d="cdm-fn">₹0</div><div class="cm-lbl">Missed · would've paid<
+          +/div></div>                                                   
+      480 +              <div class="cm-cell cm-tn"><div class="cm-num" i
+          +d="cdm-tn">₹0</div><div class="cm-lbl">Saved · correctly skipp
+          +ed</div></div>                                                
+      481 +            </div>                                            
+      482 +            <div class="readout-row"><span class="readout-labe
+          +l">Accounts called</span><span class="readout-val" id="cd-call
+          +ed">—</span></div>                                            
+      483 +            <div class="readout-row"><span class="readout-labe
+          +l">Recovered / wasted calls</span><span class="readout-val"><s
+          +pan id="cd-recovered">—</span> / <span id="cd-wasted">—</span>
+          +</span></div>                                                 
+      484 +            <div class="readout-row"><span class="readout-labe
+          +l">Gross recovered</span><span class="readout-val" id="cd-gros
+          +s">—</span></div>                                             
+      485 +            <div class="readout-row"><span class="readout-labe
+          +l">Cost of calling</span><span class="readout-val" id="cd-cost
+          +">—</span></div>                                              
+      486            </div>
+      487          </div>
+      381 -        <p class="module-caption">This is the same mechanic be
+          -hind the debt-recovery model below — except that one has 60,00
+          -0 points, not 18.</p>                                         
+      488 +        <p class="module-caption">The optimal threshold is a ₹
+          +-decision, not 0.5 — net recovery peaks well before "call ever
+          +yone." Illustrative distribution modeled on the real project's
+          + score profile (seeded, reproducible) — not live customer data
+          +.</p>                                                         
+      489        </div>
+      490  
+      384 -      <!-- MODULE 02: Threshold Simulator -->                 
+      385 -      <div class="module reveal-on-scroll" id="mod-threshold">
+      491 +      <!-- MODULE 02: Ask My Work (RAG) -->                   
+      492 +      <div class="module reveal-on-scroll" id="mod-rag">      
+      493          <div class="module-header">
+      387 -          <div class="section-num">02 — THE THRESHOLD</div>   
+      388 -          <h3 class="section-title" style="font-size:clamp(28p
+          -x,3.5vw,40px);">Move the threshold. <em>Watch precision and re
+          -call trade.</em></h3>                                         
+      494 +          <div class="section-num">04.2 — ASK MY WORK</div>   
+      495 +          <h3 class="section-title" style="font-size:clamp(28p
+          +x,3.5vw,40px);">Ask a question. <em>Retrieve the work.</em></h
+          +3>                                                            
+      496          </div>
+      497 +        <div class="rag-shell">                               
+      498 +          <form id="rag-form" class="rag-form" autocomplete="o
+          +ff">                                                          
+      499 +            <i class="fa-solid fa-magnifying-glass"></i>      
+      500 +            <input type="text" id="rag-q" placeholder="e.g. wh
+          +o has done credit risk? what's the RAG stack?" aria-label="Ask
+          + a question about Devansh's work">                            
+      501 +            <button type="submit" class="btn-primary">Ask</but
+          +ton>                                                          
+      502 +          </form>                                             
+      503 +          <div class="rag-chips">                             
+      504 +            <button type="button" class="rag-chip" data-q="Who
+          + has done credit risk work?">credit risk</button>             
+      505 +            <button type="button" class="rag-chip" data-q="Wha
+          +t is the RAG stack?">RAG stack</button>                       
+      506 +            <button type="button" class="rag-chip" data-q="How
+          + are demand zones found?">demand zones</button>               
+      507 +            <button type="button" class="rag-chip" data-q="Wha
+          +t did you do at Deccan AI?">Deccan AI</button>                
+      508 +          </div>                                              
+      509 +          <div class="rag-results" id="rag-results" aria-live=
+          +"polite"></div>                                               
+      510 +          <p class="module-caption" style="margin-top:8px;">Fr
+          +ont-end preview. Retrieval here ranks by keyword overlap and t
+          +he answer is stubbed; the live pipeline (bge-m3 embeddings + c
+          +osine retrieval + llama3.2 generation) drops in behind this ex
+          +act UI — backend in progress.</p>                             
+      511 +        </div>                                                
+      512 +      </div>                                                  
+      513 +                                                              
+      514 +      <!-- MODULE 03: Demand Map (DBSCAN) -->                 
+      515 +      <div class="module reveal-on-scroll" id="mod-demand">   
+      516 +        <div class="module-header">                           
+      517 +          <div class="section-num">04.3 — THE DEMAND MAP</div>
+      518 +          <h3 class="section-title" style="font-size:clamp(28p
+          +x,3.5vw,40px);">Drop demand. <em>Watch zones form.</em></h3>  
+      519 +        </div>                                                
+      520          <div class="module-grid">
+      521            <div class="module-canvas">
+      392 -            <svg id="roc-svg" viewBox="0 0 400 380" style="wid
+          -th:100%;height:100%;" aria-label="ROC curve with threshold ind
+          -icator">                                                      
+      393 -              <g id="roc-grid" stroke="var(--border)" stroke-w
+          -idth="0.5"></g>                                               
+      394 -              <line x1="50" y1="330" x2="370" y2="330" stroke=
+          -"var(--border-strong)" stroke-width="1.5"/>                   
+      395 -              <line x1="50" y1="30" x2="50" y2="330" stroke="v
+          -ar(--border-strong)" stroke-width="1.5"/>                     
+      396 -              <text x="370" y="348" font-family="JetBrains Mon
+          -o" font-size="10" fill="var(--muted)" text-anchor="end">FPR</t
+          -ext>                                                          
+      397 -              <text x="30" y="40" font-family="JetBrains Mono"
+          - font-size="10" fill="var(--muted)" text-anchor="end">TPR</tex
+          -t>                                                            
+      398 -              <line x1="50" y1="330" x2="370" y2="30" stroke="
+          -var(--muted)" stroke-width="1" stroke-dasharray="4,4" opacity=
+          -"0.4"/>                                                       
+      399 -              <path id="roc-curve" fill="none" stroke="var(--a
+          -ccent)" stroke-width="2.5"/>                                  
+      400 -              <circle id="roc-dot" r="6" fill="var(--accent)" 
+          -stroke="var(--bg)" stroke-width="2"/>                         
+      522 +            <svg id="dm-svg" viewBox="0 0 500 380" style="widt
+          +h:100%;height:auto;cursor:crosshair;" aria-label="Demand point
+          +s clustered by DBSCAN; tap to add a point" role="img">        
+      523 +              <g id="dm-hulls"></g>                           
+      524 +              <g id="dm-points"></g>                          
+      525              </svg>
+      526              <div class="slider-wrap">
+      403 -              <input type="range" min="0" max="100" value="50"
+          - class="slider" id="threshold-slider" aria-label="Decision thr
+          -eshold">                                                      
+      527 +              <input type="range" min="20" max="120" value="52
+          +" step="1" class="slider" id="dm-eps" aria-label="DBSCAN epsil
+          +on: density radius in pixels">                                
+      528                <div class="slider-label">
+      405 -                <span>threshold</span>                        
+      406 -                <span class="slider-val" id="threshold-val">0.
+          -50</span>                                                     
+      529 +                <span>epsilon (density radius)</span>         
+      530 +                <span class="slider-val" id="dm-eps-val">52px<
+          +/span>                                                        
+      531                </div>
+      532              </div>
+      533 +            <button type="button" class="cd-jump" id="dm-reset
+          +">Reset points <i class="fa-solid fa-rotate-left" style="font-
+          +size:10px;"></i></button>                                     
+      534            </div>
+      535            <div class="module-readout">
+      411 -            <div class="confusion-matrix">                    
+      412 -              <div class="cm-cell cm-tp"><div class="cm-num" i
+          -d="cm-tp">0</div><div class="cm-lbl">True Pos</div></div>     
+      413 -              <div class="cm-cell cm-fp"><div class="cm-num" i
+          -d="cm-fp">0</div><div class="cm-lbl">False Pos</div></div>    
+      414 -              <div class="cm-cell cm-fn"><div class="cm-num" i
+          -d="cm-fn">0</div><div class="cm-lbl">False Neg</div></div>    
+      415 -              <div class="cm-cell cm-tn"><div class="cm-num" i
+          -d="cm-tn">0</div><div class="cm-lbl">True Neg</div></div>     
+      416 -            </div>                                            
+      417 -            <div class="readout-row"><span class="readout-labe
+          -l">Precision</span><span class="readout-val" id="th-precision"
+          ->—</span></div>                                               
+      418 -            <div class="readout-row"><span class="readout-labe
+          -l">Recall</span><span class="readout-val" id="th-recall">—</sp
+          -an></div>                                                     
+      419 -            <div class="readout-row"><span class="readout-labe
+          -l">F1</span><span class="readout-val" id="th-f1">—</span></div
+          ->                                                             
+      536 +            <div class="readout-row"><span class="readout-labe
+          +l">Demand zones</span><span class="readout-val" id="dm-zones">
+          +—</span></div>                                                
+      537 +            <div class="readout-row"><span class="readout-labe
+          +l">Noise points</span><span class="readout-val" id="dm-noise">
+          +—</span></div>                                                
+      538 +            <div class="readout-row"><span class="readout-labe
+          +l">Budget split (top 3)</span><span class="readout-val" id="dm
+          +-split">—</span></div>                                        
+      539 +            <p style="font-size:13px;color:var(--muted);line-h
+          +eight:1.55;margin:4px 0 0;">Tap the canvas to drop demand. DBS
+          +CAN never asks "how many zones?" — it finds however many the d
+          +ensity supports and greys the rest as noise. That's why it bea
+          +ts k-means for spiky demand.</p>                              
+      540            </div>
+      541          </div>
+      422 -        <p class="module-caption">Same logic that decided whic
+          -h of 60,000 loan accounts were worth a recovery call.</p>     
+      542 +        <p class="module-caption">Real DBSCAN, running in your
+          + browser on the points you place — the same algorithm behind t
+          +he demand-heatmap project.</p>                                
+      543        </div>
+      544  
+      425 -      <!-- MODULE 03: Cascade -->                             
+      545 +      <!-- MODULE 04: The Cascade -->                         
+      546        <div class="module reveal-on-scroll" id="mod-cascade">
+      547          <div class="module-header">
+      428 -          <div class="section-num">03 — THE CASCADE</div>     
+      548 +          <div class="section-num">04.4 — THE CASCADE</div>   
+      549            <h3 class="section-title" style="font-size:clamp(28p
+           x,3.5vw,40px);">How an account <em>escalates.</em></h3>
+      550          </div>
+      551          <div class="cascade-steps" id="cascade-steps">
+     ...
+      575          </div>
+      576        </div>
+      577  
+      458 -      <!-- MODULE 04: Quiz -->                                
+      459 -      <div class="module reveal-on-scroll" id="mod-quiz">     
+      460 -        <div class="module-header">                           
+      461 -          <div class="section-num">04 — THE QUIZ</div>        
+      462 -          <h3 class="section-title" style="font-size:clamp(28p
+          -x,3.5vw,40px);">5 questions. <em>Instant feedback.</em></h3>  
+      463 -        </div>                                                
+      464 -        <div class="quiz-card" id="quiz-card">                
+      465 -          <div style="font-family:'JetBrains Mono',monospace;f
+          -ont-size:12px;color:var(--accent);margin-bottom:14px;" id="qui
+          -z-progress">QUESTION 1 / 5</div>                              
+      466 -          <div class="quiz-q" id="quiz-q"></div>              
+      467 -          <div class="quiz-opts" id="quiz-opts"></div>        
+      468 -          <div class="quiz-score">                            
+      469 -            <span>Score: <span class="acc" id="quiz-score-val"
+          ->0</span> / 5</span>                                          
+      470 -            <span>Accuracy: <span class="acc" id="quiz-acc-val
+          -">—</span></span>                                             
+      471 -          </div>                                              
+      472 -          <div class="quiz-nav">                              
+      473 -            <span style="font-family:'JetBrains Mono',monospac
+          -e;font-size:12px;color:var(--muted);" id="quiz-feedback">&nbsp
+          -;</span>                                                      
+      474 -            <button class="btn-ghost" id="quiz-next-btn" style
+          -="display:none;">Next <i class="fa-solid fa-arrow-right" style
+          -="font-size:10px;"></i></button>                              
+      475 -          </div>                                              
+      476 -        </div>                                                
+      477 -      </div>                                                  
+      478 -                                                              
+      479 -      <!-- MODULE 05: Terminal -->                            
+      480 -      <div class="module reveal-on-scroll" id="mod-terminal"> 
+      481 -        <div class="module-header">                           
+      482 -          <div class="section-num">05 — THE TERMINAL</div>    
+      483 -          <h3 class="section-title" style="font-size:clamp(28p
+          -x,3.5vw,40px);">A real <em>training run.</em></h3>            
+      484 -        </div>                                                
+      485 -        <div class="terminal-window">                         
+      486 -          <div class="terminal-head">                         
+      487 -            <div class="terminal-dot r"></div><div class="term
+          -inal-dot y"></div><div class="terminal-dot g"></div>          
+      488 -            <span class="terminal-title">devansh@kmc: ~/debt-r
+          -ecovery-model</span>                                          
+      489 -          </div>                                              
+      490 -          <div class="terminal-body" id="terminal-body"><span 
+          -class="cursor"></span></div>                                  
+      491 -        </div>                                                
+      492 -      </div>                                                  
+      493 -                                                              
+      578      </div>
+      579    </div>
+      580  </section>
+     ...
+      622        <div class="cert-card">
+      623          <div class="cert-icon"><i class="fa-solid fa-database"
+           ></i></div>
+      624          <div class="cert-info">
+      541 -          <div class="cert-name">Data Science Certification — 
+          -Ultimate Job-Ready Course</div>                               
+      625 +          <div class="cert-name">Data Science — Job-Ready Cour
+          +se</div>                                                      
+      626            <div class="cert-issuer">CodeWithHarry.com</div>
+      627            <div class="cert-date">SEP 2025</div>
+      628          </div>
+     ...
+      669        <h2 class="section-title">Wins that <em>came with a numb
+           er.</em></h2>
+      670      </div>
+      671      <div class="achv-strip reveal-on-scroll">
+      588 -      <span class="achv-chip"><i class="fa-solid fa-trophy"></
+          -i> Won Case Competitions at SRCC, Hindu &amp; KMC</span>      
+      672 +      <span class="achv-chip"><i class="fa-solid fa-trophy"></
+          +i> Case-competition wins at SRCC, Hindu &amp; KMC</span>      
+      673        <span class="achv-chip"><i class="fa-solid fa-award"></i
+           > Best Pitch Award (₹10K) — IIT Kanpur TYE-UP 2024</span>
+      674      </div>
+      675    </div>
+     ...
+      682      <div class="reveal-on-scroll">
+      683        <h2>Let's build something<br><em>that ships.</em></h2>
+      684        <p class="contact-body">If the numbers look right to you
+           , I'd be glad to walk through any of this in detail.</p>
+      601 -      <div class="contact-cta">                               
+      602 -        <a href="mailto:devansh.kmc@gmail.com" class="btn-prim
+          -ary">Email me <i class="fa-solid fa-arrow-right" style="font-s
+          -ize:11px;"></i></a>                                           
+      603 -        <a href="tel:+918736956764" class="btn-ghost">+91 8736
+          -9 56764</a>                                                   
+      604 -      </div>                                                  
+      685 +      <div class="availability"><span class="avail-dot"></span
+          +> Open to projects, internships &amp; roles · Remote or Delhi 
+          +/ Delhi-NCR · available now</div>                             
+      686 +                                                              
+      687 +      <form id="contact-form" class="contact-form" novalidate>
+      688 +        <div class="cf-row">                                  
+      689 +          <input type="text" name="name" id="cf-name" placehol
+          +der="Your name" autocomplete="name" required>                 
+      690 +          <input type="email" name="email" id="cf-email" place
+          +holder="Your email" autocomplete="email" required>            
+      691 +        </div>                                                
+      692 +        <textarea name="message" id="cf-msg" rows="4" placehol
+          +der="What do you want to build?" required></textarea>         
+      693 +        <div class="cf-actions">                              
+      694 +          <button type="submit" class="btn-primary" id="cf-sub
+          +mit">Send message <i class="fa-solid fa-arrow-right" style="fo
+          +nt-size:11px;"></i></button>                                  
+      695 +          <a href="mailto:devansh.kmc@gmail.com" class="btn-gh
+          +ost">Or email directly</a>                                    
+      696 +        </div>                                                
+      697 +      </form>                                                 
+      698 +                                                              
+      699        <div class="socials">
+      700          <a href="https://linkedin.com/in/connectwithdevansh" t
+           arget="_blank" rel="noopener" class="social-link" aria-label="
+           LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      701          <a href="https://github.com/dsrivastava-py" target="_b
+           lank" rel="noopener" class="social-link" aria-label="GitHub"><
+           i class="fa-brands fa-github"></i></a>
+      702          <a href="mailto:devansh.kmc@gmail.com" class="social-l
+           ink" aria-label="Email"><i class="fa-solid fa-envelope"></i></
+           a>
+      609 -        <a href="tel:+918736956764" class="social-link" aria-l
+          -abel="Phone"><i class="fa-solid fa-phone"></i></a>            
+      703        </div>
+      704      </div>
+      705    </div>
+      706  </section>
+      707  
+      708 +</main>                                                       
+      709 +                                                              
+      710  <!-- ============ FOOTER ============ -->
+      711  <footer class="footer">
+      712    <div class="footer-cmd">
+      713      <span class="prompt">$</span> echo <span class="ok">"built
+            by devansh, scored by random forest"</span> | sudo tee /dev/s
+           tdout
+      714    </div>
+      620 -  <div class="footer-meta">© 2025 Devansh Srivastava · Kanpur 
+          -→ Delhi · B.Com @ KMC, DU</div>                               
+      715 +  <div class="footer-meta">© 2026 Devansh Srivastava · Kanpur 
+          +→ Delhi · B.Com @ KMC, DU</div>                               
+      716  </footer>
+      717  
+      718 +<!-- ============ CASE STUDY MODAL ============ -->           
+      719 +<div class="cs-modal" id="cs-modal" role="dialog" aria-modal="
+          +true" aria-label="Project case study" aria-hidden="true">     
+      720 +  <div class="cs-backdrop"></div>                             
+      721 +  <div class="cs-panel">                                      
+      722 +    <button class="cs-close" id="cs-close" aria-label="Close c
+          +ase study"><i class="fa-solid fa-xmark"></i></button>         
+      723 +    <div class="cs-content" id="cs-content"></div>            
+      724 +  </div>                                                      
+      725 +</div>                                                        
+      726 +                                                              
+      727  <div id="toast"></div>
+      728  
+      625 -<!-- Local scripts — split from the original single-file build
+          -.                                                             
+      626 -     Load order matters: ui.js defines the global showToast() 
+          -before resume.js uses it.                                     
+      627 -     Playground modules are independent IIFEs and can load in 
+          -any order among themselves. -->                               
+      729 +<!-- Local scripts. ui.js defines showToast() before contact.j
+          +s uses it.                                                    
+      730 +     Playground modules are independent IIFEs. -->            
+      731  <script src="js/theme.js"></script>
+      732  <script src="js/ui.js"></script>
+      630 -<script src="js/resume.js"></script>                          
+      733  <script src="js/hero.js"></script>
+      632 -<script src="js/playground/regression.js"></script>           
+      633 -<script src="js/playground/threshold.js"></script>            
+      734 +<script src="js/contact.js"></script>                         
+      735 +<script src="js/casestudy.js"></script>                       
+      736 +<script src="js/playground/collections.js"></script>          
+      737 +<script src="js/playground/rag.js"></script>                  
+      738 +<script src="js/playground/demandmap.js"></script>            
+      739  <script src="js/playground/cascade.js"></script>
+      635 -<script src="js/playground/quiz.js"></script>                 
+      636 -<script src="js/playground/terminal.js"></script>             
+      740  </body>
+      741  </html>
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Wiring aria-pressed into theme toggle, then rewriting playground.css for the
+  new modules.
+
+● Update(js\theme.js)
+  ⎿  Added 5 lines, removed 1 line
+      13  
+      14  function setTheme(theme) {
+      15    root.setAttribute('data-theme', theme);
+      16 -  themeBtns.forEach(b => b.classList.toggle('active', b.dataset
+         -.theme === theme));                                            
+      16 +  themeBtns.forEach(b => {                                     
+      17 +    const on = b.dataset.theme === theme;                      
+      18 +    b.classList.toggle('active', on);                          
+      19 +    b.setAttribute('aria-pressed', on ? 'true' : 'false');     
+      20 +  });                                                          
+      21    try { localStorage.setItem('ds-theme', theme); } catch(e) {}
+      22    // brief transition flash
+      23    document.body.classList.add('theme-anim');  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(css\playground.css)
+  ⎿  Added 67 lines, removed 68 lines
+       1  /* ============================================================
+       2 -   playground.css — The interactive "Data Playground" section: 
+       3 -   module shells, live-regression scatter, threshold slider +  
+       4 -   confusion matrix, DPD cascade steps, quiz cards, and the    
+       5 -   fake terminal window.                                       
+       6 -   Extracted verbatim from index.html.                         
+       2 +   playground.css — The interactive "Data Playground":         
+       3 +   module shells, the Collections Desk (₹ decision simulator), 
+       4 +   Ask My Work (retrieval preview), the Demand Map (DBSCAN),   
+       5 +   the DPD Cascade, plus the shared slider + confusion matrix. 
+       6     ============================================================
+           */
+       7  
+       9 -/* ============ PLAYGROUND ============ */                     
+       8 +/* ============ PLAYGROUND SHELL ============ */               
+       9  .playground { background: var(--bg-elev); border-top: 1px solid
+           var(--border); border-bottom: 1px solid var(--border); }
+      10  .playground-modules { margin-top: 64px; display: flex; flex-dir
+          ection: column; gap: 80px; }
+      12 -.module { }                                                    
+      11  .module-header { margin-bottom: 32px; }
+      12  .module-grid { display: grid; grid-template-columns: 1fr 1fr; g
+          ap: 24px; align-items: stretch; }
+      13  .module-canvas {
+      14    background: var(--bg-card); border: 1px solid var(--border); 
+          border-radius: 14px;
+      17 -  padding: 20px; min-height: 360px; position: relative;        
+      15 +  padding: 20px; min-height: 360px; position: relative; display
+         +: flex; flex-direction: column;                                
+      16  }
+      17  .module-readout {
+      18    background: var(--bg-card); border: 1px solid var(--border); 
+          border-radius: 14px; padding: 24px;
+      19    display: flex; flex-direction: column; gap: 16px;
+      20  }
+      23 -.readout-row { display: flex; justify-content: space-between; a
+         -lign-items: baseline; padding-bottom: 12px; border-bottom: 1px 
+         -solid var(--border); }                                         
+      21 +.readout-row { display: flex; justify-content: space-between; a
+         +lign-items: baseline; padding-bottom: 12px; border-bottom: 1px 
+         +solid var(--border); gap: 12px; }                              
+      22  .readout-row:last-child { border-bottom: none; }
+      23  .readout-label { font-family: 'JetBrains Mono', monospace; font
+          -size: 12px; color: var(--muted); text-transform: uppercase; le
+          tter-spacing: 0.06em; }
+      26 -.readout-val { font-family: 'JetBrains Mono', monospace; font-s
+         -ize: 22px; font-weight: 700; color: var(--accent); }           
+      27 -.module-caption { font-size: 14px; color: var(--muted); line-he
+         -ight: 1.55; font-style: italic; margin-top: 18px; text-align: c
+         -enter; max-width: 720px; margin-left: auto; margin-right: auto;
+         - }                                                             
+      24 +.readout-val { font-family: 'JetBrains Mono', monospace; font-s
+         +ize: 20px; font-weight: 700; color: var(--accent); text-align: 
+         +right; }                                                       
+      25 +.module-caption { font-size: 14px; color: var(--muted); line-he
+         +ight: 1.55; font-style: italic; margin-top: 18px; text-align: c
+         +enter; max-width: 760px; margin-left: auto; margin-right: auto;
+         + }                                                             
+      26  
+      29 -/* Regression points */                                        
+      30 -.drag-pt { cursor: grab; transition: r 120ms ease; }           
+      31 -.drag-pt:hover { r: 8; }                                       
+      32 -.drag-pt:active { cursor: grabbing; }                          
+      33 -                                                               
+      34 -/* Threshold slider */                                         
+      35 -.slider-wrap { padding: 16px 0; }                              
+      27 +/* ============ SHARED SLIDER ============ */                  
+      28 +.slider-wrap { padding: 16px 0 6px; margin-top: auto; }        
+      29  .slider {
+      30    width: 100%; -webkit-appearance: none; appearance: none; heig
+          ht: 6px;
+      31    background: var(--bg-card-2); border-radius: 3px; outline: no
+          ne; cursor: pointer;
+      32  }
+      33  .slider::-webkit-slider-thumb { -webkit-appearance: none; appea
+          rance: none; width: 20px; height: 20px; border-radius: 50%; bac
+          kground: var(--accent); cursor: pointer; box-shadow: 0 0 0 4px 
+          color-mix(in srgb, var(--accent) 25%, transparent); }
+      34  .slider::-moz-range-thumb { width: 20px; height: 20px; border-r
+          adius: 50%; background: var(--accent); cursor: pointer; border:
+           none; }
+      35 +.slider:focus-visible { outline: 2px solid var(--accent); outli
+         +ne-offset: 4px; }                                              
+      36  .slider-label { display: flex; justify-content: space-between; 
+          font-family: 'JetBrains Mono', monospace; font-size: 12px; colo
+          r: var(--muted); margin-top: 10px; }
+      43 -.slider-val { color: var(--accent); font-weight: 700; font-size
+         -: 16px; }                                                      
+      37 +.slider-val { color: var(--accent); font-weight: 700; font-size
+         +: 15px; }                                                      
+      38  
+      45 -.confusion-matrix { display: grid; grid-template-columns: 1fr 1
+         -fr; gap: 6px; margin-top: 12px; }                              
+      39 +/* ============ CONFUSION MATRIX (now in ₹) ============ */    
+      40 +.confusion-matrix { display: grid; grid-template-columns: 1fr 1
+         +fr; gap: 6px; }                                                
+      41  .cm-cell { padding: 14px 10px; border-radius: 8px; text-align: 
+          center; font-family: 'JetBrains Mono', monospace; }
+      47 -.cm-cell .cm-num { font-size: 22px; font-weight: 700; }        
+      48 -.cm-cell .cm-lbl { font-size: 10px; color: var(--muted); margin
+         --top: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+      42 +.cm-cell .cm-num { font-size: 17px; font-weight: 700; letter-sp
+         +acing: -0.01em; }                                              
+      43 +.cm-cell .cm-lbl { font-size: 9.5px; color: var(--muted); margi
+         +n-top: 4px; text-transform: uppercase; letter-spacing: 0.04em; 
+         +line-height: 1.35; }                                           
+      44  .cm-tp { background: color-mix(in srgb, var(--accent-3) 18%, tr
+          ansparent); color: var(--accent-3); border: 1px solid var(--acc
+          ent-3); }
+      45  .cm-tn { background: color-mix(in srgb, var(--accent-3) 12%, tr
+          ansparent); color: var(--accent-3); border: 1px solid color-mix
+          (in srgb, var(--accent-3) 50%, transparent); }
+      46  .cm-fp { background: color-mix(in srgb, var(--accent-2) 16%, tr
+          ansparent); color: var(--accent-2); border: 1px solid var(--acc
+          ent-2); }
+      47  .cm-fn { background: color-mix(in srgb, var(--accent-2) 12%, tr
+          ansparent); color: var(--accent-2); border: 1px solid color-mix
+          (in srgb, var(--accent-2) 50%, transparent); }
+      48  
+      54 -/* Cascade steps */                                            
+      49 +/* ============ MODULE A: COLLECTIONS DESK ============ */     
+      50 +.cd-net-wrap { text-align: center; margin-bottom: 8px; }       
+      51 +.cd-net-label { font-family: 'JetBrains Mono', monospace; font-
+         +size: 11px; color: var(--muted); text-transform: uppercase; let
+         +ter-spacing: 0.1em; }                                          
+      52 +.cd-net { font-family: 'JetBrains Mono', monospace; font-size: 
+         +clamp(30px, 4vw, 44px); font-weight: 700; color: var(--accent-3
+         +); letter-spacing: -0.02em; line-height: 1.1; transition: color
+         + 120ms ease; }                                                 
+      53 +.cd-jump {                                                     
+      54 +  font-family: 'JetBrains Mono', monospace; font-size: 12px; co
+         +lor: var(--accent); background: transparent;                   
+      55 +  border: 1px dashed var(--border-strong); border-radius: 6px; 
+         +padding: 8px 12px; cursor: pointer;                            
+      56 +  margin-top: 12px; transition: all 180ms ease; display: inline
+         +-flex; align-items: center; gap: 8px; align-self: flex-start;  
+      57 +}                                                              
+      58 +.cd-jump:hover { border-color: var(--accent); background: color
+         +-mix(in srgb, var(--accent) 10%, transparent); }               
+      59 +.cd-left {                                                     
+      60 +  font-size: 13px; line-height: 1.5; color: var(--fg); backgrou
+         +nd: color-mix(in srgb, var(--accent-4) 12%, transparent);      
+      61 +  border: 1px solid var(--accent-4); border-radius: 8px; paddin
+         +g: 12px 14px; font-family: 'JetBrains Mono', monospace;        
+      62 +}                                                              
+      63 +.cd-left strong { color: var(--accent-4); }                    
+      64 +                                                               
+      65 +/* ============ MODULE B: ASK MY WORK (RAG) ============ */    
+      66 +.rag-shell { max-width: 820px; }                               
+      67 +.rag-form { display: flex; align-items: center; gap: 10px; back
+         +ground: var(--bg-card); border: 1px solid var(--border-strong);
+         + border-radius: 12px; padding: 10px 14px; }                    
+      68 +.rag-form i { color: var(--muted); font-size: 15px; }          
+      69 +.rag-form input {                                              
+      70 +  flex: 1; background: transparent; border: none; outline: none
+         +; color: var(--fg);                                            
+      71 +  font-family: 'Space Grotesk', sans-serif; font-size: 15px;   
+      72 +}                                                              
+      73 +.rag-form input::placeholder { color: var(--muted); }          
+      74 +.rag-form:focus-within { border-color: var(--accent); }        
+      75 +.rag-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-t
+         +op: 12px; }                                                    
+      76 +.rag-chip {                                                    
+      77 +  font-family: 'JetBrains Mono', monospace; font-size: 12px; pa
+         +dding: 5px 11px; cursor: pointer;                              
+      78 +  background: var(--bg-card-2); border: 1px solid var(--border)
+         +; border-radius: 999px; color: var(--muted);                   
+      79 +  transition: all 160ms ease;                                  
+      80 +}                                                              
+      81 +.rag-chip:hover { border-color: var(--accent); color: var(--acc
+         +ent); }                                                        
+      82 +.rag-results { margin-top: 20px; display: flex; flex-direction:
+         + column; gap: 12px; }                                          
+      83 +.rag-answer { background: var(--bg-card); border: 1px solid var
+         +(--border); border-left: 3px solid var(--accent-3); border-radi
+         +us: 10px; padding: 16px 18px; font-size: 15px; line-height: 1.5
+         +5; }                                                           
+      84 +.rag-tag { font-family: 'JetBrains Mono', monospace; font-size:
+         + 10px; text-transform: uppercase; letter-spacing: 0.08em; color
+         +: var(--accent-4); border: 1px solid var(--accent-4); border-ra
+         +dius: 4px; padding: 2px 6px; margin-right: 10px; }             
+      85 +.rag-note { color: var(--muted); font-style: italic; font-size:
+         + 13px; }                                                       
+      86 +.rag-chunks-label { font-family: 'JetBrains Mono', monospace; f
+         +ont-size: 11px; text-transform: uppercase; letter-spacing: 0.08
+         +em; color: var(--muted); margin-top: 4px; }                    
+      87 +.rag-chunk { background: var(--bg-card); border: 1px solid var(
+         +--border); border-radius: 10px; padding: 14px 16px; transition:
+         + border-color 180ms ease; }                                    
+      88 +.rag-chunk:hover { border-color: var(--border-strong); }       
+      89 +.rag-chunk-head { display: flex; justify-content: space-between
+         +; align-items: center; margin-bottom: 6px; gap: 12px; }        
+      90 +.rag-src { font-family: 'JetBrains Mono', monospace; font-size:
+         + 12px; color: var(--accent); font-weight: 600; }               
+      91 +.rag-sim { font-family: 'JetBrains Mono', monospace; font-size:
+         + 11px; color: var(--muted); border: 1px solid var(--border); bo
+         +rder-radius: 4px; padding: 2px 7px; }                          
+      92 +.rag-chunk-text { font-size: 14px; line-height: 1.6; color: var
+         +(--muted); }                                                   
+      93 +.rag-chunk-text mark { background: color-mix(in srgb, var(--acc
+         +ent) 24%, transparent); color: var(--fg); border-radius: 2px; p
+         +adding: 0 2px; }                                               
+      94 +.rag-empty { font-family: 'JetBrains Mono', monospace; font-siz
+         +e: 13px; color: var(--muted); padding: 12px 0; }               
+      95 +                                                               
+      96 +/* ============ MODULE D: CASCADE ============ */              
+      97  .cascade-steps { display: flex; flex-direction: column; gap: 12
+          px; }
+      98  .cascade-step {
+      99    background: var(--bg-card); border: 1px solid var(--border); 
+          border-radius: 12px;
+     ...
+      108  .cascade-step-num { font-family: 'JetBrains Mono', monospace; 
+           font-size: 13px; color: var(--accent); font-weight: 700; }
+      109  .cascade-step-title { font-family: 'JetBrains Mono', monospace
+           ; font-size: 14px; font-weight: 600; }
+      110  .cascade-step-body { font-size: 14px; color: var(--muted); lin
+           e-height: 1.5; }
+       69 -.cascade-cta { font-family: 'JetBrains Mono', monospace; font-
+          -size: 13px; color: var(--accent); margin-top: 16px; cursor: po
+          -inter; display: inline-flex; align-items: center; gap: 8px; } 
+       70 -.cascade-cta.disabled { opacity: 0.4; pointer-events: none; } 
+       71 -                                                              
+       72 -/* Quiz */                                                    
+       73 -.quiz-card {                                                  
+       74 -  background: var(--bg-card); border: 1px solid var(--border);
+          - border-radius: 14px;                                         
+       75 -  padding: 28px; transition: all 250ms ease;                  
+       76 -}                                                             
+       77 -.quiz-q { font-family: 'Fraunces', serif; font-variation-setti
+          -ngs: 'opsz' 144; font-size: 21px; line-height: 1.35; margin-bo
+          -ttom: 20px; font-weight: 500; }                               
+       78 -.quiz-opts { display: flex; flex-direction: column; gap: 10px;
+          - }                                                            
+       79 -.quiz-opt {                                                   
+       80 -  font-family: 'Space Grotesk', sans-serif; font-size: 15px; t
+          -ext-align: left;                                              
+       81 -  background: var(--bg-card-2); border: 1px solid var(--border
+          -); color: var(--fg);                                          
+       82 -  padding: 14px 18px; border-radius: 10px; cursor: pointer; tr
+          -ansition: all 200ms ease;                                     
+       83 -}                                                             
+       84 -.quiz-opt:hover:not(.locked) { border-color: var(--accent); tr
+          -ansform: translateX(4px); }                                   
+       85 -.quiz-opt.correct { background: color-mix(in srgb, var(--accen
+          -t-3) 16%, transparent); border-color: var(--accent-3); color: 
+          -var(--accent-3); }                                            
+       86 -.quiz-opt.wrong { background: color-mix(in srgb, var(--accent-
+          -2) 14%, transparent); border-color: var(--accent-2); color: va
+          -r(--accent-2); }                                              
+       87 -.quiz-opt.locked { cursor: default; }                         
+       88 -.quiz-score {                                                 
+       89 -  font-family: 'JetBrains Mono', monospace; font-size: 14px; c
+          -olor: var(--muted);                                           
+       90 -  display: flex; gap: 20px; margin-top: 16px; padding-top: 16p
+          -x; border-top: 1px solid var(--border);                       
+       91 -}                                                             
+       92 -.quiz-score .acc { color: var(--accent); font-weight: 700; }  
+       93 -.quiz-nav { display: flex; justify-content: space-between; ali
+          -gn-items: center; margin-top: 18px; }                         
+       94 -                                                              
+       95 -/* Terminal */                                                
+       96 -.terminal-window {                                            
+       97 -  background: #010409; border: 1px solid var(--border-strong);
+          - border-radius: 12px;                                         
+       98 -  overflow: hidden; font-family: 'JetBrains Mono', monospace; 
+          -font-size: 14px;                                              
+       99 -  box-shadow: 0 8px 40px rgba(0,0,0,0.3);                     
+      100 -}                                                             
+      101 -.terminal-head { display: flex; align-items: center; gap: 8px;
+          - padding: 12px 16px; background: var(--bg-card-2); border-bott
+          -om: 1px solid var(--border); }                                
+      102 -.terminal-dot { width: 12px; height: 12px; border-radius: 50%;
+          - }                                                            
+      103 -.terminal-dot.r { background: #ff5f57; }                      
+      104 -.terminal-dot.y { background: #febc2e; }                      
+      105 -.terminal-dot.g { background: #28c840; }                      
+      106 -.terminal-title { margin-left: 12px; font-size: 12px; color: v
+          -ar(--muted); }                                                
+      107 -.terminal-body { padding: 24px; min-height: 420px; color: #d8f
+          -ff0; line-height: 1.7; white-space: pre-wrap; word-break: brea
+          -k-word; }                                                     
+      108 -.terminal-body .prompt { color: var(--accent-3); }            
+      109 -.terminal-body .ok { color: var(--accent-3); }                
+      110 -.terminal-body .info { color: var(--muted); }                 
+      111 -.terminal-body .val { color: var(--accent); }                 
+      112 -.cursor { display: inline-block; width: 8px; height: 16px; bac
+          -kground: var(--accent-3); animation: blink 1s steps(1) infinit
+          -e; vertical-align: middle; margin-left: 2px; }                
+      113 -@keyframes blink { 50% { opacity: 0; } }                      
+      111 +.cascade-cta { font-family: 'JetBrains Mono', monospace; font-
+          +size: 13px; color: var(--accent); margin-top: 16px; cursor: de
+          +fault; display: inline-flex; align-items: center; gap: 8px; } 
+      112 +.cascade-cta.disabled { opacity: 0.5; }                       
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Appending project-media/featured/date/actions, case-study modal, contact form,
+  availability, and focus-visible styles to content.css.
+
+● Update(css\content.css)
+  ⎿  Added 67 lines
+      127  .footer-cmd .prompt { color: var(--accent); }
+      128  .footer-cmd .ok { color: var(--accent-3); }
+      129  .footer-meta { font-family: 'JetBrains Mono', monospace; font-
+           size: 11px; color: var(--muted); margin-top: 14px; opacity: 0.
+           6; }
+      130 +                                                              
+      131 +/* ============ PROJECT MEDIA / FEATURED / DATE / ACTIONS ====
+          +======== */                                                   
+      132 +.project-media { margin: -28px -28px 20px; border-radius: 14px
+          + 14px 0 0; overflow: hidden; border-bottom: 1px solid var(--bo
+          +rder); background: var(--bg-elev); }                          
+      133 +.project-media img { width: 100%; height: auto; display: block
+          +; }                                                           
+      134 +.project-date { font-family: 'JetBrains Mono', monospace; font
+          +-size: 11px; color: var(--muted); border: 1px solid var(--bord
+          +er); border-radius: 999px; padding: 3px 9px; white-space: nowr
+          +ap; flex-shrink: 0; }                                         
+      135 +.project-actions { display: flex; gap: 20px; flex-wrap: wrap; 
+          +align-items: center; margin-top: auto; padding-top: 4px; }    
+      136 +button.project-link { background: none; border: none; padding:
+          + 0; cursor: pointer; }                                        
+      137 +.project-link.case-btn { color: var(--accent); }              
+      138 +.project-link.case-btn:hover { color: var(--fg); }            
+      139 +                                                              
+      140 +.project-card.featured { grid-column: 1 / -1; flex-direction: 
+          +row; gap: 28px; align-items: stretch; }                       
+      141 +.project-card.featured .project-media { margin: -28px 0 -28px 
+          +-28px; width: 44%; min-width: 44%; border-radius: 14px 0 0 14p
+          +x; border-bottom: none; border-right: 1px solid var(--border);
+          + display: flex; }                                             
+      142 +.project-card.featured .project-media img { height: 100%; obje
+          +ct-fit: cover; }                                              
+      143 +.project-card.featured .project-body { flex: 1; display: flex;
+          + flex-direction: column; }                                    
+      144 +.project-card.featured .project-title { font-size: 25px; }    
+      145 +                                                              
+      146 +/* ============ AVAILABILITY ============ */                  
+      147 +.availability {                                               
+      148 +  font-family: 'JetBrains Mono', monospace; font-size: 13px; c
+          +olor: var(--muted);                                           
+      149 +  display: inline-flex; align-items: center; gap: 10px; margin
+          +: 0 auto 32px;                                                
+      150 +  border: 1px solid var(--border-strong); border-radius: 999px
+          +; padding: 9px 18px;                                          
+      151 +}                                                             
+      152 +.avail-dot { width: 9px; height: 9px; border-radius: 50%; back
+          +ground: var(--accent-3); box-shadow: 0 0 0 0 color-mix(in srgb
+          +, var(--accent-3) 60%, transparent); animation: avail-pulse 2.
+          +4s ease-out infinite; }                                       
+      153 +@keyframes avail-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in
+          + srgb, var(--accent-3) 60%, transparent); } 70% { box-shadow: 
+          +0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparen
+          +t; } }                                                        
+      154 +                                                              
+      155 +/* ============ CONTACT FORM ============ */                  
+      156 +.contact-form { max-width: 560px; margin: 0 auto 8px; display:
+          + flex; flex-direction: column; gap: 12px; text-align: left; } 
+      157 +.cf-row { display: flex; gap: 12px; }                         
+      158 +.contact-form input, .contact-form textarea {                 
+      159 +  width: 100%; background: var(--bg-card); border: 1px solid v
+          +ar(--border-strong); border-radius: 10px;                     
+      160 +  padding: 13px 16px; color: var(--fg); font-family: 'Space Gr
+          +otesk', sans-serif; font-size: 15px; resize: vertical;        
+      161 +}                                                             
+      162 +.contact-form input::placeholder, .contact-form textarea::plac
+          +eholder { color: var(--muted); }                              
+      163 +.contact-form input:focus, .contact-form textarea:focus { outl
+          +ine: none; border-color: var(--accent); }                     
+      164 +.cf-actions { display: flex; gap: 12px; align-items: center; f
+          +lex-wrap: wrap; margin-top: 2px; }                            
+      165 +                                                              
+      166 +/* ============ CASE STUDY MODAL ============ */              
+      167 +.cs-modal { position: fixed; inset: 0; z-index: 300; display: 
+          +none; }                                                       
+      168 +.cs-modal.open { display: block; }                            
+      169 +.cs-backdrop { position: absolute; inset: 0; background: rgba(
+          +0,0,0,0.72); backdrop-filter: blur(4px); -webkit-backdrop-filt
+          +er: blur(4px); }                                              
+      170 +.cs-panel {                                                   
+      171 +  position: relative; max-width: 920px; margin: 5vh auto; max-
+          +height: 90vh; overflow-y: auto;                               
+      172 +  background: var(--bg-card); border: 1px solid var(--border-s
+          +trong); border-radius: 16px;                                  
+      173 +  box-shadow: 0 24px 80px rgba(0,0,0,0.5);                    
+      174 +}                                                             
+      175 +.cs-close {                                                   
+      176 +  position: absolute; top: 16px; right: 16px; z-index: 2; widt
+          +h: 38px; height: 38px; border-radius: 8px;                    
+      177 +  background: var(--bg-card-2); border: 1px solid var(--border
+          +); color: var(--fg); cursor: pointer; font-size: 16px;        
+      178 +  display: flex; align-items: center; justify-content: center;
+          + transition: all 180ms ease;                                  
+      179 +}                                                             
+      180 +.cs-close:hover { border-color: var(--accent); color: var(--ac
+          +cent); }                                                      
+      181 +.cs-content { padding: 36px; }                                
+      182 +.cs-eyebrow { font-family: 'JetBrains Mono', monospace; font-s
+          +ize: 12px; letter-spacing: 0.12em; color: var(--accent); text-
+          +transform: uppercase; margin-bottom: 12px; }                  
+      183 +.cs-title { font-family: 'Fraunces', serif; font-variation-set
+          +tings: 'opsz' 40; font-size: clamp(24px, 3.4vw, 34px); font-we
+          +ight: 500; line-height: 1.15; margin: 0 0 8px; }              
+      184 +.cs-tagline { font-family: 'JetBrains Mono', monospace; font-s
+          +ize: 12.5px; color: var(--muted); margin-bottom: 24px; }      
+      185 +.cs-figure { margin: 0 0 28px; }                              
+      186 +.cs-figure img { width: 100%; height: auto; display: block; bo
+          +rder: 1px solid var(--border); border-radius: 12px; background
+          +: var(--bg-elev); }                                           
+      187 +.cs-figure figcaption { font-family: 'JetBrains Mono', monospa
+          +ce; font-size: 11px; color: var(--muted); margin-top: 10px; te
+          +xt-align: center; }                                           
+      188 +.cs-block { margin-bottom: 22px; }                            
+      189 +.cs-block h4 { font-family: 'JetBrains Mono', monospace; font-
+          +size: 12px; text-transform: uppercase; letter-spacing: 0.08em;
+          + color: var(--accent); margin: 0 0 8px; }                     
+      190 +.cs-block p { font-size: 15.5px; line-height: 1.65; color: var
+          +(--fg); margin: 0; }                                          
+      191 +.cs-block p strong { color: var(--accent-3); font-weight: 600;
+          + }                                                            
+      192 +                                                              
+      193 +/* ============ FOCUS-VISIBLE (a11y) ============ */          
+      194 +a:focus-visible, button:focus-visible, input:focus-visible, te
+          +xtarea:focus-visible, .pill:focus-visible, .theme-btn:focus-vi
+          +sible {                                                       
+      195 +  outline: 2px solid var(--accent); outline-offset: 3px; borde
+          +r-radius: 4px;                                                
+      196 +}                                                             
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Reduced-motion support + responsive fixes for the featured card and contact
+  form.
+
+● Update(css\utilities.css)
+  ⎿  Added 18 lines
+      34    section { padding: 70px 20px; }
+      35    .hero { padding: 100px 20px 60px; }
+      36  }
+      37 +@media (max-width: 900px) {                                    
+      38 +  /* featured project card stacks like a regular card */       
+      39 +  .project-card.featured { flex-direction: column; gap: 0; }   
+      40 +  .project-card.featured .project-media { margin: -28px -28px 2
+         +0px; width: auto; min-width: 0; border-radius: 14px 14px 0 0; b
+         +order-right: none; border-bottom: 1px solid var(--border); }   
+      41 +  .project-card.featured .project-media img { height: auto; }  
+      42 +  .cs-content { padding: 24px 20px; }                          
+      43 +}                                                              
+      44  @media (max-width: 560px) {
+      45    .stat-strip { grid-template-columns: 1fr 1fr; gap: 16px; }
+      46    .header-actions .icon-link { display: none; }
+      47    .header-actions .theme-toggle { display: flex; }
+      48    .hero h1 { font-size: 44px; }
+      49 +  .cf-row { flex-direction: column; }                          
+      50  }
+      51 +                                                               
+      52 +/* ============ REDUCED MOTION ============ */                 
+      53 +@media (prefers-reduced-motion: reduce) {                      
+      54 +  *, *::before, *::after {                                     
+      55 +    animation-duration: 0.001ms !important; animation-iteration
+         +-count: 1 !important;                                          
+      56 +    transition-duration: 0.001ms !important; scroll-behavior: a
+         +uto !important;                                                
+      57 +  }                                                            
+      58 +  .marquee-track, .float-dot, .avail-dot { animation: none !imp
+         +ortant; }                                                      
+      59 +  .reveal-on-scroll { opacity: 1 !important; transform: none !i
+         +mportant; }                                                    
+      60 +}                                                              
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Now the Vercel/API/SEO/config files + docs, in parallel.
+
+● Write(api\contact.js)
+  ⎿  Wrote 62 lines to api\contact.js
+       1 /* ============================================================
+       2    api/contact.js — Vercel serverless function.
+       3    Emails Devansh on each contact-form submit via Resend's REST
+       4    API. No npm dependency — uses the global fetch on Vercel's
+       5    Node runtime.
+       6 
+       7    Setup (2 minutes):
+       8      1. Create an API key at https://resend.com  → API Keys
+       9      2. Vercel → Project → Settings → Environment Variables:
+      10           RESEND_API_KEY = re_xxx        (required)
+     … +63 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(vercel.json)
+  ⎿  Wrote 21 lines to vercel.json
+       1 {
+       2   "$schema": "https://openapi.vercel.sh/vercel.json",
+       3   "cleanUrls": true,
+       4   "trailingSlash": false,
+       5   "headers": [
+       6     {
+       7       "source": "/(.*)",
+       8       "headers": [
+       9         { "key": "X-Content-Type-Options", "value": "nosniff" },
+      10         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+     … +13 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(.env.example)
+  ⎿  Wrote 8 lines to .env.example
+      1 # ── Contact form email delivery (Resend) ───────────────────────
+        ───
+      2 # Create an API key at https://resend.com → API Keys, then add th
+        ese
+      3 # in Vercel → Project → Settings → Environment Variables.
+      4 RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxx
+      5 
+      6 # Optional overrides:
+      7 # CONTACT_TO=devansh.kmc@gmail.com
+      8 # CONTACT_FROM=Portfolio <onboarding@resend.dev>
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(robots.txt)
+  ⎿  Wrote 4 lines to robots.txt
+      1 User-agent: *
+      2 Allow: /
+      3 
+      4 Sitemap: https://devanshsrivastava.vercel.app/sitemap.xml
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(sitemap.xml)
+  ⎿  Wrote 8 lines to sitemap.xml
+      1 <?xml version="1.0" encoding="UTF-8"?>
+      2 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      3   <url>
+      4     <loc>https://devanshsrivastava.vercel.app/</loc>
+      5     <changefreq>monthly</changefreq>
+      6     <priority>1.0</priority>
+      7   </url>
+      8 </urlset>
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+● Write(assets\favicon.svg)
+  ⎿  Wrote 5 lines to assets\favicon.svg
+      1 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width
+        ="64" height="64">
+      2   <rect width="64" height="64" rx="14" fill="#0d0e14"/>
+      3   <text x="8" y="45" font-family="'JetBrains Mono', ui-monospace,
+         monospace" font-size="38" font-weight="700" fill="#d4ff3a">/</te
+        xt>
+      4   <text x="28" y="45" font-family="'JetBrains Mono', ui-monospace
+        , monospace" font-size="38" font-weight="700" fill="#eef0f5">d</t
+        ext>
+      5 </svg>
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Generating the OG image + flagship diagrams (debt, demand, RAG) — standalone
+  SVGs, console palette hardcoded so they read on all three themes.
+
+● Write(assets\og-image.svg)
+  ⎿  Wrote 30 lines to assets\og-image.svg
+        dth="1200" height="630">3.org/2000/svg" viewBox="0 0 1200 630" wi
+      2   <rect width="1200" height="630" fill="#0d0e14"/>
+      4     <line x1="0" y1="157" x2="1200" y2="157"/><line x1="0" y1="31
+        5" x2="1200" y2="315"/><line x1="0" y1="472" x2="1200" y2="472"/>
+        " x2="600" y2="630"/><line x1="900" y1="0" x2="900" y2="630"/>="0
+      6   </g>
+        "/>circle cx="1010" cy="150" r="240" fill="#d4ff3a" opacity="0.08
+      8   <circle cx="180" cy="520" r="200" fill="#4dd4ac" opacity="0.07"
+      9   <text x="90" y="150" font-family="'JetBrains Mono', monospace" 
+        font-size="24" letter-spac
+     … +39 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-debt.svg)
+  ⎿  Wrote 46 lines to assets\diagram-debt.svg
+        th="640" height="360" role="img" aria-label="Debt-recovery scorin
+      2   <defs>ne">
+        Y="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a"/></
+        marker>
+      5   <rect width="640" height="360" rx="16" fill="#14161f" stroke="r
+      6   <circle cx="600" cy="28" r="4" fill="#ff5e62"/><circle cx="584"
+         cy="28" r="4" fill="#ffb627"/><circle cx="568" cy="28" r="4" fil
+      7   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        RING PIPELINE</text>-spacing="2" fill="#d4ff3a">DEBT-RECOVERY SCO
+      8   <te
+     … +71 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-demand.svg)
+  ⎿  Wrote 38 lines to assets\diagram-demand.svg
+        th="640" height="360" role="img" aria-label="DBSCAN demand cluste
+      2   <defs>
+      3     <marker id="ah2" markerWidth="9" markerHeight="9" refX="6" re
+        /marker>rient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a"/><
+      4   </defs>
+        gba(255,255,255,0.08)"/>ht="360" rx="16" fill="#14161f" stroke="r
+        ont-size="14" letter-spacing="2" fill="#d4ff3a">DEMAND MAP · DBSC
+        AN CLUSTERING</text>
+        ont-size="12" fill="#8a8f9e">density finds the zones — no "number
+         of clusters" knob</text
+     … +59 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-rag.svg)
+  ⎿  Wrote 41 lines to assets\diagram-rag.svg
+        th="640" height="360" role="img" aria-label="RAG pipeline">0" wid
+      2   <defs>
+        fY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a"/><
+        /marker>
+      5   <rect width="640" height="360" rx="16" fill="#14161f" stroke="r
+        gba(255,255,255,0.08)"/>
+        ont-size="14" letter-spacing="2" fill="#d4ff3a">RAG TEACHING ASSI
+        STANT · PIPELINE</text>
+        ont-size="12" fill="#8a8f9e">retrieval is the whole game — answer
+        s grounded in the lecture</text>
+     … +62 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Remaining 5 diagrams (face, railway, retail, credit, ChanakyaOS).
+
+● Write(assets\diagram-face.svg)
+  ⎿  Wrote 27 lines to assets\diagram-face.svg
+        th="640" height="360" role="img" aria-label="Face detection and a
+        ttendance pipeline">
+        " refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a
+        "/></marker></defs>
+      3   <rect width="640" height="360" rx="16" fill="#14161f" stroke="r
+      4   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        ont-size="14" letter-spacing="2" fill="#d4ff3a">FACE DETECTION + 
+      5   <text x="28" y="64" font-family="'JetBrains Mono', monospace" f
+        ont-size="12" fill="#8a8f9e">real-time · register a new face with
+        out freezing the feed
+     … +45 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-railway.svg)
+  ⎿  Wrote 26 lines to assets\diagram-railway.svg
+        th="640" height="360" role="img" aria-label="Railway operations a
+        nalytics pipeline">
+        " refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a
+        "/></marker></defs>
+      3   <rect width="640" height="360" rx="16" fill="#14161f" stroke="r
+      4   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        ont-size="14" letter-spacing="2" fill="#d4ff3a">RAILWAY OPS ANALY
+      5   <text x="28" y="64" font-family="'JetBrains Mono', monospace" f
+        ont-size="12" fill="#8a8f9e">not a toy CRUD app — an operations a
+        nalytics pipeline<
+     … +43 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-retail.svg)
+  ⎿  Wrote 27 lines to assets\diagram-retail.svg
+        th="640" height="360" role="img" aria-label="Retail sales forecas
+        ting pipeline">
+        " refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a
+        "/></marker></defs>
+        gba(255,255,255,0.08)"/>ht="360" rx="16" fill="#14161f" stroke="r
+      4   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        ECASTING</text>etter-spacing="2" fill="#d4ff3a">RETAIL DEMAND FOR
+      5   <text x="28" y="64" font-family="'JetBrains Mono', monospace" f
+        st, not overfit</text>a8f9e">evaluated on held-out periods — hone
+      6   <g 
+     … +45 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\diagram-credit.svg)
+  ⎿  Wrote 30 lines to assets\diagram-credit.svg
+        th="640" height="360" role="img" aria-label="Credit default predi
+        ction pipeline">
+        " refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a
+        "/></marker></defs>
+        gba(255,255,255,0.08)"/>ht="360" rx="16" fill="#14161f" stroke="r
+      4   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        EDICTION</text>etter-spacing="2" fill="#d4ff3a">CREDIT DEFAULT PR
+      5   <text x="28" y="64" font-family="'JetBrains Mono', monospace" f
+        oll over</text>ill="#8a8f9e">flag likely defaulters before they r
+      6   <g font-f
+     … +50 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+● Write(assets\diagram-chanakya.svg)
+  ⎿  Wrote 26 lines to assets\diagram-chanakya.svg
+        th="640" height="360" role="img" aria-label="ChanakyaOS product s
+        cope">
+        gba(255,255,255,0.08)"/>ht="360" rx="16" fill="#14161f" stroke="r
+      3   <text x="28" y="42" font-family="'JetBrains Mono', monospace" f
+        UCT SCOPE</text>tter-spacing="2" fill="#d4ff3a">CHANAKYAOS · PROD
+      4   <text x="28" y="64" font-family="'JetBrains Mono', monospace" f
+        dom over luck"</text>8a8f9e">"confusion is expensive — choose wis
+      5   <g font-family="'JetBrains Mono', monospace">
+        a1d28" stroke="rgba(212,255,58,0.4)"/>ight="112" rx="12" fill="#1
+      7     <text x=
+     … +38 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Now remove the 5 dead JS files (resume/regression/threshold/quiz/terminal) —
+  no longer referenced.
+
+● Bash(cd "C:/Users/Devansh Srivastava/Desktop/PORTFOLIO" && rm -f js/resume.js
+      js/playground/regression.js js/playground/threshold.js
+      js/playground/quiz.js js/playgro…)
+  ⎿  deleted
+     js:
+     casestudy.js
+     … +11 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Bash hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Deleted. Bash back online. Reading current README + assets/README to update
+  them.
+
+  Read 2 files (ctrl+o to expand)
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+  ⎿  PostToolUse:Read hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(README.md)
+  ⎿  Added 67 lines, removed 51 lines
+        1  # Devansh Srivastava — Portfolio
+        2  
+        3 -A single-page, vanilla **HTML + CSS + JS** portfolio for an AI
+          - & Data Engineer /                                            
+        3 +A single-page, vanilla **HTML + CSS + JS** portfolio for an AI
+          + Data Consultant /                                            
+        4  ML practitioner. Dark editorial-serif aesthetic, three switcha
+           ble themes
+        5 -(Console / Whitepaper / Terminal), and an interactive "Data Pl
+          -ayground."                                                    
+        5 +(Console / Whitepaper / Terminal), and an interactive "Data Pl
+          +ayground" you can                                             
+        6 +actually operate.                                             
+        7  
+        7 -No build step, no framework, no backend. Tailwind, Font Awesom
+          -e, and Google                                                 
+        8 -Fonts are loaded from CDNs. Deploys as static files on GitHub 
+          -Pages / Vercel /                                              
+        9 -Netlify in one push.                                          
+        8 +No framework, no build step. One tiny serverless function powe
+          +rs the contact                                                
+        9 +form on Vercel; everything else is static. Font Awesome and Go
+          +ogle Fonts load                                               
+       10 +from CDNs.                                                    
+       11  
+       11 -> **Heads-up:** this repo was refactored out of a single ~1,67
+          -0-line                                                        
+       12 -> `index.html`. The split is **behaviour-preserving** — every 
+          -rule and script                                               
+       13 -> was extracted verbatim, nothing was fixed. The full list of 
+          -issues and the                                                
+       14 -> plan to make it a standout portfolio lives in               
+       15 -> **[`GOD_LEVEL_ANALYSIS_REPORT.md`](./GOD_LEVEL_ANALYSIS_REPO
+          -RT.md)** — read                                               
+       16 -> that before making changes.                                 
+       12 +> **Provenance:** originally a single ~1,670-line `index.html`
+          +, split into the                                              
+       13 +> tree below, then rebuilt through **Phase 0 + Phase 1** of   
+       14 +> **[`GOD_LEVEL_ANALYSIS_REPORT.md`](./GOD_LEVEL_ANALYSIS_REPO
+          +RT.md)** — the                                                
+       15 +> project's source of truth. Every interactive element is now 
+          +honest, real, and                                             
+       16 +> useful; no fabricated metrics.                              
+       17  
+       18  ## Project structure
+       19  
+       20  ```
+       21  PORTFOLIO/
+       22 -├── index.html                 # Markup only — links the CSS +
+          - JS below                                                     
+       22 +├── index.html                 # Markup — links the CSS + JS b
+          +elow                                                          
+       23 +├── api/                                                      
+       24 +│   └── contact.js             # Vercel serverless fn — emails
+          + on contact submit (Resend)                                   
+       25  ├── css/
+       26  │   ├── tokens.css             # Design tokens + the 3 theme p
+           alettes
+       27  │   ├── base.css               # Reset, <body>, font-family he
+           lpers
+       28  │   ├── layout.css             # Header/nav, hero, marquee, se
+           ction headers
+       27 -│   ├── content.css            # About, Skills, Experience, Pr
+          -ojects, Certs, Edu, Contact, Footer                           
+       28 -│   ├── playground.css         # The 5 interactive Playground 
+          -modules                                                       
+       29 -│   └── utilities.css          # Toast, reveal-on-scroll, resp
+          -onsive media queries                                          
+       29 +│   ├── content.css            # About…Footer + project media,
+          + case-study modal, contact form                               
+       30 +│   ├── playground.css         # Collections Desk, Ask My Work
+          +, Demand Map, Cascade                                         
+       31 +│   └── utilities.css          # Toast, reveal, reduced-motion
+          +, responsive                                                  
+       32  ├── js/
+       31 -│   ├── theme.js               # 3-way theme switch + localSto
+          -rage                                                          
+       32 -│   ├── ui.js                  # Scroll progress, mobile nav, 
+          -reveal-on-scroll, toast, smooth-scroll                        
+       33 -│   ├── resume.js              # "Download résumé" print view 
+          -(uses showToast from ui.js)                                   
+       33 +│   ├── theme.js               # 3-way theme switch + localSto
+          +rage + aria-pressed                                           
+       34 +│   ├── ui.js                  # Scroll progress, mobile nav, 
+          +reveal, toast, smooth-scroll                                  
+       35  │   ├── hero.js                # Ambient hero regression anima
+           tion
+       36 +│   ├── contact.js             # Contact form → /api/contact, 
+          +LinkedIn fallback                                             
+       37 +│   ├── casestudy.js           # In-page case-study modals (de
+          +bt / rag / demand)                                            
+       38  │   └── playground/
+       36 -│       ├── regression.js      # Module 01 — draggable least-s
+          -quares scatter                                                
+       37 -│       ├── threshold.js       # Module 02 — threshold slider 
+          -+ confusion matrix + ROC                                      
+       38 -│       ├── cascade.js         # Module 03 — DPD bucket step-r
+          -eveal                                                         
+       39 -│       ├── quiz.js            # Module 04 — 5-question ML qui
+          -z                                                             
+       40 -│       └── terminal.js        # Module 05 — typing terminal s
+          -ession                                                        
+       41 -├── assets/                    # Static files (see assets/READ
+          -ME.md — drop resume.pdf here)                                 
+       39 +│       ├── collections.js     # Module A — cost-sensitive ₹ d
+          +ecision simulator (seeded)                                    
+       40 +│       ├── rag.js             # Module B — "Ask My Work" retr
+          +ieval preview (front-end)                                     
+       41 +│       ├── demandmap.js       # Module C — live in-browser DB
+          +SCAN                                                          
+       42 +│       └── cascade.js         # DPD-bucket narrative step-rev
+          +eal                                                           
+       43 +├── assets/                    # resume.pdf + generated SVG di
+          +agrams, favicon, og-image                                     
+       44  ├── design-references/         # AXIOMA + /dev/log reference s
+           ites (DNA sources)
+       43 -├── master_prompt.md           # The original build brief     
+       44 -├── GOD_LEVEL_ANALYSIS_REPORT.md  # Full audit + rebuild plan 
+       45 -├── .gitignore                                                
+       46 -└── README.md                                                 
+       45 +├── vercel.json                # cleanUrls + cache/security he
+          +aders                                                         
+       46 +├── robots.txt · sitemap.xml   # SEO                          
+       47 +├── .env.example               # Contact-form env vars (Resend
+          +)                                                             
+       48 +├── master_prompt.md           # Original build brief         
+       49 +└── GOD_LEVEL_ANALYSIS_REPORT.md                              
+       50  ```
+       51  
+       49 -## Load order (important)                                     
+       52 +## The Playground (rebuilt)                                   
+       53  
+       51 -CSS and JS are loaded in a deliberate order because the split 
+          -files share global                                            
+       52 -scope (plain `<script>` tags, **not** ES modules — so the site
+          - still works when                                             
+       53 -opened directly via `file://`).                               
+       54 +Five shallow widgets → **three deep, honest proofs + one narra
+          +tive**:                                                       
+       55  
+       55 -- **CSS cascade:** `tokens → base → layout → content → playgro
+          -und → utilities`.                                             
+       56 -  `utilities.css` is last so its responsive media queries win.
+       57 -- **JS:** `theme → ui → resume → hero → playground/*`. `ui.js`
+          - must load before                                             
+       58 -  `resume.js` because it defines the global `showToast()` that
+          - `resume.js` calls.                                           
+       56 +| Module | What it proves |                                   
+       57 +|---|---|                                                     
+       58 +| **The Collections Desk** | Cost-sensitive judgment. Drag a c
+          +alling budget; net recovery (in ₹) rises, peaks, falls. The op
+          +timum is marked. Data is a **seeded, illustrative** distributi
+          +on modeled on the real project — labeled as such, never live c
+          +ustomer data. |                                               
+       59 +| **Ask My Work** | Retrieval UI over real project write-ups. 
+          +*Front-end preview* — ranks by keyword overlap, answer stubbed
+          +; the bge-m3 + llama3.2 backend drops in behind the same UI. |
+       60 +| **The Demand Map** | Real **DBSCAN** running in-browser on p
+          +oints you place. Tune epsilon, watch zones form — the same alg
+          +orithm as the demand-heatmap project. |                       
+       61 +| **The Cascade** | Honest narrative of the DPD-bucket collect
+          +ions pipeline. |                                              
+       62  
+       63 +## Contact form                                               
+       64 +                                                              
+       65 +`js/contact.js` POSTs to `api/contact.js`, which emails via **
+          +Resend**. Until                                               
+       66 +`RESEND_API_KEY` is set the API returns 503 and the front-end 
+          +gracefully opens                                              
+       67 +LinkedIn — so the form is never a dead end. See `.env.example`
+          +.                                                             
+       68 +                                                              
+       69  ## Run locally
+       70  
+       62 -Because it uses plain (non-module) scripts, you can just open 
+          -`index.html` in a                                             
+       63 -browser. For a closer-to-production check (correct MIME types,
+          - no `file://`                                                 
+       64 -quirks), serve it:                                            
+       71 +Static parts work by opening `index.html` directly, or serve i
+          +t:                                                            
+       72  
+       73  ```bash
+       67 -# Python                                                      
+       68 -python -m http.server 8000                                    
+       74 +python -m http.server 8000     # or: npx serve .              
+       75 +```                                                           
+       76  
+       70 -# or Node                                                     
+       71 -npx serve .                                                   
+       77 +The `/api/contact` function only runs under Vercel. To test it
+          + locally:                                                     
+       78 +                                                              
+       79 +```bash                                                       
+       80 +npm i -g vercel                                               
+       81 +vercel dev                                                    
+       82  ```
+       83  
+       74 -Then visit `http://localhost:8000`.                           
+       84 +## Deploy (Vercel)                                            
+       85  
+       76 -## Deploy                                                     
+       86 +1. Import the repo into Vercel — no build command, framework p
+          +reset **Other**.                                              
+       87 +2. Add env var `RESEND_API_KEY` (get one free at resend.com). 
+          +Optional:                                                     
+       88 +   `CONTACT_TO`, `CONTACT_FROM`. See `.env.example`.          
+       89 +3. Deploy. Update the domain in `index.html` (canonical + OG `
+          +og:url`/`og:image`),                                          
+       90 +   `robots.txt`, and `sitemap.xml` if you use a custom domain.
+       91  
+       78 -- **GitHub Pages:** push to a repo, enable Pages on the defaul
+          -t branch (root).                                              
+       79 -- **Vercel / Netlify:** import the repo; no build command, out
+          -put dir = project root.                                       
+       92 +## Load order (important)                                     
+       93  
+       94 +Plain global `<script>`s, not ES modules. `ui.js` defines `sho
+          +wToast()` and must                                            
+       95 +load before `contact.js`. CSS cascade: `tokens → base → layout
+          + → content →                                                  
+       96 +playground → utilities` (utilities last so its media queries w
+          +in).                                                          
+       97 +                                                              
+       98  ## Editing content
+       99  
+       83 -All copy lives in `index.html`. Numbers, project cards, and ré
+          -sumé text are                                                 
+       84 -plain markup you can hand-edit. The interactive modules read t
+          -heir data from the                                            
+       85 -top of each `js/playground/*.js` file (e.g. quiz questions in 
+          -`quiz.js`, terminal                                           
+       86 -lines in `terminal.js`).                                      
+      100 +All copy lives in `index.html`. Playground module data sits at
+          + the top of each                                              
+      101 +`js/playground/*.js`; case-study text is in `js/casestudy.js`;
+          + the retrieval                                                
+      102 +corpus is in `js/playground/rag.js`.                          
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● API Error: 402 {"error":"5-hour rate limit exceeded for your plan 
+  ($10.00/5h). Top up balance to continue."}
+
+✻ Sautéed for 29m 18s
+
+❯ /export                                                                       
+  ⎿  Conversation exported to: C:\Users\Devansh
+     Srivastava\Desktop\PORTFOLIO\CONTEXT-0-1.txt
+
+❯ /model 
+  ⎿  Kept model as Opus 4.8 (1M context)
+
+❯ /exit                                                                         
+  ⎿  Goodbye!
+
+❯ /model                                                                        
+  ⎿  Set model to Opus 4.8 and saved as your default for new sessions with high
+     effort
+
+❯ continue                                                                      
+
+● API Error: 402 Credit required. To prevent abuse, a positive balance 
+  is required for this model.
+
+✻ Churned for 2s
+
+❯ /claude-api                                                                   
+  ⎿  3 agent types available
+
+● API Error: 402 {"error":"5-hour rate limit exceeded for your plan 
+  ($10.00/5h). Top up balance to continue."}
+
+✻ Worked for 3s
+
+❯ /model                                                                        
+  ⎿  Set model to Opus 4.8 (1M context) and saved as your default for new
+     sessions with high effort
+❯ continue @CONTEXT-0-1.txt                                                     
+
+● Skill loaded but RAG backend deferred per your call ("dummy frontend, build
+  backend later") — no Claude API code needed now. When you build "Ask My Work"
+  backend later, it'll use claude-opus-4-8. Right now: finish Phase 0/1
+  verification (task 9).
+
+  Verifying no leftover bad claims + no dead refs.
+
+  Searched for 2 patterns (ctrl+o to expand)
+
+● Live site clean — all 0.99/18%/Google/DevsCrest/AI Data Engineer hits are in
+  source docs only (report/master_prompt/ans.txt), not in index.html/css/js. Two
+  stale refs to fix: ui.js comment + assets/README.md. collections.js:36 0.99
+  is an RNG clamp, playground.css 18% is opacity — both fine.
+
+● Update(js\ui.js)
+  ⎿  Added 2 lines, removed 2 lines
+      1  /* ============================================================
+      2     ui.js — Page chrome behaviours: scroll-progress bar, mobile
+      3     nav toggle, IntersectionObserver reveal-on-scroll, the toast
+      4 -   helper (showToast — used by resume.js), and anchor smooth-scr
+        -oll.                                                            
+      5 -   Load BEFORE resume.js, which depends on the global showToast(
+        -).                                                              
+      4 +   helper (showToast — used by contact.js), and anchor smooth-sc
+        +roll.                                                           
+      5 +   Load BEFORE contact.js, which depends on the global showToast
+        +().                                                             
+      6     Extracted verbatim from index.html.
+      7     ============================================================ 
+         */
+      8  
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Edit hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Write(assets\README.md)
+  ⎿  Added 34 lines, removed 7 lines
+       1  # assets/
+       2  
+       3 -Static files served alongside the site (images, PDFs, icons, et
+         -c.).                                                           
+       3 +Static files served alongside the site.                        
+       4  
+       5 -## resume.pdf (placeholder)                                    
+       5 +## resume.pdf                                                  
+       6  
+       7 -Drop a real, single-page, ATS-friendly PDF here named `resume.p
+         -df`.                                                           
+       7 +The **Download résumé** buttons (header + hero) link directly t
+         +o `assets/resume.pdf`                                          
+       8 +via `<a href="assets/resume.pdf" download>`. Keep this file a s
+         +ingle-page,                                                    
+       9 +ATS-friendly PDF and it just works — no JS, no popup, no print 
+         +step. Replace the                                              
+      10 +file to update the résumé.                                     
+      11  
+       9 -> **Note:** the **Résumé ↓** buttons currently do **not** link 
+         -to this file.                                                  
+      10 -> `js/resume.js` opens a generated print view (`window.open` → 
+         -print-to-PDF).                                                 
+      11 -> See `GOD_LEVEL_ANALYSIS_REPORT.md` for why a real static `res
+         -ume.pdf` is                                                    
+      12 -> recommended instead, and the exact one-line wiring change to 
+         -use it.                                                        
+      12 +## Project diagrams (generated, swappable)                     
+      13 +                                                               
+      14 +`diagram-*.svg` are honest, code-generated architecture schemat
+         +ics — **not**                                                  
+      15 +photographic screenshots (the report's #1 rule: never fabricate
+         +). Each project                                                
+      16 +card and case study references one via `<img src="assets/diagra
+         +m-<name>.svg">`.                                               
+      17 +                                                               
+      18 +| File | Project |                                             
+      19 +|---|---|                                                      
+      20 +| `diagram-debt.svg` | Debt Collection & Recovery Analytics (fe
+         +atured) |                                                      
+      21 +| `diagram-demand.svg` | Dynamic Demand Heatmap (DBSCAN) |     
+      22 +| `diagram-rag.svg` | RAG Teaching Assistant |                 
+      23 +| `diagram-face.svg` | Face Detection & Attendance |           
+      24 +| `diagram-railway.svg` | Railway Management System |          
+      25 +| `diagram-retail.svg` | Retail Sales Forecast |               
+      26 +| `diagram-credit.svg` | Credit Default Prediction |           
+      27 +| `diagram-chanakya.svg` | ChanakyaOS |                        
+      28 +                                                               
+      29 +**To swap in a real screenshot later:** export a PNG (e.g. a St
+         +reamlit dashboard,                                             
+      30 +Power BI report, or Folium heatmap), drop it in `assets/`, and 
+         +change the `src`                                               
+      31 +on that card in `index.html` (and the `img` in `js/casestudy.js
+         +` for the three                                                
+      32 +flagship case studies). No other code changes needed.          
+      33 +                                                               
+      34 +## Other                                                       
+      35 +                                                               
+      36 +- `favicon.svg` — the `/d` glyph tab icon.                     
+      37 +- `og-image.svg` — 1200×630 social-share preview. For maximum c
+         +ompatibility on                                                
+      38 +  older link-preview crawlers, export it to `og-image.png` and 
+         +update the                                                     
+      39 +  `og:image` / `twitter:image` URLs in `index.html`.           
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: bash: C:/Users/Devansh 
+     Srivastava/.claude/hooks/gsd-phase-boundary.sh: No such file or directory
+  ⎿  PostToolUse:Write hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● Fixing done. Final verify — confirm every JS module's DOM hooks exist in
+  index.html and all referenced assets are present.
+
+  Searched for 1 pattern (ctrl+o to expand)
+
+● Bash(cd "C:/Users/Devansh Srivastava/Desktop/PORTFOLIO" && echo "=== assets
+      ===" && ls assets && echo "=== js ===" && ls js js/playground && echo "===
+      api ===" && ls…)
+  ⎿  === assets ===
+     diagram-chanakya.svg
+     diagram-credit.svg
+     … +54 lines (ctrl+o to expand)
+  ⎿  PostToolUse:Bash hook error
+  ⎿  Failed with non-blocking status code: node:internal/modules/cjs/loader:1479
+
+● All green. 15/15 module DOM hooks present. Every src/href resolves to a real
+  file. All 8 diagrams + favicon + og-image + real resume.pdf (145KB) present.
+  No dead refs to deleted modules.
+
+  Marking tasks done.
+● API Error: 402 {"error":"Weekly rate limit exceeded for your plan 
+  ($70.00/week). Top up balance to continue."}
+
+✻ Cooked for 2m 27s
+
+❯ /export                                                                       
+  ⎿  Conversation exported to: C:\Users\Devansh
+     Srivastava\Desktop\PORTFOLIO\CONTEXT-0-1.txt
+
+❯ /model 
+  ⎿  Kept model as Opus 4.8 (1M context)
+
+❯ continue @CONTEXT-0-1.txt                                                     
+
+● Phase 0 + 1 done. Codebase transformed.
+
+  What changed
+
+  Phase 0 — credibility (bleeding stopped)
+  - 0.99 AUC — gone everywhere (hero, About, project card). Debt project now
+  leads on business outcome + pipeline: 60K+ accounts · DPD + roll-rate · 
+  leakage-audited.
+  - 18% CTR lift — removed.
+  - 8 dead repo links → your 8 real URLs. ET-Hackathon card dropped (no repo).
+  Quant Lab split → Retail Forecast + Credit Default.
+  - Résumé buttons → <a href="assets/resume.pdf" download>. resume.js deleted
+  (145KB real PDF present).
+  - Quiz — deleted.
+  - Title → AI Data Consultant (About, timeline, <title>, OG, JSON-LD).
+  - "including Google" dropped → "frontier LLM labs". All DevsCrest removed.
+  - Hero stats → 60K+ accounts · 10K+ samples · 15+ bias patterns · 4 ML 
+  systems.
+
+  Phase 1 — real proof
+  - Playground: 5 fake widgets → 3 honest + 1 fixed
+    - Collections Desk — seeded (mulberry32) ₹-decision sim,
+  confusion-matrix-in-money, profit-optimum marked, "you left ₹X on table".
+  Labeled illustrative.
+    - Ask My Work — RAG retrieval frontend (keyword rank + stubbed answer,
+  honestly labeled; bge-m3/llama3.2 backend deferred per your call).
+    - Demand Map — real DBSCAN in-browser, tap-to-add points, ε slider, budget
+  split.
+    - Cascade — dead observer killed, click-reveal kept.
+  - 3 flagship case-study modals (debt/RAG/demand): Problem→Data→Approach→Key
+  decision→Result→Next.
+  - Featured flagship card + dates + swappable SVG diagrams on every card.
+
+  New — deploy + contact
+  - api/contact.js — Resend serverless fn (no npm dep, REST via fetch). 503 +
+  LinkedIn fallback until you set RESEND_API_KEY.
+  - Contact form, availability line ("Projects · Internships · Jobs · Remote /
+  Delhi-NCR").
+  - vercel.json, robots.txt, sitemap.xml, favicon, OG image, .env.example.
+  - Dropped Tailwind CDN (unused). Anti-FOUC script, JSON-LD Person,
+  aria-pressed, prefers-reduced-motion, focus-visible.
+
+  Verified: 15/15 JS DOM hooks exist, every src/href resolves, no leftover bad
+  claims in live site, no dead module refs.
+
+  MLOps — not needed
+
+  Static Vercel site, no model serving. Only the deferred RAG backend needs
+  infra, later.
+
+  Your next steps (2 min)
+
+  1. resume.pdf — already dropped ✓
+  2. Vercel: import repo → framework Other, no build cmd
+  3. Add env var RESEND_API_KEY (free at resend.com) — form emails you; without
+  it, form falls back to LinkedIn
+  4. Swap devanshsrivastava.vercel.app in index.html/robots.txt/sitemap.xml if
+  you use a custom domain
+
+  Diagrams are honest generated schematics. Export real Streamlit/PowerBI PNGs
+  anytime → drop in assets/, swap the src. No code change.
+
+  One flag: I couldn't fetch your repo internals (classifier blocked WebFetch
+  all session) — diagrams derive from the master-prompt tech stacks, which are
+  accurate for architecture but I couldn't confirm live repo contents. Worth a
+  glance that each diagram matches its repo.
+
+✻ Baked for 33s
+
+※ recap: Goal: transform Devansh's portfolio site per the analysis report. Phase 0 and Phase 1 are complete and verified. Next: you deploy to Vercel and add the RESEND_API_KEY env var so the contact form emails you. (disable recaps in /config)
+
+❯ /rename "PORTFOLIO_REVAMP_PHASE_0&1 
+  ⎿  Session renamed to: "PORTFOLIO_REVAMP_PHASE_0&1

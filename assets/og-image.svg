@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0d0e14"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="0" y1="157" x2="1200" y2="157"/><line x1="0" y1="315" x2="1200" y2="315"/><line x1="0" y1="472" x2="1200" y2="472"/>
+    <line x1="300" y1="0" x2="300" y2="630"/><line x1="600" y1="0" x2="600" y2="630"/><line x1="900" y1="0" x2="900" y2="630"/>
+  </g>
+  <circle cx="1010" cy="150" r="240" fill="#d4ff3a" opacity="0.08"/>
+  <circle cx="180" cy="520" r="200" fill="#4dd4ac" opacity="0.07"/>
+  <text x="90" y="150" font-family="'JetBrains Mono', monospace" font-size="24" letter-spacing="6" fill="#d4ff3a">DEVANSH SRIVASTAVA</text>
+  <text x="86" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="600" fill="#eef0f5">Data,</text>
+  <text x="86" y="380" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-style="italic" font-weight="600" fill="#d4ff3a">made decisive.</text>
+  <text x="90" y="452" font-family="'JetBrains Mono', monospace" font-size="26" fill="#8a8f9e">AI Data Consultant · ML Engineer · Analytics</text>
+  <g font-family="'JetBrains Mono', monospace">
+    <g transform="translate(90,510)">
+      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
+      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">60K+</text>
+      <text x="20" y="56" font-size="14" fill="#8a8f9e">loan accounts</text>
+    </g>
+    <g transform="translate(330,510)">
+      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
+      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">10K+</text>
+      <text x="20" y="56" font-size="14" fill="#8a8f9e">LLM samples</text>
+    </g>
+    <g transform="translate(570,510)">
+      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
+      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">4</text>
+      <text x="20" y="56" font-size="14" fill="#8a8f9e">ML systems shipped</text>
+    </g>
+  </g>
+</svg>

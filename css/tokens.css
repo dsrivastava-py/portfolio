@@ -1,0 +1,74 @@
+/* ============================================================
+   tokens.css — Design tokens & the three theme palettes
+   (Console / Whitepaper / Terminal).
+   Loaded first so every later stylesheet can consume these
+   CSS custom properties. Extracted verbatim from index.html.
+   ============================================================ */
+/* Theme-independent motion + easing tokens.
+   --spring gives a subtle overshoot (personality); --ease is the flat smooth curve. */
+:root {
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:root[data-theme="console"] {
+  --bg: #0d0e14;
+  --bg-elev: #15171f;
+  --bg-card: #1a1d28;
+  --bg-card-2: #21242f;
+  --fg: #eef0f5;
+  --muted: #9297a6;              /* nudged lighter for AA on --bg */
+  --border: rgba(255,255,255,0.08);
+  --border-strong: rgba(255,255,255,0.16);
+  --accent: #d4ff3a;
+  --accent-2: #ff5e62;
+  --accent-3: #4dd4ac;
+  --accent-4: #ffb627;
+  --accent-5: #c4a5ff;
+  --glow-1: rgba(212,255,58,0.18);
+  --glow-2: rgba(77,212,172,0.14);
+  --shadow-1: 0 8px 24px rgba(0,0,0,0.34);
+  --shadow-2: 0 24px 80px rgba(0,0,0,0.5);
+  --scanline: transparent;       /* no CRT layer on console */
+}
+:root[data-theme="whitepaper"] {
+  --bg: #f3ecdc;
+  --bg-elev: #faf3e1;
+  --bg-card: #fffaee;
+  --bg-card-2: #f7eedb;
+  --fg: #1c1a14;
+  --muted: #574f44;              /* darkened from #6b6358 → ≥4.5:1 on cream */
+  --border: rgba(28,26,20,0.14);
+  --border-strong: rgba(28,26,20,0.24);
+  --accent: #b45309;
+  --accent-2: #be123c;
+  --accent-3: #0e7490;
+  --accent-4: #92400e;
+  --accent-5: #7c2d12;
+  --glow-1: rgba(180,83,9,0.14);
+  --glow-2: rgba(14,116,144,0.12);
+  /* warm, soft shadows tuned for a cream bg — not the muddy pure-black of the dark themes */
+  --shadow-1: 0 8px 24px rgba(90,70,40,0.16);
+  --shadow-2: 0 24px 70px rgba(90,70,40,0.22);
+  --scanline: transparent;
+}
+:root[data-theme="terminal"] {
+  --bg: #02060a;
+  --bg-elev: #050d10;
+  --bg-card: #071318;
+  --bg-card-2: #0a1a20;
+  --fg: #d8fff0;
+  --muted: #5cbf94;              /* lifted from #4e9c7c for AA on near-black */
+  --border: rgba(78,255,150,0.15);
+  --border-strong: rgba(78,255,150,0.3);
+  --accent: #ffea00;
+  --accent-2: #ff10f0;
+  --accent-3: #4eff96;
+  --accent-4: #00e5ff;
+  --accent-5: #ff10f0;
+  --glow-1: rgba(255,234,0,0.12);
+  --glow-2: rgba(78,255,150,0.12);
+  --shadow-1: 0 8px 24px rgba(0,0,0,0.55);
+  --shadow-2: 0 24px 80px rgba(0,0,0,0.7);
+  /* CRT scanline overlay — the signature that makes Terminal a *theme*, not a recolor */
+  --scanline: repeating-linear-gradient(0deg, rgba(78,255,150,0.05) 0px, rgba(78,255,150,0.05) 1px, transparent 1px, transparent 3px);
+}
