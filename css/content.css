@@ -253,3 +253,5 @@ a.also-card:hover { border-color: var(--accent); transform: translateY(-4px); }
 /* ============ FORM HELPERS ============ */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cf-fallback { margin: 10px 0 0; font-size: 14px; color: var(--fg); }
+.cf-fallback a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }

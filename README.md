@@ -9,7 +9,7 @@ The site is written as a story first. Each project starts with the person it was
 ```
 index.html            Markup and all page copy
 404.html              Themed not-found page
-api/contact.js        Vercel function, emails via Resend (fallback for the form)
+resume.html           Print-optimised one-page resume (Print / Save as PDF)
 css/
   tokens.css          Design tokens and the three theme palettes
   base.css            Reset, body, fonts
@@ -22,7 +22,8 @@ js/
   ui.js               Scroll progress, mobile nav, reveal, toast, count-up
   hero.js             Typewriter, cursor glow, route graphic
   fx.js               Glow cards, magnetic buttons, scroll-linked dividers, active nav link
-  contact.js          Contact form handler
+  config.js           SITE_CONFIG: EmailJS switch and keys, contact links
+  contact.js          Contact form handler (EmailJS, with LinkedIn/email fallback)
   ask.js              "Ask my work" preview (front end only, ASK_CONFIG.endpoint is empty)
   cases.js            Case-study content, one object per project (window.CASES)
   casestudy.js        Modal renderer, #case-<slug> deep links, focus trap
@@ -34,7 +35,7 @@ docs/planning/        Old briefs and conversations (not part of the site, noinde
 docs/design-references/  The two reference sites the visual style came from
 ```
 
-Load order matters: scripts are plain globals. `ui.js` before `contact.js`, `cases.js` and `sims/kit.js` before `casestudy.js`. CSS order: `tokens, base, layout, content, casestudy, utilities`.
+Load order matters: scripts are plain globals. `ui.js` and `config.js` before `contact.js`, `cases.js` and `sims/kit.js` before `casestudy.js`. CSS order: `tokens, base, layout, content, casestudy, utilities`.
 
 ## Editing
 
@@ -49,8 +50,29 @@ Load order matters: scripts are plain globals. `ui.js` before `contact.js`, `cas
 python3 -m http.server 8000
 ```
 
-The contact function runs only on Vercel (`npm i -g vercel`, then `vercel dev`).
+Open <http://localhost:8000>. There is no build step and no server code. With EmailJS off (the default) the contact form shows a friendly note with LinkedIn and email links.
+
+## EmailJS setup in 5 minutes
+
+The form sends mail straight from the browser through [EmailJS](https://www.emailjs.com). Until you switch it on, visitors get a LinkedIn and email fallback.
+
+1. Create a free EmailJS account and add an **Email Service** (Gmail works). Copy the **Service ID**.
+2. Create an **Email Template**. Set "To email" to your address and use exactly these variables:
+   - `{{from_name}}` the sender's name
+   - `{{reply_to}}` the sender's email (set it as the template's Reply-To)
+   - `{{message}}` the message
+   Copy the **Template ID**.
+3. In **Account > General** copy the **Public Key**. It is meant for browsers, so it is safe to commit.
+4. In EmailJS security settings, add `dsrivastava.in` (and `localhost` while testing) to the allowed domains.
+5. Optional: add an Auto-Reply template for the sender.
+6. Open `js/config.js`, paste the three values, and set `enabled: true`.
+
+`.env.example` lists the same three names for reference only. A static site does not read environment variables. The SDK is loaded from jsDelivr only when `enabled` is true. If sending fails, the visitor sees a toast, a LinkedIn and email link, and LinkedIn opens in a new tab. The form also has a hidden honeypot field and a 30 second client-side rate limit.
+
+## Resume
+
+`resume.html` is the current resume. Open it and press **Print / Save as PDF**. The header icon links to it. `assets/resume.pdf` is an older file and is not linked. Replace it with your latest PDF if you want a direct download. The phone number is deliberately not on the page.
 
 ## Deploy
 
-Import the repo into Vercel (framework preset **Other**, no build command). Set `RESEND_API_KEY` if you want the Resend fallback for the form (see `.env.example`). Turn on Web Analytics in the project if you want the page-view counts. `docs/` is disallowed in `robots.txt` and served with `noindex`.
+Import the repo into Vercel (framework preset **Other**, no build command). Turn on Web Analytics in the project if you want the page-view counts. `docs/` is disallowed in `robots.txt` and served with `noindex`.
