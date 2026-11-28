@@ -1,0 +1,153 @@
+/* ============================================================
+   casestudy.css - The case-study modal and every simulation widget.
+   Simulation classes are prefixed sim- and are theme-aware: they use
+   only the tokens from tokens.css.
+   ============================================================ */
+
+/* ============ MODAL ============ */
+html.cs-lock, html.cs-lock body { overflow: hidden; }
+.cs-modal { position: fixed; inset: 0; z-index: 300; display: none; }
+.cs-modal.open { display: block; }
+.cs-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.72); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; transition: opacity 220ms ease; }
+.cs-panel {
+  position: relative; max-width: 960px; margin: 4vh auto; max-height: 92vh; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 16px; box-shadow: var(--shadow-2);
+  opacity: 0; transform: translateY(28px) scale(0.985); transition: opacity 220ms ease, transform 320ms var(--ease);
+}
+.cs-modal.show .cs-backdrop { opacity: 1; }
+.cs-modal.show .cs-panel { opacity: 1; transform: none; }
+.cs-close {
+  position: sticky; top: 12px; float: right; margin: 12px 12px 0 0; z-index: 5; width: 40px; height: 40px; border-radius: 10px;
+  background: var(--bg-card-2); border: 1px solid var(--border-strong); color: var(--fg); cursor: pointer; font-size: 16px;
+  display: flex; align-items: center; justify-content: center; transition: all 180ms ease;
+}
+.cs-close:hover { border-color: var(--accent); color: var(--accent); }
+.cs-content { padding: 36px 40px 40px; clear: both; }
+.cs-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; }
+.cs-title { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 96; font-size: clamp(30px, 4.6vw, 48px); font-weight: 500; line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 10px; }
+.cs-lede { font-family: 'Fraunces', serif; font-style: italic; font-size: clamp(18px, 2.2vw, 22px); color: var(--muted); margin: 0 0 10px; line-height: 1.35; }
+.cs-tagline { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); margin-bottom: 26px; }
+.cs-figure { margin: 0 0 30px; }
+.cs-figure img, .cs-gallery img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-elev); }
+.cs-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 0 0 28px; }
+.cs-gallery figure { margin: 0; }
+.cs-gallery figcaption { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 8px; }
+.cs-block { margin-bottom: 30px; }
+.cs-block h4, .cs-sim h4 { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin: 0 0 12px; font-weight: 500; }
+.cs-block p { font-size: 16px; line-height: 1.7; color: var(--fg); margin: 0 0 12px; max-width: 70ch; }
+.cs-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; max-width: 70ch; }
+.cs-list li { position: relative; padding-left: 20px; font-size: 15.5px; line-height: 1.65; }
+.cs-list li::before { content: '\203A'; position: absolute; left: 0; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+.cs-redo li::before { content: '\21BB'; color: var(--accent-2); }
+.cs-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.cs-steps li { display: flex; gap: 12px; align-items: flex-start; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+.cs-step-n { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--bg); background: var(--accent); width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0; }
+.cs-steps strong { display: block; font-size: 15px; margin-bottom: 2px; }
+.cs-steps span:not(.cs-step-n) { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.cs-decisions { margin: 0; display: grid; gap: 4px 0; max-width: 70ch; }
+.cs-decisions dt { font-weight: 600; font-size: 16px; margin-top: 12px; color: var(--accent-3); }
+.cs-decisions dd { margin: 0; font-size: 15.5px; line-height: 1.65; }
+.cs-links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--border); }
+.cs-sim { background: var(--bg-elev); border: 1px solid var(--border-strong); border-radius: 14px; padding: 22px; margin: 6px 0 32px; }
+.cs-sim-intro { font-size: 15px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+/* ============ SIMULATION WIDGETS ============ */
+.sim-host { display: flex; flex-direction: column; gap: 14px; }
+.sim-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); }
+.sim-badge { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-4); border: 1px solid var(--accent-4); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.sim-canvas { width: 100%; display: block; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; touch-action: manipulation; }
+.sim-controls { display: grid; gap: 12px; }
+.sim-controls.two { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.sim-ctl { display: grid; grid-template-columns: minmax(150px, 220px) 1fr auto; gap: 12px; align-items: center; font-size: 13.5px; }
+.sim-controls.two .sim-ctl { grid-template-columns: 1fr; gap: 6px; }
+.sim-lbl { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); }
+.sim-val { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); min-width: 5.5ch; text-align: right; }
+.sim-ctl input[type=range] { width: 100%; accent-color: var(--accent); height: 28px; }
+.sim-select, .sim-input { width: 100%; background: var(--bg-card); color: var(--fg); border: 1px solid var(--border-strong); border-radius: 8px; padding: 10px 12px; font: inherit; font-size: 14px; }
+.sim-select:focus, .sim-input:focus { outline: none; border-color: var(--accent); }
+.sim-seg { display: flex; flex-wrap: wrap; gap: 6px; grid-column: span 2; }
+.sim-seg-btn { font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg); cursor: pointer; transition: all 160ms ease; }
+.sim-seg-btn:hover { border-color: var(--accent); }
+.sim-seg-btn[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.sim-btnrow { display: flex; gap: 10px; flex-wrap: wrap; }
+.sim-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.sim-stat { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.sim-stat.bad { border-color: var(--accent-2); }
+.sim-stat-l { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.sim-stat-v { font-family: 'Fraunces', serif; font-variation-settings: 'opsz' 40; font-size: 26px; margin-top: 4px; line-height: 1.1; }
+.sim-stat-s { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.sim-note { font-size: 14px; line-height: 1.65; color: var(--muted); border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 4px 0 0; max-width: 70ch; }
+.sim-sub { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 10px 0 0; font-weight: 500; }
+.sim-bars { display: grid; gap: 8px; }
+.sim-bar-row { display: grid; grid-template-columns: minmax(120px, 210px) 1fr minmax(70px, auto); gap: 12px; align-items: center; font-size: 13px; }
+.sim-bar-row.on .sim-bar-l { color: var(--accent); font-weight: 600; }
+.sim-bar-l { color: var(--muted); }
+.sim-bar-t { display: block; height: 8px; background: var(--bg-card-2); border-radius: 999px; overflow: hidden; }
+.sim-bar-f { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: width 300ms var(--ease); }
+.sim-bar-v { font-family: 'JetBrains Mono', monospace; text-align: right; }
+.sim-rules { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.55; }
+.sim-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.sim-tab { font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg); cursor: pointer; }
+.sim-tab[aria-selected="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.sim-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.sim-panel p { margin: 6px 0 10px; font-size: 14.5px; line-height: 1.6; }
+.sim-file { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); }
+.sim-code { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.5; overflow-x: auto; margin: 0; white-space: pre-wrap; word-break: break-word; color: var(--fg); }
+.sim-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.sim-form .sim-input { flex: 1; min-width: 200px; width: auto; }
+.sim-rank { display: grid; gap: 10px; }
+.sim-hit { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; }
+.sim-hit.top { border-color: var(--accent); }
+.sim-hit-h { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; font-size: 13px; }
+.sim-hit-h span { color: var(--muted); }
+.sim-hit-t { font-style: italic; font-size: 14.5px; line-height: 1.5; }
+.sim-answer { font-size: 15px; line-height: 1.6; margin: 6px 0 0; padding: 12px 14px; background: var(--bg-card); border-radius: 10px; border: 1px dashed var(--border-strong); }
+.sim-cols { display: grid; grid-template-columns: minmax(200px, 280px) 1fr; gap: 20px; align-items: center; }
+.sim-gauge svg { width: 100%; height: auto; }
+.sim-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; font-size: 14.5px; }
+.sim-list li { display: flex; gap: 10px; align-items: baseline; }
+.sim-list .ok { color: var(--accent-3); }
+.sim-list .gap { color: var(--fg); }
+.sim-tick { font-family: 'JetBrains Mono', monospace; }
+.sim-paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.sim-path { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.sim-path h5 { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 500; margin: 0 0 4px; }
+.sim-path-n { font-size: 13px; color: var(--muted); margin: 0 0 10px; line-height: 1.5; }
+.sim-stages { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 6px; }
+.sim-stages li { display: flex; justify-content: space-between; font-size: 13.5px; padding: 6px 10px; background: var(--bg-card-2); border-radius: 6px; }
+.sim-stages em { font-family: 'JetBrains Mono', monospace; font-style: normal; color: var(--accent); }
+.sim-path-w { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.5; }
+.sim-spans { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.sim-spans li { display: grid; grid-template-columns: 1fr auto minmax(140px, 180px) auto; gap: 10px; align-items: center; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--border-strong); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; }
+.sim-spans li.todo { border-left-color: var(--accent-2); }
+.sim-spans li.done { border-left-color: var(--accent-3); }
+.sim-spans li.auto { border-left-color: var(--accent); }
+.sim-span-t { display: flex; flex-direction: column; min-width: 0; }
+.sim-span-t span { color: var(--muted); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sim-span-m { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); }
+.sim-chip { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.sim-rules-list { margin: 0; padding-left: 18px; font-size: 13.5px; display: grid; gap: 4px; }
+.sim-rules-list .muted { color: var(--muted); list-style: none; margin-left: -18px; }
+.sim-check { font-size: 14px; display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.sim-check input { accent-color: var(--accent); width: 18px; height: 18px; }
+.sim-journal { font-family: 'Fraunces', serif; font-size: 17px; line-height: 1.55; background: var(--bg-card); border-radius: 10px; border: 1px solid var(--border); padding: 14px 16px; margin: 0; }
+.sim-bands { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.sim-band { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; display: grid; gap: 8px; }
+.sim-band-h { display: flex; justify-content: space-between; font-size: 13.5px; }
+.sim-band-d { font-size: 12.5px; color: var(--muted); }
+
+@media (max-width: 700px) {
+  .cs-panel { margin: 0; max-height: 100vh; height: 100vh; border-radius: 0; border: none; }
+  .cs-content { padding: 20px 18px 32px; }
+  .sim-ctl { grid-template-columns: 1fr auto; }
+  .sim-ctl .sim-lbl { grid-column: 1 / -1; }
+  .sim-seg { grid-column: 1 / -1; }
+  .sim-cols { grid-template-columns: 1fr; }
+  .sim-bar-row { grid-template-columns: 1fr minmax(70px, auto); }
+  .sim-bar-row .sim-bar-t { grid-column: 1 / -1; order: 3; }
+  .sim-spans li { grid-template-columns: 1fr auto; }
+  .sim-spans li select { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-panel, .cs-backdrop, .sim-bar-f { transition: none !important; }
+}

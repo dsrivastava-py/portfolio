@@ -7,24 +7,13 @@
   <circle cx="1010" cy="150" r="240" fill="#d4ff3a" opacity="0.08"/>
   <circle cx="180" cy="520" r="200" fill="#4dd4ac" opacity="0.07"/>
   <text x="90" y="150" font-family="'JetBrains Mono', monospace" font-size="24" letter-spacing="6" fill="#d4ff3a">DEVANSH SRIVASTAVA</text>
-  <text x="86" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="600" fill="#eef0f5">Data,</text>
-  <text x="86" y="380" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-style="italic" font-weight="600" fill="#d4ff3a">made decisive.</text>
-  <text x="90" y="452" font-family="'JetBrains Mono', monospace" font-size="26" fill="#8a8f9e">AI Data Consultant · ML Engineer · Analytics</text>
+  <text x="86" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="600" fill="#eef0f5">Hello, I&#8217;m Devansh.</text>
+  <text x="86" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" font-weight="600" fill="#d4ff3a">I help people decide with data.</text>
+  <text x="90" y="452" font-family="'JetBrains Mono', monospace" font-size="26" fill="#8a8f9e">Business data and strategy analyst · Kanpur to Delhi</text>
   <g font-family="'JetBrains Mono', monospace">
-    <g transform="translate(90,510)">
-      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
-      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">60K+</text>
-      <text x="20" y="56" font-size="14" fill="#8a8f9e">loan accounts</text>
-    </g>
-    <g transform="translate(330,510)">
-      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
-      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">10K+</text>
-      <text x="20" y="56" font-size="14" fill="#8a8f9e">LLM samples</text>
-    </g>
-    <g transform="translate(570,510)">
-      <rect width="220" height="72" rx="10" fill="#1a1d28" stroke="rgba(255,255,255,0.12)"/>
-      <text x="20" y="34" font-size="30" font-weight="700" fill="#eef0f5">4</text>
-      <text x="20" y="56" font-size="14" fill="#8a8f9e">ML systems shipped</text>
-    </g>
+    <rect x="90" y="510" width="640" height="56" rx="28" fill="none" stroke="rgba(255,255,255,0.18)"/>
+    <circle cx="122" cy="538" r="6" fill="#4dd4ac"/>
+    <text x="144" y="545" font-size="20" fill="#eef0f5">Open to projects, internships and jobs. Remote, Delhi NCR.</text>
   </g>
+  <text x="1110" y="580" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="22" fill="#d4ff3a">dsrivastava.in</text>
 </svg>

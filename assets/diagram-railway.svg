@@ -2,7 +2,7 @@
   <defs><marker id="ah5" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d4ff3a"/></marker></defs>
   <rect width="640" height="360" rx="16" fill="#14161f" stroke="rgba(255,255,255,0.08)"/>
   <text x="28" y="42" font-family="'JetBrains Mono', monospace" font-size="14" letter-spacing="2" fill="#d4ff3a">RAILWAY OPS ANALYTICS + BOOKING</text>
-  <text x="28" y="64" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a8f9e">not a toy CRUD app — an operations analytics pipeline</text>
+  <text x="28" y="64" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a8f9e">not a toy CRUD app - an operations analytics pipeline</text>
   <g font-family="'JetBrains Mono', monospace">
     <rect x="28" y="130" width="126" height="96" rx="12" fill="#1a1d28" stroke="rgba(255,255,255,0.10)"/>
     <text x="91" y="172" text-anchor="middle" font-size="13" font-weight="600" fill="#eef0f5">Booking</text>

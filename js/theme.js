@@ -1,5 +1,5 @@
 /* ============================================================
-   theme.js — Three-way theme switch (Console / Whitepaper /
+   theme.js - Three-way theme switch (Console / Whitepaper /
    Terminal) with localStorage persistence and the brief
    .theme-anim colour-transition flash.
    Extracted verbatim from index.html.

@@ -1,97 +1,177 @@
 /* ============================================================
-   casestudy.js — In-page case-study deep-dives (modal).
-   Triggered by [data-case] buttons on the flagship project cards.
-   Structure per case: Problem → Data → Approach → Key decision
-   & tradeoff → Result → What I'd do next.
-   Content is honest: no fabricated accuracy numbers; the debt case
-   leads on business outcome + pipeline, not a headline AUC.
+   casestudy.js - Case-study modal, driven by window.CASES (cases.js).
+   - Open by clicking any [data-case="slug"] control, or by visiting
+     #case-<slug>. Closing removes the hash.
+   - Each study renders: problem, who feels it, what I built, how it
+     works, a simulation (window.SIMS[slug]), decisions, what I would
+     redo, stack, links.
+   - Focus is trapped while open and returned to the opener on close.
+   - Simulations get a destroy() call on close so timers stop.
    ============================================================ */
 (function caseStudies() {
   const modal = document.getElementById('cs-modal');
-  if (!modal) return;
+  if (!modal || !window.CASES) return;
+  const panel = modal.querySelector('.cs-panel');
   const content = document.getElementById('cs-content');
   const closeBtn = document.getElementById('cs-close');
+  const E = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
+  const T = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; n.textContent = text; return n; };
 
-  const CASES = {
-    debt: {
-      title: 'AI-Driven Debt Collection & Recovery Analytics',
-      tagline: 'BFSI collections · Python · Random Forest · Power BI',
-      img: 'assets/diagram-debt.svg',
-      imgAlt: 'Debt-recovery pipeline: loan snapshots → DPD bucketing → roll-rate features → Random Forest scoring → prioritised calling → collections dashboard',
-      sections: [
-        ['The problem', 'Collections teams chase every overdue account with equal effort. That burns Cost Per Recovery on accounts that were never going to pay, and starves the ones that would have — if someone had called them first. The real question is not “who defaulted?” but “which accounts are worth an agent’s next hour?”'],
-        ['The data', '60,000+ loan snapshots. The first job was structure, not modelling: segment accounts into Days-Past-Due (DPD) buckets and compute roll-rates — the rate at which accounts migrate from one bucket to the next. Roll-rate is the earliest honest signal of whether an account will cure or slide.'],
-        ['The approach', 'A Random Forest scores recovery probability per account from DPD history, roll-rate, and account features. The score feeds a prioritised calling list, and the outcomes feed a Power BI collections dashboard tracking Cost Per Recovery and Recovery Rate across the lifecycle — so the model is judged on money recovered, not on an offline metric.'],
-        ['The key decision', 'The decision threshold is a ₹-decision, not a default of 0.5. Because each call costs money and each recovery returns outstanding principal, the profit-maximising cut-off sits wherever expected net recovery peaks — which is almost never “call everyone.” That single reframe is what the interactive <strong>Collections Desk</strong> above lets you feel: drag the calling budget and watch net recovered rise, peak, then fall.'],
-        ['Validation & honesty', 'The model was validated with 5-fold cross-validation. I deliberately audited the feature set for target leakage — any feature that quietly encodes the outcome (post-hoc status flags, recovered-amount fields) is dropped before training, because a collections model that looks perfect offline usually leaked. The Desk’s numbers are a seeded, illustrative distribution modelled on the project’s score profile — not live customer data.'],
-        ['What I’d do next', 'Add an uplift model (who is persuadable, not just who will pay), a champion/challenger loop on the calling policy, and per-bucket recovery-cost calibration so the threshold self-tunes as the book ages.']
-      ]
-    },
-    rag: {
-      title: 'RAG-based AI Teaching Assistant',
-      tagline: 'Retrieval-Augmented Generation · Whisper · bge-m3 · Ollama llama3.2',
-      img: 'assets/diagram-rag.svg',
-      imgAlt: 'RAG pipeline: multilingual lecture audio → Whisper transcription → chunking → bge-m3 embeddings → vector store → top-k retrieval → llama3.2 grounded answer',
-      sections: [
-        ['The problem', 'A 90-minute multilingual lecture is unsearchable. A student who wants one explanation re-watches the whole thing. The knowledge exists; it just isn’t retrievable.'],
-        ['The data', 'Raw lecture audio in multiple languages. Whisper transcribes it; the transcript is chunked into passages small enough to embed precisely but large enough to stay coherent.'],
-        ['The approach', 'Each chunk is embedded with <strong>bge-m3</strong> (strong multilingual retrieval) into a vector store. A student’s question is embedded the same way; cosine similarity pulls the top-k chunks; <strong>Ollama’s llama3.2</strong> generates an answer grounded strictly in those retrieved chunks — so it cites the lecture instead of hallucinating.'],
-        ['The key decision', 'Retrieval quality is the whole game — a weak retriever makes even a strong LLM guess. Choosing bge-m3 over a smaller English-only encoder was the decision that made multilingual grounding actually work. The <strong>Ask My Work</strong> module above previews this exact retrieval UI (its backend is being wired now).'],
-        ['The result', 'Ask a question, get a grounded answer with the source passages — no re-watching. The pattern generalises: swap the corpus and the same pipeline answers over any document set.'],
-        ['What I’d do next', 'Add reranking over the top-k, streamed token output, and an eval harness that scores answer-groundedness against the retrieved chunks so regressions are caught automatically.']
-      ]
-    },
-    demand: {
-      title: 'Dynamic Demand Heatmap & Ad Optimization',
-      tagline: 'DBSCAN · LangChain · Hugging Face · Streamlit · Folium',
-      img: 'assets/diagram-demand.svg',
-      imgAlt: 'Demand pipeline: live location pings → DBSCAN density clustering → hot-zone detection → LLM targeting rules → Streamlit/Folium dashboard → DSP-ready export',
-      sections: [
-        ['The problem', 'Ad spend gets sprayed across a whole city when demand is actually spiking in four specific blocks right now. Spraying wastes budget on cold area; the money should follow the density.'],
-        ['The data', 'Live location “demand pings.” The number of real demand zones is unknown up front and changes through the day — so you cannot pre-declare “k = 3 clusters.”'],
-        ['The approach', 'DBSCAN clusters by density, not by a fixed cluster count — it finds however many hot zones exist and labels the sparse in-between as noise. LangChain + Hugging Face translate each zone into hyper-local targeting rules, shipped as a Streamlit dashboard with Folium heatmaps and a DSP-ready export.'],
-        ['The key decision', 'DBSCAN over k-means, precisely because demand is spiky and its zone-count is unknown. The <strong>Demand Map</strong> module above lets you feel this: drop pings, drag epsilon (the density radius), and watch zones form and dissolve — no “number of clusters” knob anywhere.'],
-        ['The result', 'A budget split that follows real density (e.g. 50 / 30 / 20 across the top three zones) instead of an even smear across the map — spend concentrated where demand actually is.'],
-        ['What I’d do next', 'Add a k-distance elbow picker to choose epsilon defensibly, a time-animation of zones over the day, and a spend-simulator that projects reach per rupee for each split.']
-      ]
+  let current = null, opener = null, sim = null, closing = false;
+  const inerted = [];
+
+  function setBackgroundInert(on) {
+    if (on) {
+      [].forEach.call(document.body.children, n => {
+        if (n === modal || n.tagName === 'SCRIPT' || n.id === 'toast' || n.inert) return;
+        n.inert = true; inerted.push(n);
+      });
+    } else {
+      inerted.splice(0).forEach(n => { n.inert = false; });
     }
-  };
+  }
 
-  function open(key) {
-    const c = CASES[key];
-    if (!c) return;
-    let html = `<div class="cs-hero">
-        <div class="cs-eyebrow">CASE STUDY</div>
-        <h3 class="cs-title">${c.title}</h3>
-        <div class="cs-tagline">${c.tagline}</div>
-      </div>
-      <figure class="cs-figure">
-        <img src="${c.img}" alt="${c.imgAlt}" loading="lazy" width="880" height="360">
-        <figcaption>Architecture — generated schematic. Swap for a real dashboard export any time.</figcaption>
-      </figure>
-      <div class="cs-body">`;
-    c.sections.forEach(([h, b]) => {
-      html += `<section class="cs-block"><h4>${h}</h4><p>${b}</p></section>`;
+  function block(title, child) {
+    const b = E('section', 'cs-block');
+    b.appendChild(T('h4', '', title));
+    (Array.isArray(child) ? child : [child]).forEach(c => b.appendChild(c));
+    return b;
+  }
+  function list(items, cls) { const ul = E('ul', cls || 'cs-list'); items.forEach(i => ul.appendChild(T('li', '', i))); return ul; }
+
+  function render(slug) {
+    const c = window.CASES[slug];
+    content.innerHTML = '';
+    const i = window.CASE_ORDER.indexOf(slug);
+    content.appendChild(T('div', 'cs-eyebrow', 'Case study ' + String(i + 1).padStart(2, '0') + ' of ' + window.CASE_ORDER.length));
+    const h = T('h3', 'cs-title', c.title); h.id = 'cs-title'; content.appendChild(h);
+    content.appendChild(T('p', 'cs-lede', c.tag));
+    content.appendChild(T('div', 'cs-tagline', c.meta));
+
+    if (c.img) {
+      const fig = E('figure', 'cs-figure');
+      const img = E('img'); img.src = c.img; img.alt = c.imgAlt || ''; img.loading = 'lazy'; img.width = 640; img.height = 360; img.decoding = 'async';
+      fig.appendChild(img); content.appendChild(fig);
+    }
+    content.appendChild(block('The problem', c.problem.map(p => T('p', '', p))));
+    content.appendChild(block('Who feels it', T('p', '', c.who)));
+    content.appendChild(block('What I built', list(c.built)));
+
+    const steps = E('ol', 'cs-steps');
+    c.how.forEach((s, k) => { const li = E('li'); li.appendChild(T('span', 'cs-step-n', String(k + 1))); const d = E('div'); d.appendChild(T('strong', '', s[0])); d.appendChild(T('span', '', s[1])); li.appendChild(d); steps.appendChild(li); });
+    content.appendChild(block('How it works', steps));
+
+    if (c.gallery) {
+      const g = E('div', 'cs-gallery');
+      c.gallery.forEach(x => { const f = E('figure'); const im = E('img'); im.src = x[0]; im.alt = x[1]; im.loading = 'lazy'; im.width = 640; im.height = 360; f.appendChild(im); f.appendChild(T('figcaption', '', x[1])); g.appendChild(f); });
+      content.appendChild(g);
+    }
+
+    const simBox = E('section', 'cs-sim');
+    simBox.id = 'cs-sim';
+    simBox.appendChild(T('h4', '', c.simTitle));
+    simBox.appendChild(T('p', 'cs-sim-intro', c.simIntro));
+    const host = E('div', 'sim-host'); simBox.appendChild(host);
+    content.appendChild(simBox);
+
+    const dec = E('dl', 'cs-decisions');
+    c.decisions.forEach(d => { dec.appendChild(T('dt', '', d[0])); dec.appendChild(T('dd', '', d[1])); });
+    content.appendChild(block('Decisions and trade-offs', dec));
+    content.appendChild(block('What went wrong, and what I would redo', list(c.redo, 'cs-list cs-redo')));
+
+    const stack = E('div', 'pill-grid'); c.stack.forEach(s => stack.appendChild(T('span', 'pill', s)));
+    content.appendChild(block('Stack', stack));
+
+    const links = E('div', 'cs-links');
+    if (c.live) { const a = T('a', 'btn-primary', 'Open the live site'); a.href = c.live; a.target = '_blank'; a.rel = 'noopener'; links.appendChild(a); }
+    if (c.repo) { const a = T('a', 'btn-primary', 'See the code on GitHub'); a.href = c.repo; a.target = '_blank'; a.rel = 'noopener'; links.appendChild(a); }
+    const prev = window.CASE_ORDER[(i + window.CASE_ORDER.length - 1) % window.CASE_ORDER.length];
+    const next = window.CASE_ORDER[(i + 1) % window.CASE_ORDER.length];
+    [['Previous: ' + window.CASES[prev].title, prev], ['Next: ' + window.CASES[next].title, next]].forEach(x => {
+      const b = T('button', 'btn-ghost', x[0]); b.type = 'button'; b.addEventListener('click', () => go(x[1])); links.appendChild(b);
     });
-    html += `</div>`;
-    content.innerHTML = html;
+    content.appendChild(links);
+
+    // simulation (guarded: a broken sim must never break the study)
+    try {
+      if (window.SIMS && typeof window.SIMS[slug] === 'function') sim = window.SIMS[slug](host) || null;
+      else host.appendChild(T('p', 'sim-note', 'The simulation for this project is not available.'));
+    } catch (err) {
+      host.appendChild(T('p', 'sim-note', 'The simulation could not start.'));
+      if (window.console) console.error('sim ' + slug, err);
+    }
+    panel.scrollTop = 0;
+  }
+
+  function stopSim() { if (sim && sim.destroy) { try { sim.destroy(); } catch (e) {} } sim = null; }
+
+  function open(slug, from) {
+    if (!window.CASES[slug]) return;
+    stopSim();
+    if (!current) opener = from || document.activeElement;
+    current = slug; closing = false;
     modal.classList.add('open');
+    render(slug);
     modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-    closeBtn.focus();
+    panel.setAttribute('aria-labelledby', 'cs-title');
+    document.documentElement.classList.add('cs-lock');
+    setBackgroundInert(true);
+    requestAnimationFrame(() => modal.classList.add('show'));
+    closeBtn.focus({ preventScroll: true });
   }
 
-  function close() {
-    modal.classList.remove('open');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-    content.scrollTop = 0;
+  function close(fromHash) {
+    if (!current || closing) return;
+    closing = true;
+    stopSim();
+    modal.classList.remove('show');
+    const done = () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.documentElement.classList.remove('cs-lock');
+      setBackgroundInert(false);
+      content.innerHTML = '';
+      current = null; closing = false;
+      if (opener && opener.focus) { try { opener.focus({ preventScroll: true }); } catch (e) {} }
+      opener = null;
+    };
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) done(); else setTimeout(done, 220);
+    if (!fromHash && /^#case-/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search + '#work');
   }
 
-  document.querySelectorAll('[data-case]').forEach(btn => {
-    btn.addEventListener('click', (e) => { e.preventDefault(); open(btn.dataset.case); });
+  function go(slug) {
+    history.replaceState(null, '', '#case-' + slug);
+    open(slug);
+    closeBtn.focus({ preventScroll: true });
+  }
+
+  function fromHash() {
+    const m = /^#case-([a-z]+)$/.exec(location.hash);
+    if (m && window.CASES[m[1]]) { if (current !== m[1]) open(m[1]); } else if (current) close(true);
+  }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-case]');
+    if (!t) return;
+    e.preventDefault();
+    const slug = t.getAttribute('data-case');
+    history.pushState(null, '', '#case-' + slug);
+    open(slug, t);
   });
-  closeBtn.addEventListener('click', close);
-  modal.addEventListener('click', (e) => { if (e.target === modal || e.target.classList.contains('cs-backdrop')) close(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+  closeBtn.addEventListener('click', () => close(false));
+  modal.querySelector('.cs-backdrop').addEventListener('click', () => close(false));
+  window.addEventListener('hashchange', fromHash);
+  document.addEventListener('keydown', e => {
+    if (!current) return;
+    if (e.key === 'Escape') { e.preventDefault(); close(false); return; }
+    if (e.key !== 'Tab') return;
+    const f = [].filter.call(panel.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])'), n => n.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  window.addEventListener('load', fromHash);
+  fromHash();
 })();

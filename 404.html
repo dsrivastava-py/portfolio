@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Anti-FOUC: apply the saved theme before first paint (matches index.html). -->
 <script>try{var t=localStorage.getItem('ds-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
-<title>404 — this route never shipped · Devansh Srivastava</title>
+<title>Page not found | Devansh Srivastava</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d0e14">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -42,21 +42,21 @@
       <div class="nf-code">4<em>0</em>4</div>
       <div class="nf-term">
         <div><span class="p">$</span> cd <span class="ok">.<span id="nf-path">/wherever-you-were-going</span></span></div>
-        <div><span class="err">bash: cd: no such route — it never shipped (or already rolled off the book).</span></div>
-        <div><span class="p">$</span> suggest --next</div>
+        <div><span class="err">bash: cd: no such page. Either it moved, or the link had a typo.</span></div>
+        <div><span class="p">$</span> take me somewhere useful</div>
       </div>
-      <p class="nf-msg"><strong>This page defaulted.</strong> The model would’ve flagged it early — but you can still recover the account.</p>
+      <p class="nf-msg"><strong>I could not find that page.</strong> The good news: the rest of the site is where you left it.</p>
       <div class="nf-actions">
         <a href="/" class="nf-btn primary">← Back to the homepage</a>
-        <a href="/#projects" class="nf-btn">See the projects</a>
-        <a href="/#playground" class="nf-btn">Open the playground</a>
+        <a href="/#work" class="nf-btn">See the work</a>
+        <a href="/#contact" class="nf-btn">Say hello</a>
       </div>
     </div>
   </div>
   <script>
     // Show the path the visitor actually mistyped (read-only, escaped by textContent).
     try { document.getElementById('nf-path').textContent = location.pathname + location.search; } catch (e) {}
-    try { console.log('%c404 — this route never shipped. Home: /', 'color:#7dd3a8;font-family:monospace;font-size:13px'); } catch (e) {}
+    try { console.log('%c404. Home is at /', 'color:#7dd3a8;font-family:monospace;font-size:13px'); } catch (e) {}
   </script>
   <!-- Vercel Web Analytics -->
   <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>

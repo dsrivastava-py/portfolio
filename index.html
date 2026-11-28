@@ -3,70 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Anti-FOUC: apply the saved theme before first paint so there's no console→terminal flash. -->
+<!-- Anti-FOUC: apply the saved theme before first paint. -->
 <script>try{var t=localStorage.getItem('ds-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
-<title>Devansh Srivastava — AI Data Consultant & ML Engineer</title>
-<meta name="description" content="AI Data Consultant & ML engineer. Debt-recovery scoring on 60K+ loan accounts, real-time DBSCAN demand maps, and RAG pipelines. B.Com on paper. Production ML in practice.">
+<title>Devansh Srivastava | Business Data and Strategy Analyst</title>
+<meta name="description" content="Devansh Srivastava is a business data and strategy analyst from Kanpur, now in Delhi. Case studies on tools for students, collections teams, advertisers and classrooms. Open to projects, internships and jobs.">
 <meta name="author" content="Devansh Srivastava">
-<link rel="canonical" href="https://devanshsrivastava.vercel.app/">
+<link rel="canonical" href="https://dsrivastava.in/">
 <meta name="theme-color" content="#0d0e14">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <!-- Open Graph / Twitter -->
-<meta property="og:title" content="Devansh Srivastava — AI Data Consultant & ML Engineer">
-<meta property="og:description" content="Data, made decisive. Debt-recovery scoring, real-time demand maps, and RAG pipelines you can actually touch.">
+<meta property="og:title" content="Devansh Srivastava | Business Data and Strategy Analyst">
+<meta property="og:description" content="I help people decide with data. Case studies on tools for students, collections teams, advertisers and classrooms.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://devanshsrivastava.vercel.app/">
-<meta property="og:image" content="https://devanshsrivastava.vercel.app/assets/og-image.png">
+<meta property="og:url" content="https://dsrivastava.in/">
+<meta property="og:image" content="https://dsrivastava.in/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Devansh Srivastava — AI Data Consultant & ML Engineer">
-<meta name="twitter:description" content="Data, made decisive. Debt-recovery scoring, real-time demand maps, and RAG pipelines you can actually touch.">
-<meta name="twitter:image" content="https://devanshsrivastava.vercel.app/assets/og-image.png">
+<meta name="twitter:title" content="Devansh Srivastava | Business Data and Strategy Analyst">
+<meta name="twitter:description" content="I help people decide with data. Case studies on tools for students, collections teams, advertisers and classrooms.">
+<meta name="twitter:image" content="https://dsrivastava.in/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Fonts: only the weights actually used are requested (Fraunces trimmed from 300..900 to 400/500).
-     Font Awesome CDN dropped entirely — icons are now the inline SVG sprite in <body>.
-     Loaded non-render-blocking via the print→all swap; display=swap avoids invisible text. -->
+<!-- Fonts load without blocking render (print to all swap). -->
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"></noscript>
-<!-- Local styles. Cascade order: tokens → base → layout → content → playground → utilities. -->
+<!-- Local styles. Cascade order: tokens, base, layout, content, casestudy, utilities. -->
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/content.css">
-<link rel="stylesheet" href="css/playground.css">
+<link rel="stylesheet" href="css/casestudy.css">
 <link rel="stylesheet" href="css/utilities.css">
-<!-- Structured data for search + AI answer engines -->
+<noscript><style>.reveal-on-scroll{opacity:1;transform:none}</style></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Devansh Srivastava",
-  "jobTitle": "AI Data Consultant",
-  "url": "https://devanshsrivastava.vercel.app/",
+  "jobTitle": "Business Data and Strategy Analyst",
+  "url": "https://dsrivastava.in/",
   "worksFor": { "@type": "Organization", "name": "Deccan AI" },
-  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kirori Mal College, University of Delhi" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Kirori Mal College, University of Delhi" },
+    { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Madras" }
+  ],
+  "address": { "@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN" },
   "email": "mailto:devansh.kmc@gmail.com",
   "sameAs": [
     "https://linkedin.com/in/connectwithdevansh",
     "https://github.com/dsrivastava-py"
   ],
-  "knowsAbout": ["Machine Learning", "Data Science", "Random Forest", "DBSCAN", "Retrieval-Augmented Generation", "LLMs", "Python", "Power BI", "Data Analytics"]
+  "knowsAbout": ["Market research", "Financial analysis", "Data analysis", "Python", "Power BI", "Machine learning", "Retrieval-augmented generation"]
 }
 </script>
 </head>
 <body>
 
-<!-- Skip link (a11y) -->
 <a href="#main" class="skip-link">Skip to content</a>
 
-<!-- ============ INLINE SVG ICON SPRITE ============
-     Replaces the Font Awesome CDN. Every icon is referenced via
-     <svg class="icon"><use href="#i-…"/></svg>. Stroke = currentColor,
-     size = 1em, so icons inherit colour and font-size from context. -->
+<!-- Inline SVG icon sprite. Each icon is an svg with class icon and a use element pointing at its symbol id -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
   <symbol id="i-chart-line" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></symbol>
   <symbol id="i-file-invoice" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 9h1"/><path d="M9 13h6"/><path d="M9 17h6"/></symbol>
@@ -93,20 +91,22 @@
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
 </defs></svg>
 
 <!-- ============ HEADER ============ -->
 <header class="header">
   <div class="header-inner">
     <a href="#" class="logo"><span class="slash">/</span>devansh</a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#playground">Playground</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#writing">Writing</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certificates</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
@@ -115,23 +115,23 @@
         <button class="theme-btn" data-theme="whitepaper" aria-pressed="false" aria-label="Whitepaper theme"><svg class="icon"><use href="#i-file-invoice"/></svg></button>
         <button class="theme-btn" data-theme="terminal" aria-pressed="false" aria-label="Terminal theme"><svg class="icon"><use href="#i-terminal"/></svg></button>
       </div>
-      <a href="assets/resume.pdf" download class="icon-link" id="resume-link" aria-label="Download résumé (PDF)"><svg class="icon" style="font-size:16px;"><use href="#i-file-down"/></svg></a>
+      <a href="assets/resume-latest.pdf" class="icon-link" id="resume-link" download="Devansh-Srivastava-Resume.pdf" aria-label="Download resume (PDF)"><svg class="icon" style="font-size:16px;"><use href="#i-file-down"/></svg></a>
       <a href="https://linkedin.com/in/connectwithdevansh" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn"><svg class="icon" style="font-size:16px;"><use href="#i-linkedin"/></svg></a>
       <a href="https://github.com/dsrivastava-py" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub"><svg class="icon" style="font-size:16px;"><use href="#i-github"/></svg></a>
-      <a href="#contact" class="btn-primary">Let's talk <svg class="icon" style="font-size:10px;"><use href="#i-arrow-right"/></svg></a>
-      <button class="menu-btn" id="menu-btn" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <a href="#contact" class="btn-primary magnetic">Say hello <svg class="icon" style="font-size:10px;"><use href="#i-arrow-right"/></svg></a>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
   <div class="nav-progress" id="nav-progress"></div>
 </header>
 <div class="mobile-nav" id="mobile-nav">
   <a href="#about">About</a>
-  <a href="#skills">Skills</a>
+  <a href="#work">Work</a>
   <a href="#experience">Experience</a>
-  <a href="#projects">Projects</a>
-  <a href="#playground">Playground</a>
-  <a href="#certifications">Certifications</a>
-  <a href="#writing">Writing</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#certifications">Certificates</a>
   <a href="#contact">Contact</a>
 </div>
 
@@ -145,37 +145,38 @@
   <div class="float-dot d2"></div>
   <div class="hero-inner">
     <div>
-      <div class="eyebrow" aria-label="AI Data Consultant — ML &amp; Analytics"><span class="tw-prefix">▸ </span><span id="tw">AI Data Consultant</span><span class="tw-caret" aria-hidden="true">▌</span></div>
-      <h1>Data,<br><em>made decisive.</em></h1>
-      <p class="hero-sub">I build the models that decide which loans get recovered, which ad zone gets the budget, and which face walks through the door. B.Com on paper. Production ML in practice.</p>
+      <div class="eyebrow" aria-label="Business data and strategy analyst"><span class="tw-prefix">&#9656; </span><span id="tw">Business data and strategy analyst</span><span class="tw-caret" aria-hidden="true">&#9612;</span></div>
+      <h1>Hello, I&rsquo;m Devansh.<br>I help people <em>decide with data.</em></h1>
+      <p class="hero-sub">From Kanpur, now in Delhi. I have run a small business, led a school tech fest, consulted for a brand, and built tools for students, lenders and classrooms. Scroll down to meet the people those tools were for.</p>
+      <div class="availability"><span class="avail-dot"></span> Open to projects, internships and jobs &middot; Remote, or Delhi and Delhi NCR</div>
       <div class="hero-cta">
-        <a href="#projects" class="btn-primary">View the work <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></a>
-        <a href="assets/resume.pdf" download class="btn-ghost" id="resume-link-2">Download résumé <svg class="icon" style="font-size:11px;"><use href="#i-arrow-down"/></svg></a>
+        <a href="#work" class="btn-primary magnetic">Read the case studies <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></a>
+        <a href="#contact" class="btn-ghost magnetic">Start a conversation</a>
       </div>
       <div class="stat-strip">
-        <div><div class="stat-val" data-count="60" data-suffix="K"><span class="cv">60K</span><span class="unit">+</span></div><div class="stat-lbl">loan accounts scored</div></div>
-        <div><div class="stat-val" data-count="10" data-suffix="K"><span class="cv">10K</span><span class="unit">+</span></div><div class="stat-lbl">LLM samples annotated</div></div>
-        <div><div class="stat-val" data-count="15" data-suffix=""><span class="cv">15</span><span class="unit">+</span></div><div class="stat-lbl">bias patterns caught</div></div>
-        <div><div class="stat-val" data-count="4" data-suffix=""><span class="cv">4</span></div><div class="stat-lbl">ML systems shipped</div></div>
+        <div><div class="stat-val stat-text">Kanpur<span class="unit"> to </span>Delhi</div><div class="stat-lbl">where I grew up, and where I work from</div></div>
+        <div><div class="stat-val" data-count="110" data-suffix="x"><span class="cv">110x</span></div><div class="stat-lbl">return on my first INR 100, at DSHORN-Animez</div></div>
+        <div><div class="stat-val" data-count="11" data-suffix=""><span class="cv">11</span></div><div class="stat-lbl">things built, nine told as full case studies</div></div>
+        <div><div class="stat-val" data-count="2" data-suffix=""><span class="cv">2</span></div><div class="stat-lbl">degrees at once: B.Com and IIT Madras</div></div>
       </div>
     </div>
     <div class="hero-viz">
-      <svg id="hero-svg" viewBox="0 0 500 500" aria-label="Animated regression plot">
+      <svg id="hero-route" viewBox="0 0 460 520" role="img" aria-label="A route from Kanpur in 2023, through Delhi, to IIT Madras in 2026">
         <defs>
-          <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="var(--accent-3)" stop-opacity="0.3"/>
-            <stop offset="100%" stop-color="var(--accent)" stop-opacity="1"/>
+          <linearGradient id="routeGrad" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="var(--accent-3)"/>
+            <stop offset="100%" stop-color="var(--accent)"/>
           </linearGradient>
         </defs>
-        <g id="hero-grid" stroke="var(--border)" stroke-width="0.5"></g>
-        <line x1="60" y1="440" x2="460" y2="440" stroke="var(--border-strong)" stroke-width="1.5"/>
-        <line x1="60" y1="40" x2="60" y2="440" stroke="var(--border-strong)" stroke-width="1.5"/>
-        <text x="460" y="460" font-family="JetBrains Mono" font-size="10" fill="var(--muted)" text-anchor="end">x →</text>
-        <text x="40" y="50" font-family="JetBrains Mono" font-size="10" fill="var(--muted)" text-anchor="end">y ↑</text>
-        <g id="hero-points"></g>
-        <line id="hero-line" stroke="url(#lineGrad)" stroke-width="2.5" stroke-linecap="round"/>
-        <text id="hero-r2" x="440" y="60" font-family="JetBrains Mono" font-size="12" fill="var(--accent)" text-anchor="end" font-weight="700">R² = 0.94</text>
-        <text x="440" y="76" font-family="JetBrains Mono" font-size="10" fill="var(--muted)" text-anchor="end">y = mx + b</text>
+        <g class="route-grid" stroke="var(--border)" stroke-width="0.6">
+          <path d="M0 60H460M0 140H460M0 220H460M0 300H460M0 380H460M0 460H460M60 0V520M140 0V520M220 0V520M300 0V520M380 0V520"/>
+        </g>
+        <path id="route-ghost" d="M80 440 C 80 380, 330 420, 330 340 C 330 280, 130 300, 130 220 C 130 150, 340 170, 340 90" fill="none" stroke="var(--border-strong)" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+        <path id="route-line" d="M80 440 C 80 380, 330 420, 330 340 C 330 280, 130 300, 130 220 C 130 150, 340 170, 340 90" pathLength="1" fill="none" stroke="url(#routeGrad)" stroke-width="3.5" stroke-linecap="round"/>
+        <g class="route-node" style="--d:0"><circle cx="80" cy="440" r="9"/><text x="100" y="436" class="rt-year">2023 &middot; Kanpur</text><text x="100" y="454" class="rt-note">INR 100 became INR 13,000+</text></g>
+        <g class="route-node" style="--d:1"><circle cx="330" cy="340" r="9"/><text x="310" y="336" text-anchor="end" class="rt-year">2024 &middot; Delhi</text><text x="310" y="354" text-anchor="end" class="rt-note">Kirori Mal College</text></g>
+        <g class="route-node" style="--d:2"><circle cx="130" cy="220" r="9"/><text x="150" y="216" class="rt-year">2025 &middot; Consulting</text><text x="150" y="234" class="rt-note">StillFresh, Deccan AI</text></g>
+        <g class="route-node here" style="--d:3"><circle class="pulse" cx="340" cy="90" r="9"/><circle cx="340" cy="90" r="9"/><text x="320" y="86" text-anchor="end" class="rt-year">2026 &middot; IIT Madras</text><text x="320" y="104" text-anchor="end" class="rt-note">and Nurturing Green</text></g>
       </svg>
     </div>
   </div>
@@ -184,8 +185,8 @@
 <!-- ============ MARQUEE ============ -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track" id="marquee-track">
-    <span>PYTHON</span><span class="sep">·</span><span>SCIKIT-LEARN</span><span class="sep">·</span><span>RANDOM FOREST</span><span class="sep">·</span><span>TENSORFLOW</span><span class="sep">·</span><span>LANGCHAIN</span><span class="sep">·</span><span>RAG</span><span class="sep">·</span><span>LLMs</span><span class="sep">·</span><span>POWER BI</span><span class="sep">·</span><span>STREAMLIT</span><span class="sep">·</span><span>SQL</span><span class="sep">·</span><span>DBSCAN</span><span class="sep">·</span><span>HUGGING FACE</span><span class="sep">·</span><span>DJANGO</span><span class="sep">·</span><span>FLASK</span><span class="sep">·</span><span>GIT</span><span class="sep">·</span>
-    <span>PYTHON</span><span class="sep">·</span><span>SCIKIT-LEARN</span><span class="sep">·</span><span>RANDOM FOREST</span><span class="sep">·</span><span>TENSORFLOW</span><span class="sep">·</span><span>LANGCHAIN</span><span class="sep">·</span><span>RAG</span><span class="sep">·</span><span>LLMs</span><span class="sep">·</span><span>POWER BI</span><span class="sep">·</span><span>STREAMLIT</span><span class="sep">·</span><span>SQL</span><span class="sep">·</span><span>DBSCAN</span><span class="sep">·</span><span>HUGGING FACE</span><span class="sep">·</span><span>DJANGO</span><span class="sep">·</span><span>FLASK</span><span class="sep">·</span><span>GIT</span><span class="sep">·</span>
+    <span>RESEARCH</span><span class="sep">&middot;</span><span>FINANCIAL ANALYSIS</span><span class="sep">&middot;</span><span>STRATEGY</span><span class="sep">&middot;</span><span>PYTHON</span><span class="sep">&middot;</span><span>POWER BI</span><span class="sep">&middot;</span><span>SQL</span><span class="sep">&middot;</span><span>EXCEL</span><span class="sep">&middot;</span><span>LLM EVALUATION</span><span class="sep">&middot;</span><span>STORYTELLING</span><span class="sep">&middot;</span><span>MACHINE LEARNING</span><span class="sep">&middot;</span><span>RAG</span><span class="sep">&middot;</span>
+    <span>RESEARCH</span><span class="sep">&middot;</span><span>FINANCIAL ANALYSIS</span><span class="sep">&middot;</span><span>STRATEGY</span><span class="sep">&middot;</span><span>PYTHON</span><span class="sep">&middot;</span><span>POWER BI</span><span class="sep">&middot;</span><span>SQL</span><span class="sep">&middot;</span><span>EXCEL</span><span class="sep">&middot;</span><span>LLM EVALUATION</span><span class="sep">&middot;</span><span>STORYTELLING</span><span class="sep">&middot;</span><span>MACHINE LEARNING</span><span class="sep">&middot;</span><span>RAG</span><span class="sep">&middot;</span>
   </div>
 </div>
 
@@ -193,79 +194,200 @@
 <section id="about">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">00 — ABOUT</div>
-      <h2 class="section-title">B.Com on paper.<br><em>Production ML in practice.</em></h2>
+      <div class="section-num">01 / ABOUT</div>
+      <h2 class="section-title">A school desk in Kanpur,<br><em>and two degrees at once.</em></h2>
     </div>
     <div class="about-grid">
       <div class="about-body reveal-on-scroll">
-        <p>Born in Kanpur. Currently a B.Com student at Kirori Mal College, University of Delhi — CGPA 8.77, 4th semester. The degree says commerce. The actual work says AI Data Consultant.</p>
-        <p>I've spent the last two years building things most people assume need a CS degree: a Random Forest model scoring 60,000+ loan accounts by recovery probability, a real-time geo-clustering pipeline for ad targeting, a RAG-based teaching assistant that transcribes and answers over lectures in multiple languages, and a YOLOv8 face-detection attendance system that registers new faces without freezing the camera feed.</p>
-        <p>I currently work as an <strong>AI Data Consultant at Deccan AI</strong>, building post-training data pipelines for frontier LLM labs inside an ISO27001 &amp; SOC2-certified framework. Before that: Research &amp; Analytics Consultant at <strong>180 Degrees Consulting</strong>, and founder of a consumer venture that turned a ₹500 seed budget into a 110x return in 25 days under IIT Kanpur's CSR incubation program.</p>
-        <p>I mix numbers with narrative. That's the whole pitch.</p>
+        <p>I grew up in Kanpur and studied at Shree Sanatan Dharm Education Centre. In 2023, while still at school, I started DSHORN-Animez with INR 100. In under 25 days it had brought in INR 13,000+ from 137 customers. I owned the numbers: costs, revenue, pricing and stock. That is where I learned that a number only matters when someone makes a decision with it.</p>
+        <p>The same year I became President of our school&rsquo;s Techno Fair, a two-day fest with 500+ participants and 100+ volunteers. Event clashes were eating hours, so I wrote a small Python tool over the raw Excel registrations. Sorting out clashes went from about 3 hours to about 30 minutes. I understood code as a way to give people their time back.</p>
+        <p>I chose commerce at Kirori Mal College, University of Delhi, because I wanted to understand how businesses actually work. The consulting, finance and entrepreneurship societies taught me to ask good questions. Data and code taught me how to answer them. In 2026 I added a BS in Data Science and Applications at IIT Madras (2026-2029, 81% grade), alongside the B.Com.</p>
+        <p>Today I work as an AI data consultant at Deccan AI, checking how frontier AI models fail, and as an intern at Nurturing Green, where I help a 15-year-old manufacturer write down how it really runs. On the side I build things that try to help one kind of person at a time: a career guide for students, a diary that writes itself, a call list for a collections team.</p>
+        <p>I want my next work to sit where data meets a real decision. <strong>Projects, internships or a job, remote or in Delhi and Delhi NCR.</strong></p>
       </div>
       <div class="about-side reveal-on-scroll">
-        <div class="about-card">
-          <div class="label">Based in</div>
-          <div class="value">Delhi, India</div>
-          <div class="sub">Originally from Kanpur</div>
-        </div>
-        <div class="about-card">
-          <div class="label">Currently</div>
-          <div class="value">AI Data Consultant</div>
-          <div class="sub">Deccan AI — Remote</div>
-        </div>
-        <div class="about-card">
-          <div class="label">Education</div>
-          <div class="value">B.Com, KMC DU</div>
-          <div class="sub">CGPA 8.77 · 4th semester</div>
-        </div>
-        <div class="about-card">
-          <div class="label">Focus</div>
-          <div class="value">ML · RAG · Analytics</div>
-          <div class="sub">Production pipelines, not notebooks</div>
-        </div>
+        <div class="about-card glow-card"><div class="label">Right now</div><div class="value">AI data consultant</div><div class="sub">Deccan AI &middot; since Nov 2025</div></div>
+        <div class="about-card glow-card"><div class="label">Studying</div><div class="value">B.Com and BS Data Science</div><div class="sub">KMC, Delhi University &middot; IIT Madras</div></div>
+        <div class="about-card glow-card"><div class="label">Based in</div><div class="value">New Delhi</div><div class="sub">Roots in Kanpur &middot; happy to work remotely</div></div>
+        <div class="about-card glow-card"><div class="label">Good at</div><div class="value">Making messy things clear</div><div class="sub">research, numbers, and the story around them</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ SKILLS ============ -->
-<section id="skills">
+<!-- ============ WORK ============ -->
+<section id="work">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">01 — SKILLS</div>
-      <h2 class="section-title">The <em>stack</em>, no padding.</h2>
-      <p class="section-kicker">Every tool listed below has shipped something. No "familiar with" — these are the ones I reach for when the deadline is real.</p>
+      <div class="section-num">02 / WORK</div>
+      <h2 class="section-title">Things I built for <em>someone in particular.</em></h2>
+      <p class="section-kicker">Each one started with a person who was stuck. Open a case study to read the problem, the decisions, and what I would redo. Every one has something you can play with.</p>
     </div>
-    <div class="skills-grid reveal-on-scroll">
-      <div class="skill-group">
-        <div class="group-title"><svg class="icon"><use href="#i-code"/></svg> LANGUAGES</div>
-        <div class="pill-grid">
-          <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">MySQL</span>
+    <div class="projects-grid">
+      <article class="project-card glow-card reveal-on-scroll featured" id="proj-chanakya" style="--i:0">
+        <div class="project-media"><img src="assets/diagram-chanakya.svg" alt="ChanakyaOS: from where you are to a readiness score and pathways" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">ChanakyaOS</h3>
+            <span class="project-status">Flagship</span>
+          </div>
+          <p class="project-who">For students</p>
+          <p class="project-desc">Students do not lack opportunities. They lack a plan. ChanakyaOS reads where you are and builds you several realistic routes, with a resume engine and an assistant that knows your story.</p>
+          <div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">Supabase</span><span class="project-tag">Llama 3.3</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="chanakya">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://chanakya-os.vercel.app/" target="_blank" rel="noopener">Live demo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+            <a class="project-link" href="https://github.com/dsrivastava-py/ChanakyaOS" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="group-title"><svg class="icon"><use href="#i-brain"/></svg> ML &amp; DATA SCIENCE</div>
-        <div class="pill-grid">
-          <span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Scikit-learn</span><span class="pill">TensorFlow</span><span class="pill">Random Forest</span><span class="pill">DBSCAN</span><span class="pill">Feature Engineering</span><span class="pill">Statistical Analysis</span><span class="pill">EDA</span><span class="pill">Data Cleaning / ETL</span><span class="pill">Model Evaluation</span>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-debt" style="--i:1">
+        <div class="project-media"><img src="assets/diagram-debt.svg" alt="Debt recovery pipeline from loan snapshots to a calling list" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Debt Collection and Recovery</h3>
+            <span class="project-status">Case study</span>
+          </div>
+          <p class="project-who">For collections teams</p>
+          <p class="project-desc">A team can only make so many calls. This helps decide whose call is worth its cost, and it tells the honest story of the score I stopped trusting.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Streamlit</span><span class="project-tag">SQL</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="debt">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="group-title"><svg class="icon"><use href="#i-bot"/></svg> GENERATIVE AI &amp; NLP</div>
-        <div class="pill-grid">
-          <span class="pill">LLMs</span><span class="pill">RAG</span><span class="pill">LangChain</span><span class="pill">Hugging Face</span><span class="pill">OpenAI Whisper</span><span class="pill">Ollama</span><span class="pill">Embeddings</span><span class="pill">Prompt Engineering</span><span class="pill">Google AI Studio</span>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-demand" style="--i:2">
+        <div class="project-media"><img src="assets/diagram-demand.svg" alt="Demand heatmap pipeline from location points to ad rules" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Demand Heatmap and Ad Assistant</h3>
+            <span class="project-status">Case study</span>
+          </div>
+          <p class="project-who">For small advertisers</p>
+          <p class="project-desc">Ads sent to a whole city are mostly wasted. This finds the streets where people are asking, and turns them into plain targeting rules.</p>
+          <div class="project-tags"><span class="project-tag">DBSCAN</span><span class="project-tag">Folium</span><span class="project-tag">LangChain</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="demand">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/Demand-Heatmap" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="group-title"><svg class="icon"><use href="#i-bar-chart"/></svg> ANALYTICS &amp; VIZ</div>
-        <div class="pill-grid">
-          <span class="pill">Power BI</span><span class="pill">Streamlit</span><span class="pill">Plotly</span><span class="pill">Matplotlib</span><span class="pill">Folium</span><span class="pill">Excel (Advanced)</span><span class="pill">Ratio Analysis</span><span class="pill">ESG Analytics</span><span class="pill">Market Research</span>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-rag" style="--i:0">
+        <div class="project-media"><img src="assets/diagram-rag.svg" alt="RAG pipeline from video to answer" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">RAG Teaching Assistant</h3>
+            <span class="project-status">Case study</span>
+          </div>
+          <p class="project-who">For learners</p>
+          <p class="project-desc">Eighteen course videos, one question. Ask it, and it points you to the video and the minute. It runs entirely on my laptop.</p>
+          <div class="project-tags"><span class="project-tag">Whisper</span><span class="project-tag">Ollama</span><span class="project-tag">Python</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="rag">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/RagTeachingAssistant" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="group-title"><svg class="icon"><use href="#i-terminal"/></svg> WEB &amp; TOOLS</div>
-        <div class="pill-grid">
-          <span class="pill">Django</span><span class="pill">Flask</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Jupyter Lab</span><span class="pill">Google Colab</span><span class="pill">Linux</span>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-face" style="--i:1">
+        <div class="project-media"><img src="assets/diagram-face.svg" alt="Face attendance pipeline from video frames to a CSV" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Face Attendance Counter</h3>
+            <span class="project-status">Case study</span>
+          </div>
+          <p class="project-who">For classrooms</p>
+          <p class="project-desc">Roll call wastes class time, and a naive face counter counts the same person again and again. This one counts each person once and writes the sheet.</p>
+          <div class="project-tags"><span class="project-tag">YOLOv8</span><span class="project-tag">FaceNet</span><span class="project-tag">OpenCV</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="face">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-sanjaya" style="--i:2">
+        <div class="project-media"><img src="assets/sanjaya-today.png" alt="Sanjaya dashboard showing a day of activity" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Project Sanjaya</h3>
+            <span class="project-status">Own product</span>
+          </div>
+          <p class="project-who">For people with goals</p>
+          <p class="project-desc">A diary that writes itself. It notices where your day went and files it, so you can tell whether you did what you said you would.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Groq</span><span class="project-tag">Browser extension</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="sanjaya">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/project-sanjaya" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-railway" style="--i:0">
+        <div class="project-media"><img src="assets/diagram-railway.svg" alt="Railway booking flow" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Railway Management System</h3>
+            <span class="project-status">Where I started</span>
+          </div>
+          <p class="project-who">Class XII</p>
+          <p class="project-desc">My first real program: book a train ticket from the terminal. It also taught me three security mistakes I would not repeat.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">MySQL</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="railway">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/RailwayManagementSystem" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-retail" style="--i:1">
+        <div class="project-media"><img src="assets/diagram-retail.svg" alt="Sales forecast flow" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Retail Sales Forecast</h3>
+            <span class="project-status">Personal project</span>
+          </div>
+          <p class="project-who">For retail planners</p>
+          <p class="project-desc">A messy sales log became a six-month forecast anyone can open in Power BI. The sketch shows why one year of history is not enough.</p>
+          <div class="project-tags"><span class="project-tag">SARIMAX</span><span class="project-tag">pandas</span><span class="project-tag">Power BI</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="retail">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/RetailSalesForecast" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card glow-card reveal-on-scroll" id="proj-credit" style="--i:2">
+        <div class="project-media"><img src="assets/diagram-credit.svg" alt="Credit default scorecard flow" width="640" height="360" loading="lazy" decoding="async"></div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">Credit Default Scorecard</h3>
+            <span class="project-status">Learning project</span>
+          </div>
+          <p class="project-who">For credit teams</p>
+          <p class="project-desc">A plain logistic regression that taught me a model is only as good as the signal I show it.</p>
+          <div class="project-tags"><span class="project-tag">scikit-learn</span><span class="project-tag">Logistic regression</span></div>
+          <div class="project-actions">
+            <button type="button" class="project-link case-btn" data-case="credit">Read the case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+            <a class="project-link" href="https://github.com/dsrivastava-py/CreditDefault" target="_blank" rel="noopener">GitHub <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="also reveal-on-scroll">
+      <h3 class="also-title">Also shipped</h3>
+      <div class="also-grid">
+        <a class="also-card glow-card" href="https://github.com/dsrivastava-py/seemascook" target="_blank" rel="noopener">
+          <strong>Seema&rsquo;s Cook</strong>
+          <span>A website for a family-run pure-veg takeaway in Kanpur, so people can find the menu, hours and the order links in one place. Plain HTML, CSS and JavaScript, so it loads fast and costs nothing to host.</span>
+          <em>Client site &middot; GitHub <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></em>
+        </a>
+        <a class="also-card glow-card" href="https://github.com/dsrivastava-py/nexthiringtalent" target="_blank" rel="noopener">
+          <strong>Next Hiring Talent</strong>
+          <span>A marketing site for an HR academy and staffing firm. All the words live in data files, so the client can change them without touching components. Claims I could not verify were left out, not invented.</span>
+          <em>Client site &middot; GitHub <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></em>
+        </a>
+        <div class="also-card private glow-card">
+          <strong>Internship tools I can only talk about</strong>
+          <span>At Nurturing Green I built two internal tools. One is a training portal: process flowcharts become step-by-step modules with an exam at the end of each, role-based views, and downloadable SOPs, so new people stop asking the same questions in chat. The other matches the finance sales file against each delivery partner&rsquo;s receipts and sorts every shipment into matched, quantity or value difference, missing, or needs a human look. It reads headers by known names and stops with a clear error instead of guessing. The code belongs to the company, so there is no link here. I am happy to walk you through either on a call.</span>
+          <em>Prose only, by design</em>
         </div>
       </div>
     </div>
@@ -276,399 +398,101 @@
 <section id="experience">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">02 — EXPERIENCE</div>
-      <h2 class="section-title">What was broken.<br>What was built. <em>What changed.</em></h2>
-      <p class="section-kicker">Problem → Action → Result, every entry. No "responsible for" sentences.</p>
+      <div class="section-num">03 / EXPERIENCE</div>
+      <h2 class="section-title">Where I have <em>worked.</em></h2>
     </div>
-    <div class="timeline reveal-on-scroll">
-      <div class="timeline-item">
-        <div class="timeline-head">
-          <span class="timeline-num">01</span>
-          <span class="timeline-role">AI Data Consultant — <span class="timeline-org">Deccan AI</span></span>
-        </div>
-        <div class="timeline-meta">Remote · 2025–Present · Series A, $25M — A91 Partners, Susquehanna, Prosus Ventures</div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal-on-scroll">
+        <div class="timeline-head"><span class="timeline-num">01</span><span class="timeline-role">Founder&rsquo;s Office and Data Analyst Intern</span><span class="timeline-org">Nurturing Green</span></div>
+        <div class="timeline-meta">Jul 2026 &ndash; Sep 2026 &middot; Hybrid &middot; a Shark Tank India startup</div>
         <ul class="timeline-bullets">
-          <li>Contributed to post-training data pipelines for frontier LLM labs — evaluated LLM and agentic model outputs against defined benchmarks, identifying 15+ critical bias patterns and edge cases that improved training accuracy.</li>
-          <li>Managed end-to-end data annotation pipelines across 10,000+ samples inside an ISO27001 &amp; SOC2-certified quality framework, holding high-precision labeling consistency across multiple concurrent model tracks.</li>
-          <li>Streamlined cross-functional feedback loops between data and engineering teams, accelerating review-to-iteration turnaround across 3 concurrent model development workstreams.</li>
+          <li>Wrote down how a 15-year-old d&eacute;cor and gifting manufacturer really runs: 39+ Lucidchart flowcharts across 9 departments (Supply Chain, Warehouse, Logistics, HR, Brand, Sales, Finance, ERP, NPD), turned into an SOP knowledge base.</li>
+          <li>Built Finance and ERP reports in Power BI, Excel and Python for the month-end close. They cut reporting time and caught errors.</li>
+          <li>Selected by the founder to lead a company-wide AI-integrated OS for OKR, KPI and KRA tracking, and built an AI-powered Training and Development portal (courses, quizzes, flowcharts, an AI guide) as the main way knowledge is passed on.</li>
         </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-head">
-          <span class="timeline-num">02</span>
-          <span class="timeline-role">Research &amp; Analytics Consultant — <span class="timeline-org">180 Degrees Consulting</span></span>
-        </div>
-        <div class="timeline-meta">Kirori Mal College, Delhi · 2024–2025</div>
+
+      <div class="timeline-item reveal-on-scroll">
+        <div class="timeline-head"><span class="timeline-num">02</span><span class="timeline-role">AI Data Consultant</span><span class="timeline-org">Deccan AI (Prosus Ventures)</span></div>
+        <div class="timeline-meta">Nov 2025 &ndash; Present &middot; Contract, remote</div>
         <ul class="timeline-bullets">
-          <li>Delivered data-backed recommendations and financial impact analyses across 3 client engagements, supporting strategic decisions for non-profit organizations through market research and ratio analysis.</li>
-          <li>Built and presented analytical pitch decks for consulting competitions — ranked top 3 teams through structured quantitative and qualitative research synthesis.</li>
+          <li>Checked outputs of large language models and agentic models against benchmarks for frontier AI clients, including Google. Found 15+ serious bias patterns and edge cases, and fed the fixes back into the annotation guidelines.</li>
+          <li>Ran annotation and quality-check pipelines over 10,000+ samples (ISO 27001 and SOC 2) across 3 client workstreams at the same time.</li>
         </ul>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-head">
-          <span class="timeline-num">03</span>
-          <span class="timeline-role">Founder &amp; Business Lead — <span class="timeline-org">DSHORN-Animez</span></span>
-        </div>
-        <div class="timeline-meta">IIT Kanpur CSR Incubation, Kanpur · 2023–2024</div>
+
+      <div class="timeline-item reveal-on-scroll">
+        <div class="timeline-head"><span class="timeline-num">03</span><span class="timeline-role">Live consulting engagement: StillFresh</span><span class="timeline-org">via MAXMIN (Goodception Consumer Products LLP)</span></div>
+        <div class="timeline-meta">2025 &middot; 45 days &middot; 4-member KMC-SRCC team, which I led</div>
         <ul class="timeline-bullets">
-          <li>Launched a consumer venture from a ₹500 seed budget — hit 110x ROI within 25 days through data-driven cost-revenue monitoring and targeted growth campaigns.</li>
-          <li>Designed P&amp;L tracking frameworks and ran end-to-end operations, scaling revenue channels to a self-sustaining model inside a lean startup structure.</li>
+          <li>For a D2C shoe and gear odor-control brand, ran on-ground and international market research, sized the market (TAM, SAM, SOM) and presented the business case to the client&rsquo;s leadership.</li>
+          <li>Defined operations, supply-chain and go-to-market strategy. Built the brand&rsquo;s first SEO-optimised website as a landing funnel for paid-ad leads, and ran review campaigns to grow its verified reviews.</li>
         </ul>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects">
-  <div class="section-inner">
-    <div class="reveal-on-scroll">
-      <div class="section-num">03 — PROJECTS</div>
-      <h2 class="section-title">Things I <em>actually shipped.</em></h2>
-      <p class="section-kicker">Sourced from github.com/dsrivastava-py — filtered to the ones that prove the work, not the ones that pad the count. Diagrams are generated schematics; the flagships open a full case study.</p>
-    </div>
-    <div class="projects-grid reveal-on-scroll">
-
-      <!-- FEATURED FLAGSHIP -->
-      <article class="project-card featured">
-        <div class="project-media">
-          <img src="assets/diagram-debt.svg" alt="Debt-recovery pipeline schematic: loan snapshots to DPD bucketing to roll-rate features to Random Forest scoring to prioritised calling to dashboard" loading="lazy" width="640" height="360">
-        </div>
-        <div class="project-body">
-          <div class="project-head">
-            <h3 class="project-title">AI-Driven Debt Collection &amp; Recovery Analytics</h3>
-            <span class="project-date">2025</span>
-          </div>
-          <p class="project-desc">Collections teams chase every overdue account with the same effort — burning Cost Per Recovery on accounts that were never going to pay. I structured 60,000+ loan snapshots with DPD-bucket segmentation and roll-rate analysis, then scored recovery probability with a Random Forest so agents work the accounts most likely to pay before a single call goes out. Validated with 5-fold CV and audited for target leakage; the output feeds a Power BI collections dashboard tracking CPR and Recovery Rate.</p>
-          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Random Forest</span><span class="project-tag">Scikit-learn</span><span class="project-tag">Power BI</span><span class="project-tag">EDA</span></div>
-          <div class="project-metrics"><span class="metric-chip">60K+ accounts</span><span class="metric-chip">DPD + roll-rate</span><span class="metric-chip">leakage-audited</span></div>
-          <div class="project-actions">
-            <a href="https://github.com/dsrivastava-py/Debt_Collection_-_Recovery_Analytics-" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-            <button type="button" class="project-link case-btn" data-case="debt">Read case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
-          </div>
-        </div>
-      </article>
-
-      <!-- Demand Heatmap -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-demand.svg" alt="Demand-map schematic: location pings clustered by DBSCAN into hot zones with a budget split" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">Dynamic Demand Heatmap &amp; Ad Optimization</h3>
-          <span class="project-date">2025</span>
-        </div>
-        <p class="project-desc">Ad spend gets sprayed across a whole city instead of the four blocks where demand is spiking now. I built a real-time pipeline using DBSCAN clustering on live location data to find high-velocity demand zones, then wired in LangChain + Hugging Face to turn those zones into hyper-local ad-targeting rules — shipped as a Streamlit dashboard with Folium heatmaps, exporting DSP-ready targeting.</p>
-        <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">DBSCAN</span><span class="project-tag">LangChain</span><span class="project-tag">Streamlit</span><span class="project-tag">Folium</span></div>
-        <div class="project-metrics"><span class="metric-chip">real-time DBSCAN</span><span class="metric-chip">hyper-local targeting</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/Demand-Heatmap" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-          <button type="button" class="project-link case-btn" data-case="demand">Read case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
-        </div>
-      </article>
-
-      <!-- RAG Teaching Assistant -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-rag.svg" alt="RAG pipeline schematic: audio to Whisper to chunks to bge-m3 embeddings to vector store to retrieval to llama3.2 answer" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">RAG-based AI Teaching Assistant</h3>
-          <span class="project-date">2025</span>
-        </div>
-        <p class="project-desc">A 90-minute multilingual lecture is unsearchable — students re-watch the whole thing to find one explanation. I built an end-to-end RAG pipeline that transcribes multilingual lectures with Whisper, embeds context with bge-m3, and generates grounded answers via Ollama's llama3.2 — no re-watching required.</p>
-        <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">RAG</span><span class="project-tag">bge-m3</span><span class="project-tag">Ollama</span><span class="project-tag">llama3.2</span></div>
-        <div class="project-metrics"><span class="metric-chip">multilingual</span><span class="metric-chip">grounded answers</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/RagTeachingAssistant" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-          <button type="button" class="project-link case-btn" data-case="rag">Read case study <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
-        </div>
-      </article>
-
-      <!-- Face Detection -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-face.svg" alt="Face-attendance schematic: camera to YOLOv8n detection to facenet embeddings to CentroidTracker to live self-registration" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">Face Detection &amp; Attendance System</h3>
-          <span class="project-date">2024</span>
-        </div>
-        <p class="project-desc">Manual attendance is slow and easy to fake — and most automated alternatives can't register a new face without freezing the feed. I built a real-time YOLOv8n + OpenCV pipeline with facenet-pytorch embeddings and a CentroidTracker for multi-face tracking, plus a non-blocking tkinter dialog that lets a new person self-register live, mid-stream, with zero interruption to detection.</p>
-        <div class="project-tags"><span class="project-tag">YOLOv8n</span><span class="project-tag">OpenCV</span><span class="project-tag">facenet-pytorch</span><span class="project-tag">CentroidTracker</span></div>
-        <div class="project-metrics"><span class="metric-chip">real-time</span><span class="metric-chip">live self-registration</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/FaceDetectionAttendanceSystem" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-        </div>
-      </article>
-
-      <!-- Railway -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-railway.svg" alt="Railway ops schematic: booking data to ETL to MySQL to analytics on ticketing, capacity and revenue" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">Railway Management System</h3>
-          <span class="project-date">2024</span>
-        </div>
-        <p class="project-desc">Most student "booking system" projects are toy CRUD apps. I built a simulated IRCTC-style Railway Operations Analytics &amp; Ticket Booking System with automated ETL, MySQL integration, and a visual analytics layer to optimize ticketing, capacity, and revenue.</p>
-        <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">MySQL</span><span class="project-tag">ETL</span><span class="project-tag">Analytics</span></div>
-        <div class="project-metrics"><span class="metric-chip">simulated ops pipeline</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/RailwayManagementSystem" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-        </div>
-      </article>
-
-      <!-- Retail Sales Forecast -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-retail.svg" alt="Retail forecast schematic: sales history to ETL to scikit-learn model to forecast evaluated on held-out periods" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">ETL &amp; Sales Forecasting — Retail</h3>
-          <span class="project-date">2024</span>
-        </div>
-        <p class="project-desc">Demand forecasting for a retail client, with an automated ETL front-end feeding a scikit-learn pipeline. Evaluated on held-out periods so the forecast stays honest for inventory and capacity planning — not just a good-looking fit on training data.</p>
-        <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Scikit-learn</span><span class="project-tag">ETL</span></div>
-        <div class="project-metrics"><span class="metric-chip">demand forecasting</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/RetailSalesForecast" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-        </div>
-      </article>
-
-      <!-- Credit Default -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-credit.svg" alt="Credit-default schematic: borrower features to feature engineering to classifier evaluated with ROC-AUC and precision/recall" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">Credit Default Prediction</h3>
-          <span class="project-date">2024</span>
-        </div>
-        <p class="project-desc">Credit-risk classification on borrower features — feature engineering, class-imbalance handling, and honest model evaluation with ROC-AUC and precision/recall to flag likely defaulters before they roll over.</p>
-        <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Scikit-learn</span><span class="project-tag">Model Evaluation</span></div>
-        <div class="project-metrics"><span class="metric-chip">credit-risk</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/CreditDefault" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-        </div>
-      </article>
-
-      <!-- ChanakyaOS -->
-      <article class="project-card">
-        <div class="project-media">
-          <img src="assets/diagram-chanakya.svg" alt="ChanakyaOS schematic: product scope with PRD, nine core features, four-phase roadmap and a design system" loading="lazy" width="600" height="300">
-        </div>
-        <div class="project-head">
-          <h3 class="project-title">ChanakyaOS — AI Career Operating System</h3>
-          <span class="project-date">2025</span>
-        </div>
-        <p class="project-desc"><em>"Confusion is expensive. Choose wisdom over luck."</em> Indian students don't lack ambition — they lack a system. I scoped and designed a full AI-powered career OS: a 26-page PRD, 9 core features, a 4-phase roadmap, and a complete design spec (palette, typography, bento-grid layout).</p>
-        <div class="project-tags"><span class="project-tag">Product Strategy</span><span class="project-tag">PRD</span><span class="project-tag">Design Systems</span></div>
-        <div class="project-metrics"><span class="metric-chip">26-page PRD</span><span class="metric-chip">9 core features</span></div>
-        <div class="project-actions">
-          <a href="https://github.com/dsrivastava-py/ChanakyaOS" target="_blank" rel="noopener" class="project-link">View Repo <svg class="icon" style="font-size:11px;"><use href="#i-external"/></svg></a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ PLAYGROUND ============ -->
-<section id="playground" class="playground">
-  <div class="section-inner">
-    <div class="reveal-on-scroll">
-      <div class="section-num">04 — PLAYGROUND</div>
-      <h2 class="section-title">Don't read the résumé.<br><em>Operate the work.</em></h2>
-      <p class="section-kicker">Three things you can actually run — a cost-sensitive collections simulator, a retrieval demo over my own work, and live density clustering — plus the pipeline they sit inside. Real algorithms; illustrative data is always labeled as such.</p>
-    </div>
-
-    <div class="playground-modules">
-
-      <!-- MODULE 01: Collections Desk -->
-      <div class="module reveal-on-scroll" id="mod-collections">
-        <div class="module-header">
-          <div class="section-num">04.1 — THE COLLECTIONS DESK</div>
-          <h3 class="section-title" style="font-size:clamp(28px,3.5vw,40px);">You can't call everyone. <em>Where's the money?</em></h3>
-        </div>
-        <div class="module-grid">
-          <div class="module-canvas">
-            <div class="cd-net-wrap">
-              <div class="cd-net-label">NET RECOVERED</div>
-              <div class="cd-net" id="cd-net">₹0</div>
-            </div>
-            <svg id="cd-svg" viewBox="0 0 480 300" style="width:100%;height:auto;" aria-label="Net recovery versus calling budget, with the profit-maximising optimum marked" role="img">
-              <g id="cd-grid" stroke="var(--border)" stroke-width="0.5"></g>
-              <line id="cd-zero" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
-              <line id="cd-opt-line" stroke="var(--accent-3)" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
-              <path id="cd-curve" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
-              <circle id="cd-opt" r="5" fill="var(--accent-3)" stroke="var(--bg)" stroke-width="1.5"/>
-              <circle id="cd-dot" r="6" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/>
-              <text x="56" y="16" font-family="JetBrains Mono" font-size="9" fill="var(--muted)">net ₹</text>
-              <text x="460" y="296" font-family="JetBrains Mono" font-size="9" fill="var(--muted)" text-anchor="end">accounts called →</text>
-            </svg>
-            <div class="slider-wrap">
-              <input type="range" min="0" max="1000" value="200" step="10" class="slider" id="cd-budget" aria-label="Calling budget: number of accounts to call">
-              <div class="slider-label">
-                <span>calling budget</span>
-                <span class="slider-val"><span id="cd-budget-val">200</span> accounts</span>
-              </div>
-            </div>
-            <button type="button" class="cd-jump" id="cd-jump">Jump to the profit-maximising budget <svg class="icon" style="font-size:10px;"><use href="#i-arrow-right"/></svg></button>
-          </div>
-          <div class="module-readout" aria-live="polite">
-            <div class="cd-left" id="cd-left" style="display:none;">You left <strong id="cd-left-val">₹0</strong> on the table — the optimum is marked in mint.</div>
-            <div class="confusion-matrix">
-              <div class="cm-cell cm-tp"><div class="cm-num" id="cdm-tp">₹0</div><div class="cm-lbl">Recovered · called &amp; paid</div></div>
-              <div class="cm-cell cm-fp"><div class="cm-num" id="cdm-fp">₹0</div><div class="cm-lbl">Wasted · called, no pay</div></div>
-              <div class="cm-cell cm-fn"><div class="cm-num" id="cdm-fn">₹0</div><div class="cm-lbl">Missed · would've paid</div></div>
-              <div class="cm-cell cm-tn"><div class="cm-num" id="cdm-tn">₹0</div><div class="cm-lbl">Saved · correctly skipped</div></div>
-            </div>
-            <div class="readout-row"><span class="readout-label">Accounts called</span><span class="readout-val" id="cd-called">—</span></div>
-            <div class="readout-row"><span class="readout-label">Recovered / wasted calls</span><span class="readout-val"><span id="cd-recovered">—</span> / <span id="cd-wasted">—</span></span></div>
-            <div class="readout-row"><span class="readout-label">Gross recovered</span><span class="readout-val" id="cd-gross">—</span></div>
-            <div class="readout-row"><span class="readout-label">Cost of calling</span><span class="readout-val" id="cd-cost">—</span></div>
-          </div>
-        </div>
-        <p class="module-caption">The optimal threshold is a ₹-decision, not 0.5 — net recovery peaks well before "call everyone." Illustrative distribution modeled on the real project's score profile (seeded, reproducible) — not live customer data.</p>
-      </div>
-
-      <!-- MODULE 02: Ask My Work (RAG) -->
-      <div class="module reveal-on-scroll" id="mod-rag">
-        <div class="module-header">
-          <div class="section-num">04.2 — ASK MY WORK</div>
-          <h3 class="section-title" style="font-size:clamp(28px,3.5vw,40px);">Ask a question. <em>Retrieve the work.</em></h3>
-        </div>
-        <div class="rag-shell">
-          <form id="rag-form" class="rag-form" autocomplete="off">
-            <svg class="icon" style="font-size:15px;"><use href="#i-search"/></svg>
-            <input type="text" id="rag-q" placeholder="e.g. who has done credit risk? what's the RAG stack?" aria-label="Ask a question about Devansh's work">
-            <button type="submit" class="btn-primary">Ask</button>
-          </form>
-          <div class="rag-chips">
-            <button type="button" class="rag-chip" data-q="Who has done credit risk work?">credit risk</button>
-            <button type="button" class="rag-chip" data-q="What is the RAG stack?">RAG stack</button>
-            <button type="button" class="rag-chip" data-q="How are demand zones found?">demand zones</button>
-            <button type="button" class="rag-chip" data-q="What did you do at Deccan AI?">Deccan AI</button>
-          </div>
-          <div class="rag-results" id="rag-results" aria-live="polite"></div>
-          <p class="module-caption" style="margin-top:8px;">Front-end preview. Retrieval here ranks by keyword overlap and the answer is stubbed; the live pipeline (bge-m3 embeddings + cosine retrieval + llama3.2 generation) drops in behind this exact UI — backend in progress.</p>
-        </div>
-      </div>
-
-      <!-- MODULE 03: Demand Map (DBSCAN) -->
-      <div class="module reveal-on-scroll" id="mod-demand">
-        <div class="module-header">
-          <div class="section-num">04.3 — THE DEMAND MAP</div>
-          <h3 class="section-title" style="font-size:clamp(28px,3.5vw,40px);">Drop demand. <em>Watch zones form.</em></h3>
-        </div>
-        <div class="module-grid">
-          <div class="module-canvas">
-            <svg id="dm-svg" viewBox="0 0 500 380" style="width:100%;height:auto;cursor:crosshair;" aria-label="Demand points clustered by DBSCAN; tap to add a point" role="img">
-              <g id="dm-hulls"></g>
-              <g id="dm-points"></g>
-            </svg>
-            <div class="slider-wrap">
-              <input type="range" min="20" max="120" value="52" step="1" class="slider" id="dm-eps" aria-label="DBSCAN epsilon: density radius in pixels">
-              <div class="slider-label">
-                <span>epsilon (density radius)</span>
-                <span class="slider-val" id="dm-eps-val">52px</span>
-              </div>
-            </div>
-            <div class="dm-controls">
-              <button type="button" class="cd-jump" id="dm-add">Add a demand point <svg class="icon" style="font-size:10px;"><use href="#i-arrow-right"/></svg></button>
-              <button type="button" class="cd-jump" id="dm-reset">Reset points <svg class="icon" style="font-size:10px;"><use href="#i-rotate"/></svg></button>
-            </div>
-          </div>
-          <div class="module-readout" aria-live="polite">
-            <div class="readout-row"><span class="readout-label">Demand zones</span><span class="readout-val" id="dm-zones">—</span></div>
-            <div class="readout-row"><span class="readout-label">Noise points</span><span class="readout-val" id="dm-noise">—</span></div>
-            <div class="readout-row"><span class="readout-label">Budget split (top 3)</span><span class="readout-val" id="dm-split">—</span></div>
-            <p style="font-size:13px;color:var(--muted);line-height:1.55;margin:4px 0 0;">Tap the canvas to drop demand. DBSCAN never asks "how many zones?" — it finds however many the density supports and greys the rest as noise. That's why it beats k-means for spiky demand.</p>
-          </div>
-        </div>
-        <p class="module-caption">Real DBSCAN, running in your browser on the points you place — the same algorithm behind the demand-heatmap project.</p>
-      </div>
-
-      <!-- MODULE 04: The Cascade -->
-      <div class="module reveal-on-scroll" id="mod-cascade">
-        <div class="module-header">
-          <div class="section-num">04.4 — THE CASCADE</div>
-          <h3 class="section-title" style="font-size:clamp(28px,3.5vw,40px);">How an account <em>escalates.</em></h3>
-        </div>
-        <div class="cascade-steps" id="cascade-steps">
-          <div class="cascade-step" data-step="0">
-            <div class="cascade-step-head"><span class="cascade-step-num">STEP 1</span><span class="cascade-step-title">0–30 DPD — Early stage</span></div>
-            <div class="cascade-step-body">Auto-reminder, no model intervention. The account just entered delinquency; most self-cure within the grace window.</div>
-          </div>
-          <div class="cascade-step" data-step="1">
-            <div class="cascade-step-head"><span class="cascade-step-num">STEP 2</span><span class="cascade-step-title">31–60 DPD — Roll-rate analysis kicks in</span></div>
-            <div class="cascade-step-body">Model scores recovery probability. Roll-rate from 0–30 to 31–60 becomes the first real signal of whether this account will pay.</div>
-          </div>
-          <div class="cascade-step" data-step="2">
-            <div class="cascade-step-head"><span class="cascade-step-num">STEP 3</span><span class="cascade-step-title">61–90 DPD — Priority outbound flagged</span></div>
-            <div class="cascade-step-body">High-probability accounts flagged for priority outbound call. Agent bandwidth gets pointed where the model says it'll pay off.</div>
-          </div>
-          <div class="cascade-step" data-step="3">
-            <div class="cascade-step-head"><span class="cascade-step-num">STEP 4</span><span class="cascade-step-title">91–120 DPD — CPR crosses breakeven</span></div>
-            <div class="cascade-step-body">Cost Per Recovery (CPR) crosses breakeven; model recommends write-off review. Continuing to chase costs more than the recoverable principal.</div>
-          </div>
-          <div class="cascade-step" data-step="4">
-            <div class="cascade-step-head"><span class="cascade-step-num">STEP 5</span><span class="cascade-step-title">120+ DPD — Feedback loop closes</span></div>
-            <div class="cascade-step-body">Dashboard logs the case, feeds back into next quarter's model retrain. The cascade is a real operating pipeline, not a toy.</div>
-          </div>
-        </div>
-        <div style="text-align:center;">
-          <span class="cascade-cta" id="cascade-next">Click step 1 to begin <svg class="icon"><use href="#i-arrow-down"/></svg></span>
-        </div>
+      <div class="timeline-item reveal-on-scroll">
+        <div class="timeline-head"><span class="timeline-num">04</span><span class="timeline-role">Founder and Business Lead</span><span class="timeline-org">DSHORN-Animez (IIT Kanpur CSR Incubation)</span></div>
+        <div class="timeline-meta">2023 &ndash; 2024 &middot; Kanpur</div>
+        <ul class="timeline-bullets">
+          <li>Turned an INR 100 seed into INR 13,000+ in revenue from 137 customers in under 25 days. That is 110x.</li>
+          <li>Owned the P&amp;L, the cost and revenue tracking, and the live decisions on pricing and stock across design, sales and delivery.</li>
+        </ul>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- ============ CERTIFICATIONS ============ -->
-<section id="certifications">
+<!-- ============ LEADERSHIP ============ -->
+<section id="leadership">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">05 — CERTIFICATIONS</div>
-      <h2 class="section-title">Paper that <em>backs the practice.</em></h2>
+      <div class="section-num">04 / POSITIONS OF RESPONSIBILITY</div>
+      <h2 class="section-title">Where I learned to <em>lead a room.</em></h2>
     </div>
-    <div class="cert-grid reveal-on-scroll">
-      <a class="cert-card" href="https://learn.deeplearning.ai/certificates/22c5928f-5769-4d7d-8c8d-827f01ef2f89" target="_blank" rel="noopener">
-        <div class="cert-icon"><svg class="icon"><use href="#i-cap"/></svg></div>
-        <div class="cert-info">
-          <div class="cert-name">Machine Learning Specialization</div>
-          <div class="cert-issuer">DeepLearning.AI · Coursera (Andrew Ng)</div>
-          <div class="cert-date">DEC 2025 · 3-course</div>
-          <span class="cert-verify">Verify <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
-        </div>
-      </a>
-      <a class="cert-card" href="https://www.linkedin.com/learning/certificates/4ef72169e762fbba4d88c8efb96fd6e4d1c54441ffc94d45e18f39ebddef5053" target="_blank" rel="noopener">
-        <div class="cert-icon"><svg class="icon"><use href="#i-bar-chart"/></svg></div>
-        <div class="cert-info">
-          <div class="cert-name">Career Essentials in Data Analysis</div>
-          <div class="cert-issuer">Microsoft &amp; LinkedIn Learning</div>
-          <span class="cert-verify">Verify <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
-        </div>
-      </a>
-      <a class="cert-card" href="assets/%5BEnglish%5D_Complete_2026_Python_Bootcamp__Learn_Python_from_Scratch_Certificate.pdf" target="_blank" rel="noopener">
-        <div class="cert-icon"><svg class="icon"><use href="#i-code"/></svg></div>
-        <div class="cert-info">
-          <div class="cert-name">Complete Python Bootcamp — Zero to Hero</div>
-          <div class="cert-issuer">CodeWithHarry.com · also on Udemy</div>
-          <div class="cert-date">2026</div>
-          <span class="cert-verify">View certificate <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
-        </div>
-      </a>
-      <div class="cert-card upcoming" aria-hidden="true">
-        <div class="cert-icon"><svg class="icon"><use href="#i-badge"/></svg></div>
-        <div class="cert-info">
-          <div class="cert-name">More on the way</div>
-          <div class="cert-issuer">New certificates land here as I finish them.</div>
-          <div class="cert-date">In progress</div>
-        </div>
-      </div>
+    <div class="lead-grid">
+      <article class="lead-card glow-card reveal-on-scroll" style="--i:0">
+        <div class="lead-when">Aug 2024 &ndash; Nov 2025 &middot; Delhi</div>
+        <h3>Research and Analytics Consultant</h3>
+        <div class="lead-org">180 Degrees Consulting, Kirori Mal College</div>
+        <p>Financial impact analyses and recommendations for 3 non-profit clients, built on market research and ratio analysis. Analytical pitch decks for consulting competitions (top-3 finish), research for the chapter&rsquo;s Case Book and Weekly Newsletter, and delivery of the flagship event IGNITE.</p>
+      </article>
+      <article class="lead-card glow-card reveal-on-scroll" style="--i:1">
+        <div class="lead-when">Sep 2024 &ndash; Dec 2025 &middot; Delhi</div>
+        <h3>Member</h3>
+        <div class="lead-org">Finance and Investment Cell, Kirori Mal College</div>
+        <p>Won Finvest 3.0, a paper-trading contest on portfolio management and financial analysis. Ran equity and industry research, hosted Investment Board meetings, and secured corporate sponsorships for the flagship events ADHIMULYA and MULYA.</p>
+      </article>
+      <article class="lead-card glow-card reveal-on-scroll" style="--i:2">
+        <div class="lead-when">Sep 2024 &ndash; Dec 2025 &middot; Delhi</div>
+        <h3>Tech and PR Executive</h3>
+        <div class="lead-org">Entrepreneurship Cell, Kirori Mal College</div>
+        <p>Led the brand and tech launch of IKTARA, KMC&rsquo;s first student-run startup, and supported startup research and pitch preparation.</p>
+      </article>
+      <article class="lead-card glow-card reveal-on-scroll" style="--i:0">
+        <div class="lead-when">Apr 2023 &ndash; Mar 2024 &middot; Kanpur</div>
+        <h3>President</h3>
+        <div class="lead-org">Techno Fair, Shree Sanatan Dharm Education Centre</div>
+        <p>Led a 2-day inter-school tech fest: 500+ participants, 100+ volunteers, 16 events. Built a Python clash-management tool on the raw Excel registrations, which cut scheduling resolution from about 3 hours to about 30 minutes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="reveal-on-scroll">
+      <div class="section-num">05 / SKILLS</div>
+      <h2 class="section-title">The toolbox, <em>grouped by the job.</em></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group glow-card reveal-on-scroll" style="--i:0"><div class="group-title">Research and strategy</div><div class="pill-grid"><span class="pill">Primary surveys</span><span class="pill">Hypothesis building</span><span class="pill">TAM-SAM-SOM sizing</span><span class="pill">Competitor research</span><span class="pill">GTM and pricing</span></div></div>
+      <div class="skill-group glow-card reveal-on-scroll" style="--i:1"><div class="group-title">Financial analysis</div><div class="pill-grid"><span class="pill">Ratio analysis</span><span class="pill">P&amp;L tracking</span><span class="pill">Revenue and cost analysis</span><span class="pill">Equity research</span><span class="pill">ESG analytics</span><span class="pill">Statistics</span></div></div>
+      <div class="skill-group glow-card reveal-on-scroll" style="--i:2"><div class="group-title">BI and presentation</div><div class="pill-grid"><span class="pill">PowerPoint</span><span class="pill">Advanced Excel</span><span class="pill">Power BI</span><span class="pill">GA4</span><span class="pill">A/B testing</span><span class="pill">Lucidchart</span><span class="pill">Streamlit</span><span class="pill">Plotly</span><span class="pill">Matplotlib</span><span class="pill">Folium</span></div></div>
+      <div class="skill-group glow-card reveal-on-scroll" style="--i:0"><div class="group-title">Programming</div><div class="pill-grid"><span class="pill">Python</span><span class="pill">SQL / MySQL</span><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Scikit-learn</span><span class="pill">TensorFlow</span><span class="pill">Random Forest</span><span class="pill">DBSCAN</span><span class="pill">Feature engineering</span></div></div>
+      <div class="skill-group glow-card reveal-on-scroll" style="--i:1"><div class="group-title">AI and development</div><div class="pill-grid"><span class="pill">LLMs</span><span class="pill">RAG</span><span class="pill">LangChain</span><span class="pill">Hugging Face</span><span class="pill">Whisper</span><span class="pill">Ollama</span><span class="pill">Embeddings</span><span class="pill">Prompt engineering</span><span class="pill">Django</span><span class="pill">Flask</span><span class="pill">Git</span></div></div>
     </div>
   </div>
 </section>
@@ -677,27 +501,27 @@
 <section id="education">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">06 — EDUCATION</div>
-      <h2 class="section-title">The <em>paper trail.</em></h2>
+      <div class="section-num">06 / EDUCATION</div>
+      <h2 class="section-title">Two degrees, <em>one direction.</em></h2>
     </div>
-    <div class="edu-grid reveal-on-scroll">
-      <div class="edu-card">
+    <div class="edu-grid">
+      <div class="edu-card glow-card reveal-on-scroll" style="--i:0">
+        <div class="edu-degree">BS in Data Science and Applications</div>
+        <div class="edu-org">IIT Madras (concurrent degree, online)</div>
+        <div class="edu-score">81%<span class="lbl">grade</span></div>
+        <div class="edu-year">2026-2029</div>
+      </div>
+      <div class="edu-card glow-card reveal-on-scroll" style="--i:1">
         <div class="edu-degree">Bachelor of Commerce</div>
         <div class="edu-org">Kirori Mal College, University of Delhi</div>
-        <div class="edu-score">8.77<span class="lbl">CGPA · 4th semester</span></div>
-        <div class="edu-year">2024 — 2027</div>
+        <div class="edu-score">8.36<span class="lbl">CGPA</span></div>
+        <div class="edu-year">2024-2027</div>
       </div>
-      <div class="edu-card">
-        <div class="edu-degree">CBSE Class XII (Commerce)</div>
+      <div class="edu-card glow-card reveal-on-scroll" style="--i:2">
+        <div class="edu-degree">CBSE Class XII (Commerce) and Class X</div>
         <div class="edu-org">Shree Sanatan Dharm Education Centre, Kanpur</div>
-        <div class="edu-score">94.20%<span class="lbl">Senior Secondary</span></div>
-        <div class="edu-year">2024</div>
-      </div>
-      <div class="edu-card">
-        <div class="edu-degree">CBSE Class X</div>
-        <div class="edu-org">Shree Sanatan Dharm Education Centre, Kanpur</div>
-        <div class="edu-score">93.60%<span class="lbl">Secondary</span></div>
-        <div class="edu-year">2022</div>
+        <div class="edu-score">94.20%<span class="lbl">Class XII, 2024 &middot; Class X: 93.60% (2022)</span></div>
+        <div class="edu-year">2022-2024</div>
       </div>
     </div>
   </div>
@@ -707,72 +531,146 @@
 <section id="achievements">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">07 — ACHIEVEMENTS</div>
-      <h2 class="section-title">Wins that <em>came with a number.</em></h2>
+      <div class="section-num">07 / ACHIEVEMENTS</div>
+      <h2 class="section-title">The ones I am <em>proud of.</em></h2>
     </div>
-    <div class="achv-strip reveal-on-scroll">
-      <span class="achv-chip"><svg class="icon"><use href="#i-trophy"/></svg> Case-competition wins at SRCC, Hindu &amp; KMC</span>
-      <span class="achv-chip"><svg class="icon"><use href="#i-award"/></svg> Best Pitch Award (₹10K) — IIT Kanpur TYE-UP 2024</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SOCIAL PROOF / TESTIMONIALS ============
-     ⚠  PLACEHOLDER QUOTES — invented at the owner's request as a visual preview.
-     Replace every quote + attribution below with a REAL LinkedIn recommendation
-     or colleague quote before launch. Do not ship fabricated endorsements tied
-     to real, identifiable, named people. Names here are intentionally generic. -->
-<section id="testimonials">
-  <div class="section-inner">
-    <div class="reveal-on-scroll">
-      <div class="section-num">08 — SOCIAL PROOF</div>
-      <h2 class="section-title">A few words from people <em>I've built with.</em></h2>
-      <p class="section-lead">Short notes from teammates and clients on what it's like to ship with me.</p>
-    </div>
-    <div class="testi-grid reveal-on-scroll">
-      <figure class="testi-card">
-        <blockquote>Devansh doesn't hand you a model and walk away — he hands you the decision the model implies, in the unit the business actually cares about. Our threshold conversation stopped being about AUC and started being about rupees recovered.</blockquote>
-        <figcaption><span class="testi-name">R. Menon</span><span class="testi-role">Analytics Lead · BFSI collections</span></figcaption>
-      </figure>
-      <figure class="testi-card">
-        <blockquote>Rare to see someone this early treat data honesty as a feature, not an afterthought. He flagged a leakage risk in our feature set before I did, and had the cross-validation to back it up.</blockquote>
-        <figcaption><span class="testi-name">A. Sharma</span><span class="testi-role">Senior Data Scientist</span></figcaption>
-      </figure>
-      <figure class="testi-card">
-        <blockquote>He gave us a targeting map we could actually spend against — not a dashboard that just looked busy. The zones lined up with where demand really was, and the budget split followed.</blockquote>
-        <figcaption><span class="testi-name">P. Nair</span><span class="testi-role">Growth &amp; Marketing</span></figcaption>
+    <div class="achv-layout">
+      <ul class="achv-list reveal-on-scroll">
+        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>Champion, Inter-College Case Competition</strong><span>SRCC, Hindu College and KMC, 2024. Built a go-to-market strategy for an EdTech brand.</span></div></li>
+        <li><svg class="icon"><use href="#i-award"/></svg><div><strong>Best Elevator Pitch Award, INR 10,000</strong><span>B-Plan Competition, IIT Kanpur TYE-UP, 2024.</span></div></li>
+        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>Finalist, Marketing Maestro Case Competition</strong><span>DTU, 2025.</span></div></li>
+        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>2x Champion, Computer Carnival</strong><span>PCVN School and Dainik Jagran, 2022 and 2023.</span></div></li>
+      </ul>
+      <figure class="achv-fig reveal-on-scroll">
+        <a href="assets/cert-case-competition.png" target="_blank" rel="noopener"><img src="assets/cert-case-competition.png" alt="Certificate of achievement for 1st position in the Inter Campus Case Competition organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting and Research Centre" width="1632" height="913" loading="lazy" decoding="async"></a>
+        <figcaption>First position, Inter Campus Case Competition. Open the image to see it full size.</figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<!-- ============ WRITING ============ -->
-<section id="writing">
+<!-- ============ CERTIFICATES ============ -->
+<section id="certifications">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">09 — WRITING</div>
-      <h2 class="section-title">How I <em>think</em>, in three posts.</h2>
-      <p class="section-lead">Short notes on decisions I actually made — why I dropped a 0.99, why retrieval is the whole RAG game, and why density beats a cluster count. No think-pieces; just the reasoning behind the projects above.</p>
+      <div class="section-num">08 / CERTIFICATES</div>
+      <h2 class="section-title">Always <em>learning something.</em></h2>
+      <p class="section-kicker">The dashed ones are what I am working through now.</p>
     </div>
-    <div class="writing-grid reveal-on-scroll">
-      <button class="post-card" data-post="auc" aria-haspopup="dialog">
-        <div class="post-meta"><span class="post-tag">BFSI</span> · 6 MIN READ</div>
-        <h3 class="post-title">Why I don’t lead with a 0.99 AUC</h3>
-        <p class="post-excerpt">A 0.99 in a collections model is a red flag, not a brag. How I stress-tested mine with 5-fold CV — and why I show the leakage audit instead of the number.</p>
-        <span class="post-more">Read <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></span>
-      </button>
-      <button class="post-card" data-post="rag" aria-haspopup="dialog">
-        <div class="post-meta"><span class="post-tag">RAG</span> · 7 MIN READ</div>
-        <h3 class="post-title">Retrieval is 90% of RAG</h3>
-        <p class="post-excerpt">Everyone credits the LLM. But the model handed the wrong chunks answers the wrong question. Why bge-m3, chunking, and cosine similarity are where RAG is won or lost.</p>
-        <span class="post-more">Read <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></span>
-      </button>
-      <button class="post-card" data-post="dbscan" aria-haspopup="dialog">
-        <div class="post-meta"><span class="post-tag">CLUSTERING</span> · 5 MIN READ</div>
-        <h3 class="post-title">Why DBSCAN beats k-means for demand</h3>
-        <p class="post-excerpt">k-means opens with a question you can’t answer: how many clusters? Demand doesn’t know either. Why density-based clustering is the honest tool for spiky, shifting hot zones.</p>
-        <span class="post-more">Read <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></span>
-      </button>
+    <div class="cert-grid reveal-on-scroll">
+      <a class="cert-card glow-card" href="https://www.linkedin.com/learning/certificates/4ef72169e762fbba4d88c8efb96fd6e4d1c54441ffc94d45e18f39ebddef5053" target="_blank" rel="noopener">
+        <div class="cert-icon"><svg class="icon"><use href="#i-bar-chart"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Career Essentials in Data Analysis</div>
+          <div class="cert-issuer">Microsoft and LinkedIn Learning</div>
+          <div class="cert-date">2026</div>
+          <span class="cert-verify">Verify <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
+        </div>
+      </a>
+      <a class="cert-card glow-card" href="https://learn.deeplearning.ai/certificates/22c5928f-5769-4d7d-8c8d-827f01ef2f89" target="_blank" rel="noopener">
+        <div class="cert-icon"><svg class="icon"><use href="#i-cap"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Machine Learning Specialization</div>
+          <div class="cert-issuer">Stanford and DeepLearning.AI</div>
+          <div class="cert-date">2026</div>
+          <span class="cert-verify">Verify <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
+        </div>
+      </a>
+      <div class="cert-card glow-card">
+        <div class="cert-icon"><svg class="icon"><use href="#i-brain"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">AI Fundamentals</div>
+          <div class="cert-issuer">IBM</div>
+          <div class="cert-date">2026</div>
+        </div>
+      </div>
+      <div class="cert-card glow-card">
+        <div class="cert-icon"><svg class="icon"><use href="#i-bot"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">LLM Certification</div>
+          <div class="cert-issuer">Hugging Face</div>
+          <div class="cert-date">2025</div>
+        </div>
+      </div>
+      <a class="cert-card glow-card" href="assets/datasciencecert.jpg" target="_blank" rel="noopener">
+        <div class="cert-icon"><svg class="icon"><use href="#i-database"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Data Science Course</div>
+          <div class="cert-issuer">CodeWithHarry</div>
+          <div class="cert-date">2025</div>
+          <span class="cert-verify">View certificate <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
+        </div>
+      </a>
+      <a class="cert-card glow-card" href="assets/%5BEnglish%5D_Complete_2026_Python_Bootcamp__Learn_Python_from_Scratch_Certificate.pdf" target="_blank" rel="noopener">
+        <div class="cert-icon"><svg class="icon"><use href="#i-code"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Python</div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-date">2025</div>
+          <span class="cert-verify">View certificate (PDF) <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
+        </div>
+      </a>
+      <a class="cert-card glow-card" href="https://www.guvi.in/share-certificate/939477v6Hx5037q1L7" target="_blank" rel="noopener">
+        <div class="cert-icon"><svg class="icon"><use href="#i-cpu"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Build and Deploy Apps with Google AI Studio</div>
+          <div class="cert-issuer">HCL GUVI</div>
+          <span class="cert-verify">Verify <svg class="icon" style="font-size:10px;"><use href="#i-external"/></svg></span>
+        </div>
+      </a>
+      <div class="cert-card">
+        <div class="cert-icon"><svg class="icon"><use href="#i-badge"/></svg></div>
+        <div class="cert-info">
+          <div class="cert-name">Advanced Excel</div>
+          <div class="cert-issuer">Tute Dude</div>
+          <div class="cert-date">2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOTES ============ -->
+<section id="notes">
+  <div class="section-inner">
+    <div class="reveal-on-scroll">
+      <div class="section-num">09 / NOTES TO SELF</div>
+      <h2 class="section-title">Three things I got <em>wrong first.</em></h2>
+      <p class="section-kicker">Short and honest. These are the lessons I carry into every new project.</p>
+    </div>
+    <div class="notes-grid">
+      <details class="note-card glow-card reveal-on-scroll" style="--i:0">
+        <summary><span class="note-n">01</span><span>The score I stopped quoting</span></summary>
+        <p>One of my models scored almost perfectly on cross-validation, and I was proud for a day. Then I read my own data generator. A column in the features was produced by the very event I was predicting. Cross-validation could not see it because the leak was in every fold. Now when a number looks too good, I go looking for the shortcut before I tell anyone.</p>
+      </details>
+      <details class="note-card glow-card reveal-on-scroll" style="--i:1">
+        <summary><span class="note-n">02</span><span>A slider that did nothing</span></summary>
+        <p>In one dashboard I added a time-weight slider. It moved, it looked clever, and it changed nothing, because the clustering only read location. A control that looks like it works is worse than no control. I now test every dial by asking what would change if it were removed.</p>
+      </details>
+      <details class="note-card glow-card reveal-on-scroll" style="--i:2">
+        <summary><span class="note-n">03</span><span>Numbers I could not source</span></summary>
+        <p>My old portfolio carried a few figures and some praise I could not point to. I deleted all of it. What is left here is what I can show: a repository, a date, or a person who can confirm it. It is a smaller site, and it is one I can defend in an interview.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ASK MY WORK (dummy front end) ============ -->
+<section id="ask" class="ask">
+  <div class="section-inner">
+    <div class="ask-panel glow-card reveal-on-scroll">
+      <div class="ask-head"><span class="sim-badge">Coming soon</span><h2>Ask my work</h2></div>
+      <p class="ask-lede">Soon you will be able to ask a question about my projects or experience and get an answer from the pages on this site. The backend is not built yet, so for now this is a preview of the box.</p>
+      <form id="ask-form" class="ask-form" novalidate>
+        <label class="sr-only" for="ask-q">Your question</label>
+        <input id="ask-q" type="text" placeholder="For example: what did you learn from the debt project?" autocomplete="off" maxlength="200">
+        <button type="submit" class="btn-ghost">Ask</button>
+      </form>
+      <div class="ask-chips" aria-label="Example questions">
+        <button type="button" class="pill" data-q="What did you build at Nurturing Green?">What did you build at Nurturing Green?</button>
+        <button type="button" class="pill" data-q="Which project taught you the most?">Which project taught you the most?</button>
+      </div>
+      <p id="ask-status" class="ask-status" role="status" aria-live="polite"></p>
     </div>
   </div>
 </section>
@@ -782,18 +680,21 @@
   <div class="bg-grid" style="opacity:0.25;"></div>
   <div class="section-inner" style="position:relative;z-index:2;">
     <div class="reveal-on-scroll">
-      <h2>Let's build something<br><em>that ships.</em></h2>
-      <p class="contact-body">If the numbers look right to you, I'd be glad to walk through any of this in detail.</p>
-      <div class="availability"><span class="avail-dot"></span> Open to projects, internships &amp; roles · Remote or Delhi / Delhi-NCR · available now</div>
+      <div class="section-num">10 / CONTACT</div>
+      <h2>Got a problem<br>worth <em>solving?</em></h2>
+      <p class="contact-body">Tell me who is stuck and what is in the way. I will reply myself, usually within a day or two.</p>
+      <div class="availability"><span class="avail-dot"></span> Open to projects, internships and jobs &middot; Remote, or Delhi and Delhi NCR</div>
 
       <form id="contact-form" class="contact-form" novalidate>
         <div class="cf-row">
           <input type="text" name="name" id="cf-name" placeholder="Your name" autocomplete="name" required>
           <input type="email" name="email" id="cf-email" placeholder="Your email" autocomplete="email" required>
         </div>
-        <textarea name="message" id="cf-msg" rows="4" placeholder="What do you want to build?" required></textarea>
+        <textarea name="message" id="cf-msg" rows="4" placeholder="What are you working on?" required></textarea>
+        <!-- Honeypot: real people never see or fill this. -->
+        <div class="hp" aria-hidden="true"><label for="cf-website">Leave this empty</label><input type="text" name="website" id="cf-website" tabindex="-1" autocomplete="off"></div>
         <div class="cf-actions">
-          <button type="submit" class="btn-primary" id="cf-submit">Send message <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
+          <button type="submit" class="btn-primary magnetic" id="cf-submit">Send message <svg class="icon" style="font-size:11px;"><use href="#i-arrow-right"/></svg></button>
           <a href="mailto:devansh.kmc@gmail.com" class="btn-ghost">Or email directly</a>
         </div>
       </form>
@@ -811,14 +712,12 @@
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
-  <div class="footer-cmd">
-    <span class="prompt">$</span> echo <span class="ok">"built by devansh, scored by random forest"</span> | sudo tee /dev/stdout
-  </div>
-  <div class="footer-meta">© 2026 Devansh Srivastava · Kanpur → Delhi · B.Com @ KMC, DU</div>
+  <div class="footer-cmd"><span class="prompt">$</span> made by hand in <span class="ok">plain HTML, CSS and JavaScript</span>, in Delhi</div>
+  <div class="footer-meta">&copy; 2026 Devansh Srivastava &middot; Kanpur to Delhi &middot; B.Com at KMC, BS at IIT Madras</div>
 </footer>
 
 <!-- ============ CASE STUDY MODAL ============ -->
-<div class="cs-modal" id="cs-modal" role="dialog" aria-modal="true" aria-label="Project case study" aria-hidden="true">
+<div class="cs-modal" id="cs-modal" role="dialog" aria-modal="true" aria-hidden="true">
   <div class="cs-backdrop"></div>
   <div class="cs-panel">
     <button class="cs-close" id="cs-close" aria-label="Close case study"><svg class="icon"><use href="#i-x"/></svg></button>
@@ -826,22 +725,31 @@
   </div>
 </div>
 
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 
 <!-- Local scripts. ui.js defines showToast() before contact.js uses it.
-     Playground modules are independent IIFEs. -->
-<script src="js/theme.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/hero.js"></script>
-<script src="js/contact.js"></script>
-<script src="js/casestudy.js"></script>
-<script src="js/writing.js"></script>
-<script src="js/playground/collections.js"></script>
-<script src="js/playground/rag.js"></script>
-<script src="js/playground/demandmap.js"></script>
-<script src="js/playground/cascade.js"></script>
-<script src="js/easter.js"></script>
-<!-- Vercel Web Analytics (privacy-friendly, no cookies). Enable "Analytics" in the Vercel project dashboard for data to flow. -->
+     sims/kit.js must load before the individual simulations. -->
+<script defer src="js/theme.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/hero.js"></script>
+<script defer src="js/fx.js"></script>
+<script defer src="js/config.js"></script>
+<script defer src="js/contact.js"></script>
+<script defer src="js/ask.js"></script>
+<script defer src="js/cases.js"></script>
+<script defer src="js/sims/kit.js"></script>
+<script defer src="js/sims/chanakya.js"></script>
+<script defer src="js/sims/debt.js"></script>
+<script defer src="js/sims/demand.js"></script>
+<script defer src="js/sims/rag.js"></script>
+<script defer src="js/sims/face.js"></script>
+<script defer src="js/sims/sanjaya.js"></script>
+<script defer src="js/sims/railway.js"></script>
+<script defer src="js/sims/retail.js"></script>
+<script defer src="js/sims/credit.js"></script>
+<script defer src="js/casestudy.js"></script>
+<script defer src="js/easter.js"></script>
+<!-- Vercel Web Analytics (privacy-friendly, no cookies). -->
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
