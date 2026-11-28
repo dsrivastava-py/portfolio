@@ -12,8 +12,8 @@ desktop.ini
 # Logs
 *.log
 
-# Dependencies (none currently — vanilla static site, everything is CDN)
+# Dependencies (none currently - vanilla static site, everything is CDN)
 node_modules/
 
-# Build output (none currently — no build step)
+# Build output (none currently - no build step)
 dist/

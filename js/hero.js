@@ -27,35 +27,46 @@
     setTimeout(tick, 1200);
   })();
 
-  /* ---------- 2) cursor-follow glow ---------- */
-  (function glow() {
+  /* ---------- 2) cursor glow + 3) route parallax (one rAF-batched handler) ----------
+     The route (SVG) draws itself once through CSS. Here we add the glow and a gentle
+     pointer parallax, skipped for touch and reduced motion. */
+  (function pointer() {
     const hero = document.getElementById('hero');
     const g = document.getElementById('hero-glow');
-    if (!hero || !g || reduceMotion || coarse) return;
-    hero.addEventListener('mousemove', (e) => {
-      const r = hero.getBoundingClientRect();
-      g.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-      g.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-      g.style.opacity = '1';
-    }, { passive: true });
-    hero.addEventListener('mouseleave', () => { g.style.opacity = '0'; });
-  })();
-
-  /* ---------- 3) route drawing ----------
-     The hero route (SVG) draws itself once on load through CSS. Here we only
-     add a gentle pointer parallax, skipped for touch and reduced motion. */
-  (function route() {
     const viz = document.querySelector('.hero-viz');
     const svg = document.getElementById('hero-route');
-    if (!viz || !svg) return;
-    svg.classList.add('go');
-    if (reduceMotion || coarse) return;
-    const hero = document.getElementById('hero');
-    hero.addEventListener('mousemove', (e) => {
+    if (svg) svg.classList.add('go');
+    if (!hero || reduceMotion || coarse) return;
+    let ev = null, queued = false;
+    const paint = () => {
+      queued = false;
+      if (!ev) return;
       const r = hero.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-      viz.style.transform = 'translate(' + (x * -14).toFixed(1) + 'px,' + (y * -10).toFixed(1) + 'px)';
+      const px = (ev.clientX - r.left) / r.width, py = (ev.clientY - r.top) / r.height;
+      if (g) {
+        g.style.setProperty('--mx', (px * 100) + '%');
+        g.style.setProperty('--my', (py * 100) + '%');
+        g.style.opacity = '1';
+      }
+      if (viz) viz.style.transform = 'translate(' + ((px - 0.5) * -14).toFixed(1) + 'px,' + ((py - 0.5) * -10).toFixed(1) + 'px)';
+    };
+    hero.addEventListener('mousemove', (e) => {
+      ev = e;
+      if (!queued) { queued = true; requestAnimationFrame(paint); }
     }, { passive: true });
-    hero.addEventListener('mouseleave', () => { viz.style.transform = ''; });
+    hero.addEventListener('mouseleave', () => {
+      ev = null;
+      if (g) g.style.opacity = '0';
+      if (viz) viz.style.transform = '';
+    });
+  })();
+
+  /* ---------- 4) pause hero animation while it is off screen ---------- */
+  (function pauseOffscreen() {
+    const hero = document.getElementById('hero');
+    if (!hero || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver((entries) => {
+      hero.classList.toggle('is-offscreen', !entries[0].isIntersecting);
+    }).observe(hero);
   })();
 })();

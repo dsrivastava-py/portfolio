@@ -163,3 +163,6 @@ main > section + section::before {
   content: ''; position: absolute; top: 0; left: 50%; height: 1px; width: calc(var(--sp, 1) * min(100%, 1280px));
   transform: translateX(-50%); background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.55; pointer-events: none;
 }
+
+/* Hero animations stand still while the hero is scrolled out of view (set in hero.js). */
+.hero.is-offscreen *, .hero.is-offscreen { animation-play-state: paused !important; }
