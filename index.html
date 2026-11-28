@@ -115,8 +115,8 @@
         <button class="theme-btn" data-theme="whitepaper" aria-pressed="false" aria-label="Whitepaper theme"><svg class="icon"><use href="#i-file-invoice"/></svg></button>
         <button class="theme-btn" data-theme="terminal" aria-pressed="false" aria-label="Terminal theme"><svg class="icon"><use href="#i-terminal"/></svg></button>
       </div>
-      <!-- TODO(user): replace assets/resume.pdf with your latest resume (IIT Madras, Nurturing Green). The file in the repo is older. -->
-      <a href="assets/resume.pdf" download class="icon-link" id="resume-link" aria-label="Download resume (PDF)"><svg class="icon" style="font-size:16px;"><use href="#i-file-down"/></svg></a>
+      <!-- TODO(user): the resume button opens resume.html (print to PDF). assets/resume.pdf is stale and no longer linked; replace it with your latest PDF if you want a direct download. -->
+      <a href="resume.html" class="icon-link" id="resume-link" aria-label="Open resume (print or save as PDF)"><svg class="icon" style="font-size:16px;"><use href="#i-file-down"/></svg></a>
       <a href="https://linkedin.com/in/connectwithdevansh" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn"><svg class="icon" style="font-size:16px;"><use href="#i-linkedin"/></svg></a>
       <a href="https://github.com/dsrivastava-py" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub"><svg class="icon" style="font-size:16px;"><use href="#i-github"/></svg></a>
       <a href="#contact" class="btn-primary magnetic">Say hello <svg class="icon" style="font-size:10px;"><use href="#i-arrow-right"/></svg></a>
@@ -743,25 +743,26 @@
 
 <!-- Local scripts. ui.js defines showToast() before contact.js uses it.
      sims/kit.js must load before the individual simulations. -->
-<script src="js/theme.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/hero.js"></script>
-<script src="js/fx.js"></script>
-<script src="js/contact.js"></script>
-<script src="js/ask.js"></script>
-<script src="js/cases.js"></script>
-<script src="js/sims/kit.js"></script>
-<script src="js/sims/chanakya.js"></script>
-<script src="js/sims/debt.js"></script>
-<script src="js/sims/demand.js"></script>
-<script src="js/sims/rag.js"></script>
-<script src="js/sims/face.js"></script>
-<script src="js/sims/sanjaya.js"></script>
-<script src="js/sims/railway.js"></script>
-<script src="js/sims/retail.js"></script>
-<script src="js/sims/credit.js"></script>
-<script src="js/casestudy.js"></script>
-<script src="js/easter.js"></script>
+<script defer src="js/theme.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/hero.js"></script>
+<script defer src="js/fx.js"></script>
+<script defer src="js/config.js"></script>
+<script defer src="js/contact.js"></script>
+<script defer src="js/ask.js"></script>
+<script defer src="js/cases.js"></script>
+<script defer src="js/sims/kit.js"></script>
+<script defer src="js/sims/chanakya.js"></script>
+<script defer src="js/sims/debt.js"></script>
+<script defer src="js/sims/demand.js"></script>
+<script defer src="js/sims/rag.js"></script>
+<script defer src="js/sims/face.js"></script>
+<script defer src="js/sims/sanjaya.js"></script>
+<script defer src="js/sims/railway.js"></script>
+<script defer src="js/sims/retail.js"></script>
+<script defer src="js/sims/credit.js"></script>
+<script defer src="js/casestudy.js"></script>
+<script defer src="js/easter.js"></script>
 <!-- Vercel Web Analytics (privacy-friendly, no cookies). -->
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>

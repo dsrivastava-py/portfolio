@@ -4,14 +4,12 @@ Static files served alongside the site.
 
 ## resume.pdf
 
-The **Download résumé** buttons (header + hero) link directly to `assets/resume.pdf`
-via `<a href="assets/resume.pdf" download>`. Keep this file a single-page,
-ATS-friendly PDF and it just works — no JS, no popup, no print step. Replace the
-file to update the résumé.
+The site no longer links this file. The resume buttons open `resume.html` (print to PDF). This PDF is older
+than the current resume. Replace it with your latest PDF if you want a direct download, then link it.
 
 ## Project diagrams (generated, swappable)
 
-`diagram-*.svg` are honest, code-generated architecture schematics — **not**
+`diagram-*.svg` are honest, code-generated architecture schematics - **not**
 photographic screenshots (the report's #1 rule: never fabricate). Each project
 card and case study references one via `<img src="assets/diagram-<name>.svg">`.
 
@@ -33,7 +31,7 @@ flagship case studies). No other code changes needed.
 
 ## Other
 
-- `favicon.svg` — the `/d` glyph tab icon.
-- `og-image.svg` — 1200×630 social-share preview. For maximum compatibility on
+- `favicon.svg` - the `/d` glyph tab icon.
+- `og-image.svg` - 1200×630 social-share preview. For maximum compatibility on
   older link-preview crawlers, export it to `og-image.png` and update the
   `og:image` / `twitter:image` URLs in `index.html`.
