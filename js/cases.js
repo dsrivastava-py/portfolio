@@ -15,6 +15,7 @@ window.CASES = {
     img: 'assets/diagram-chanakya.svg',
     imgAlt: 'Diagram of ChanakyaOS: background and goals go in, readiness score, pathways, resume and LinkedIn tools come out.',
     repo: 'https://github.com/dsrivastava-py/ChanakyaOS',
+    live: 'https://chanakya-os.vercel.app/',
     problem: [
       'Opportunities are not the scarce thing. Preparation is. A student in second year opens YouTube, finds ten different roadmaps, buys a certificate on impulse, writes a resume that an applicant tracking system throws out, and still cannot say what to do next week.',
       'I came to data from a commerce degree, so I know what it feels like to look at a field and not know where to start.'
@@ -300,7 +301,7 @@ window.CASES = {
     problem: [
       'A retailer wants to know what the next few months look like and where seasons hit hardest by region. The sales sit in a long log, not in anything a decision-maker reads.'
     ],
-    who: 'A retail owner or planner who works in Power BI.',
+    who: 'A retail owner or planner who works in Power BI. This is a personal project, not client work.',
     built: [
       'A cleaning step over about 20,000 rows of date, sales, region and product code.',
       'Monthly totals and a seasonal view by region.',
@@ -315,7 +316,7 @@ window.CASES = {
     ],
     decisions: [
       ['A 12-month season', 'Retail repeats yearly, so the model should know that.'],
-      ['Output for the tool the client uses', 'A CSV Power BI can read beats a clever notebook nobody opens.']
+      ['Output for the tool the reader uses', 'A CSV Power BI can read beats a clever notebook nobody opens.']
     ],
     redo: [
       'The readme once claimed a percentage accuracy. The code never computes one: there is no held-out test and no error measure. I removed that claim from my story.',

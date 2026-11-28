@@ -83,6 +83,7 @@
     content.appendChild(block('Stack', stack));
 
     const links = E('div', 'cs-links');
+    if (c.live) { const a = T('a', 'btn-primary', 'Open the live site'); a.href = c.live; a.target = '_blank'; a.rel = 'noopener'; links.appendChild(a); }
     if (c.repo) { const a = T('a', 'btn-primary', 'See the code on GitHub'); a.href = c.repo; a.target = '_blank'; a.rel = 'noopener'; links.appendChild(a); }
     const prev = window.CASE_ORDER[(i + window.CASE_ORDER.length - 1) % window.CASE_ORDER.length];
     const next = window.CASE_ORDER[(i + 1) % window.CASE_ORDER.length];

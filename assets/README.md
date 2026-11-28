@@ -25,6 +25,8 @@ card and case study references one via `<img src="assets/diagram-<name>.svg">`.
 | `diagram-retail.svg` | Retail Sales Forecast |
 | `diagram-credit.svg` | Credit Default Prediction |
 | `diagram-chanakya.svg` | ChanakyaOS |
+| `chanakya-hero.png` | Screenshot of the live ChanakyaOS hero (captured from chanakya-os.vercel.app) |
+| `resume-latest.pdf` | Latest resume, generated from `resume.html` |
 
 **To swap in a real screenshot later:** export a PNG (e.g. a Streamlit dashboard,
 Power BI report, or Folium heatmap), drop it in `assets/`, and change the `src`
