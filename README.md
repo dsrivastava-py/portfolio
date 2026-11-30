@@ -26,6 +26,7 @@ js/
   config.js           SITE_CONFIG: EmailJS switch and keys, contact links
   contact.js          Contact form handler (EmailJS, with LinkedIn/email fallback)
   ask.js              "Ask my work" preview (front end only, ASK_CONFIG.endpoint is empty)
+  charts.js           Dependency-free SVG chart builders (window.CHARTS), theme-aware via CSS variables
   cases.js            Case-study content, one object per project (window.CASES)
   wins.js             All wins as data (window.WINS)
   wins-ui.js          Wins carousel, grid, modal and missing-image placeholders
@@ -34,7 +35,8 @@ js/
   sims/<slug>.js      One simulation per case study
   easter.js           Console greeting and Konami code
 assets/wins/          Owner-supplied win photos (see README.txt for exact names)
-assets/               Resume, certificates, diagrams, screenshots, favicon, OG image
+assets/               Resume, certificates, screenshots, favicon, OG image
+assets/thumbs/        16:9 project thumbnails (WebP, 1280x720), one per case study; they are also the case-study hero image
 docs/planning/        Old briefs, conversations and the old resume PDF (kept in git, not deployed)
 docs/design-references/  The two reference sites the visual style came from
 ```

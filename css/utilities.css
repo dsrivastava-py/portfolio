@@ -45,9 +45,8 @@
 @media (max-width: 900px) {
   /* featured project card stacks like a regular card */
   .project-card.featured { flex-direction: column; gap: 0; }
-  .project-card.featured .project-media { margin: -28px -28px 20px; width: auto; min-width: 0; border-radius: 14px 14px 0 0; border-right: none; border-bottom: 1px solid var(--border); }
-  .project-card.featured .project-media img { height: auto; }
-  .cs-content { padding: 24px 20px; }
+  .project-card.featured .project-media { margin: -28px -28px 20px; width: calc(100% + 56px); min-width: 0; aspect-ratio: 16 / 9; border-radius: 14px 14px 0 0; border-right: none; border-bottom: 1px solid var(--border); }
+  .project-card.featured .project-media img { position: static; }
 }
 @media (max-width: 560px) {
   .stat-strip { grid-template-columns: 1fr 1fr; gap: 16px; }

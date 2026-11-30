@@ -87,7 +87,7 @@
         K.el('button', { type: 'button', class: 'btn-ghost', onclick() { reset(); draw(); } }, 'Restart')
       ])
     ]));
-    host.appendChild(K.note('Set the vanish limit to 0: the tracker now behaves like the naive counter, and its number climbs too. Raise it to 60 or more and the tracker settles on 4. In the repo, the defaults are 150 frames and 120 px. The README says 50 and 80, so I trust the code.'));
+    host.appendChild(K.note('Set the vanish limit to 0: the tracker now behaves like the naive counter, and its number climbs too. Raise it to 60 or more and the tracker settles on 4. In the repo, the defaults are 150 frames and 120 px.'));
     const stop = K.loop(host, dt => { if (!playing) return; acc += dt; while (acc >= STEP) { acc -= STEP; tick(); } draw(); });
     draw();
     const off = K.onTheme(draw);

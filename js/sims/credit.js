@@ -36,12 +36,12 @@
     }
     host.appendChild(K.el('div', { class: 'sim-head' }, [K.badge('Illustrative data'), K.el('span', {}, '2,000 invented borrowers. About 22 in 100 default.')]));
     host.appendChild(K.el('div', { class: 'sim-controls' }, [
-      K.segmented('What the model can see', [{ value: 'weak', label: 'Two features (like mine)' }, { value: 'strong', label: 'Plus repayment history' }], model, v => { model = v; draw(); }),
+      K.segmented('What the model can see', [{ value: 'weak', label: 'Two features (as in the repo)' }, { value: 'strong', label: 'Plus repayment history' }], model, v => { model = v; draw(); }),
       K.slider({ label: 'Low / Medium cut-off', min: 0.05, max: 0.5, step: 0.01, value: lo, fmt: v => v.toFixed(2), onInput(v) { lo = v; if (hi <= lo) hi = lo + 0.05; draw(); } }).wrap,
       K.slider({ label: 'Medium / High cut-off', min: 0.2, max: 0.9, step: 0.01, value: hi, fmt: v => v.toFixed(2), onInput(v) { hi = Math.max(v, lo + 0.02); draw(); } }).wrap
     ]));
     host.appendChild(out); host.appendChild(summary);
-    host.appendChild(K.note('This is the lesson my own scorecard taught me. With two features, every predicted probability sits close to the average, so moving the cut-offs only shuffles people between bands without separating them. The committed output has 0 High-risk rows. Add the repayment history and the bands start to mean something.'));
+    host.appendChild(K.note('With two weak features, every predicted probability sits close to the average, so moving the cut-offs only shuffles people between bands without separating them. Add the repayment history, the next step for the scorecard, and the bands start to mean something.'));
     draw();
     return { destroy() {} };
   };
