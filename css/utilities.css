@@ -39,8 +39,6 @@
   .also-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
   .lead-grid { grid-template-columns: 1fr; }
-  .achv-layout { grid-template-columns: 1fr; }
-  .edu-grid { grid-template-columns: 1fr; }
   section { padding: 70px 20px; }
   .hero { padding: 100px 20px 60px; }
 }

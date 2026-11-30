@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/content.css">
+<link rel="stylesheet" href="css/wins.css">
 <link rel="stylesheet" href="css/casestudy.css">
 <link rel="stylesheet" href="css/utilities.css">
 <noscript><style>.reveal-on-scroll{opacity:1;transform:none}</style></noscript>
@@ -106,7 +107,8 @@
       <a href="#experience">Experience</a>
       <a href="#leadership">Leadership</a>
       <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
+      <a href="#wins">Wins</a>
+  <a href="#education">Education</a>
       <a href="#certifications">Certificates</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -132,6 +134,7 @@
   <a href="#experience">Experience</a>
   <a href="#leadership">Leadership</a>
   <a href="#skills">Skills</a>
+  <a href="#wins">Wins</a>
   <a href="#education">Education</a>
   <a href="#certifications">Certificates</a>
   <a href="#contact">Contact</a>
@@ -548,54 +551,96 @@
   </div>
 </section>
 
+<!-- ============ WINS ============ -->
+<section id="wins">
+  <div class="section-inner">
+    <div class="reveal-on-scroll">
+      <div class="section-num">07 / WINS</div>
+      <h2 class="section-title">Things I have <em>won and delivered.</em></h2>
+      <p class="section-kicker">Swipe through, or open any one for the story and the photos.</p>
+    </div>
+    <div class="wn-carousel reveal-on-scroll" role="region" aria-roledescription="carousel" aria-label="Wins">
+      <div class="wn-track" id="wins-track" tabindex="0" aria-label="Wins. Use the left and right arrow keys to move between them."></div>
+      <div class="wn-controls">
+        <button type="button" class="wn-arrow" id="wins-prev" aria-label="Previous win"><svg class="icon wn-flip" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <div class="wn-dots" id="wins-dots"></div>
+        <button type="button" class="wn-arrow" id="wins-next" aria-label="Next win"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </div>
+      <p class="sr-only" id="wins-status" role="status" aria-live="polite"></p>
+    </div>
+    <h3 class="wn-grid-title reveal-on-scroll">Every win, at a glance</h3>
+    <div class="wn-grid reveal-on-scroll" id="wins-grid"></div>
+    <noscript><p class="section-kicker">The wins carousel needs JavaScript. The short version: Best Elevator Pitch at IIT Kanpur, Champion at an inter-college case competition, a live StillFresh engagement, and certificates of excellence and merit from KMC societies.</p></noscript>
+  </div>
+</section>
+
 <!-- ============ EDUCATION ============ -->
 <section id="education">
   <div class="section-inner">
     <div class="reveal-on-scroll">
-      <div class="section-num">07 / EDUCATION</div>
-      <h2 class="section-title">What I study to <em>sharpen the work.</em></h2>
+      <div class="section-num">08 / WHERE I TRAIN</div>
+      <h2 class="section-title">Where I train, <em>and what it gives my clients.</em></h2>
     </div>
     <div class="edu-grid">
-      <div class="edu-card glow-card reveal-on-scroll" style="--i:0">
-        <div class="edu-degree">BS in Data Science and Applications</div>
-        <div class="edu-org">IIT Madras (concurrent degree, online)</div>
-        <div class="edu-score">81%<span class="lbl">grade</span></div>
-        <div class="edu-year">2026-2029</div>
-      </div>
-      <div class="edu-card glow-card reveal-on-scroll" style="--i:1">
-        <div class="edu-degree">Bachelor of Commerce</div>
-        <div class="edu-org">Kirori Mal College, University of Delhi</div>
-        <div class="edu-score">8.36<span class="lbl">CGPA</span></div>
-        <div class="edu-year">2024-2027</div>
-      </div>
-      <div class="edu-card glow-card reveal-on-scroll" style="--i:2">
-        <div class="edu-degree">CBSE Class XII (Commerce) and Class X</div>
-        <div class="edu-org">Shree Sanatan Dharm Education Centre, Kanpur</div>
-        <div class="edu-score">94.20%<span class="lbl">Class XII, 2024 &middot; Class X: 93.60% (2022)</span></div>
-        <div class="edu-year">2022-2024</div>
-      </div>
+      <article class="edu-card glow-card reveal-on-scroll" style="--i:0">
+        <div class="edu-banner" data-banner="assets/wins/kmc-campus.jpg" data-alt="Kirori Mal College campus" data-mono="KMC"></div>
+        <div class="edu-body">
+          <h3 class="edu-name">KMC, University of Delhi</h3>
+          <div class="edu-org">Kirori Mal College &middot; Commerce &middot; 2024-2027</div>
+          <ul class="edu-gives">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Consultant for 3 non-profit clients at 180 Degrees Consulting</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Finvest 3.0 winner, Finance and Investment Cell</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>IKTARA launch, Entrepreneurship Cell</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Champion, Inter-College Case Competition</li>
+          </ul>
+          <div class="edu-fact"><strong>8.36</strong><span>CGPA</span></div>
+          <div class="edu-links">
+            <button type="button" class="wn-link" data-win="case-competition">Case competition win</button>
+            <button type="button" class="wn-link" data-win="180dc-excellence">180 DC excellence</button>
+            <button type="button" class="wn-link" data-win="fic-merit">Finvest and merit</button>
+            <button type="button" class="wn-link" data-win="eneur">E-Cell, IKTARA</button>
+          </div>
+        </div>
+      </article>
+      <article class="edu-card glow-card reveal-on-scroll" style="--i:1">
+        <div class="edu-banner" data-banner="assets/wins/iit-madras-campus.jpg" data-alt="IIT Madras campus" data-mono="IITM"></div>
+        <div class="edu-body">
+          <h3 class="edu-name">IIT Madras</h3>
+          <div class="edu-org">Data Science and Applications &middot; 2026-2029</div>
+          <ul class="edu-gives">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Python, SQL and statistics foundations, used across my projects</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Machine learning specialization, applied in Sanjaya and Demand Heatmap</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Forecasting, classification and clustering on real data</li>
+          </ul>
+          <div class="edu-fact"><strong>81%</strong><span>grade so far</span></div>
+          <div class="edu-links">
+            <button type="button" class="wn-link" data-case="sanjaya">Sanjaya case study</button>
+            <button type="button" class="wn-link" data-case="demand">Demand Heatmap case study</button>
+          </div>
+        </div>
+      </article>
     </div>
-  </div>
-</section>
-
-<!-- ============ ACHIEVEMENTS ============ -->
-<section id="achievements">
-  <div class="section-inner">
-    <div class="reveal-on-scroll">
-      <div class="section-num">08 / ACHIEVEMENTS</div>
-      <h2 class="section-title">The ones I am <em>proud of.</em></h2>
-    </div>
-    <div class="achv-layout">
-      <ul class="achv-list reveal-on-scroll">
-        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>Champion, Inter-College Case Competition</strong><span>SRCC, Hindu College and KMC, 2024. Built a go-to-market strategy for an EdTech brand.</span></div></li>
-        <li><svg class="icon"><use href="#i-award"/></svg><div><strong>Best Elevator Pitch Award, INR 10,000</strong><span>B-Plan Competition, IIT Kanpur TYE-UP, 2024.</span></div></li>
-        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>Finalist, Marketing Maestro Case Competition</strong><span>DTU, 2025.</span></div></li>
-        <li><svg class="icon"><use href="#i-trophy"/></svg><div><strong>2x Champion, Computer Carnival</strong><span>PCVN School and Dainik Jagran, 2022 and 2023.</span></div></li>
-      </ul>
-      <figure class="achv-fig reveal-on-scroll">
-        <a href="assets/cert-case-competition.png" target="_blank" rel="noopener"><img src="assets/cert-case-competition.png" alt="Certificate of achievement for 1st position in the Inter Campus Case Competition organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting and Research Centre" width="1632" height="913" loading="lazy" decoding="async"></a>
-        <figcaption>First position, Inter Campus Case Competition. Open the image to see it full size.</figcaption>
-      </figure>
+    <div class="edu-slim">
+      <article class="edu-card slim glow-card reveal-on-scroll" style="--i:0">
+        <div class="edu-banner thumb" data-banner="assets/wins/iit-kanpur-campus.jpg" data-alt="IIT Kanpur campus" data-mono="IITK"></div>
+        <div class="edu-body">
+          <h3 class="edu-name">IIT Kanpur</h3>
+          <div class="edu-org">Where the work first got tested</div>
+          <p>Best Elevator Pitch at the TYE-UP B-Plan Competition, and the incubation of DSHORN-Animez, which returned 110x ROI.</p>
+          <div class="edu-links"><button type="button" class="wn-link" data-win="tie-up">TYE-UP win</button></div>
+        </div>
+      </article>
+      <article class="edu-card slim glow-card reveal-on-scroll" style="--i:1">
+        <div class="edu-body">
+          <h3 class="edu-name">Shree Sanatan Dharm Education Centre, Kanpur</h3>
+          <div class="edu-org">CBSE Commerce &middot; 2022-2024</div>
+          <p>Class XII 94.20% (2024), Class X 93.60% (2022). Led Technofair here as TTF Head.</p>
+          <div class="edu-links">
+            <button type="button" class="wn-link" data-win="technofair">Technofair</button>
+            <button type="button" class="wn-link" data-win="tie-up">TYE-UP win</button>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -742,6 +787,15 @@
   <div class="footer-meta">&copy; 2026 Devansh Srivastava &middot; New Delhi &middot; KMC and IIT Madras</div>
 </footer>
 
+<!-- ============ WINS MODAL ============ -->
+<div class="wn-modal" id="wins-modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="wn-backdrop"></div>
+  <div class="wn-panel">
+    <button class="wn-close" id="wins-close" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
+    <div class="wn-content" id="wins-content"></div>
+  </div>
+</div>
+
 <!-- ============ CASE STUDY MODAL ============ -->
 <div class="cs-modal" id="cs-modal" role="dialog" aria-modal="true" aria-hidden="true">
   <div class="cs-backdrop"></div>
@@ -763,6 +817,8 @@
 <script defer src="js/contact.js"></script>
 <script defer src="js/ask.js"></script>
 <script defer src="js/cases.js"></script>
+<script defer src="js/wins.js"></script>
+<script defer src="js/wins-ui.js"></script>
 <script defer src="js/sims/kit.js"></script>
 <script defer src="js/sims/chanakya.js"></script>
 <script defer src="js/sims/debt.js"></script>
