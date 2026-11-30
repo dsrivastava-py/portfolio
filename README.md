@@ -14,7 +14,7 @@ css/
   tokens.css          Design tokens and the three theme palettes
   base.css            Reset, body, fonts
   layout.css          Header, hero (route graphic), marquee, section headers, dividers
-  content.css         About, work cards, experience, leadership, skills, education, certificates, notes, ask, contact
+  content.css         About, work cards, experience, clients process, leadership, skills, education, certificates, ask, contact
   casestudy.css       Case-study modal and every simulation widget
   utilities.css       Toast, reveal on scroll, responsive rules, reduced motion
 js/

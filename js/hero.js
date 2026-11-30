@@ -12,7 +12,7 @@
   (function typewriter() {
     const el = document.getElementById('tw');
     if (!el) return;
-    const roles = ['Business data and strategy analyst', 'AI data consultant', 'B.Com and IIT Madras student', 'Builder of useful tools'];
+    const roles = ['Business data and strategy analyst', 'AI data consultant', 'Research and analytics for clients', 'Builder of useful tools'];
     if (reduceMotion) { el.textContent = roles[0]; return; }
     let ri = 0, ci = 0, deleting = false;
     function tick() {
