@@ -34,7 +34,7 @@ js/
   sims/kit.js         Shared helpers for simulations
   sims/<slug>.js      One simulation per case study
   easter.js           Console greeting and Konami code
-assets/wins/          Owner-supplied win photos (see README.txt for exact names)
+assets/wins/          Owner-supplied win and campus photos (exact names in docs/OWNER-TODO.md and assets/wins/README.txt)
 assets/               Resume, certificates, screenshots, favicon, OG image
 assets/thumbs/        16:9 project thumbnails (WebP, 1280x720), one per case study; they are also the case-study hero image
 docs/planning/        Old briefs, conversations and the old resume PDF (kept in git, not deployed)
