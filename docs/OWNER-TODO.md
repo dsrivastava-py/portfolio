@@ -10,6 +10,9 @@ Open questions only the site owner can answer. This file is listed in `.vercelig
 | 4 | Education section | Confirm you want Class XII (94.20%) and Class X (93.60%) shown publicly. |
 | 5 | Clients section, hero stat, `js/wins.js` | Confirm the wording "3 non-profit clients" for the 180 Degrees Consulting work. |
 | 6 | Clients section, wins, experience | Confirm StillFresh (Goodception Consumer Products LLP, MAXMIN) may be named publicly. |
+| 7 | `js/wins.js` stillfresh | Teammates and the certificate signer are not named, pending consent. Tell me which names you want shown, if any. |
+| 8 | `assets/wins/` | The image files you wanted used are not in the repository, so the site shows placeholders. Add them with the exact filenames below. |
+| 9 | `js/wins.js` case-competition, marketing-maestro | Detail text was trimmed to what the certificates state. Add any extra facts you want. |
 
 ## Wins photos and certificates
 

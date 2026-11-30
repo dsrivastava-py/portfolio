@@ -13,7 +13,7 @@ window.WINS = [
     date: '4 Feb 2024',
     category: 'Competition',
     summary: 'Won Best Elevator Pitch and INR 10,000 at IIT Kanpur with team Gully Mart.',
-    detail: 'On 4 February 2024 my team, Gully Mart, pitched at the TYE-UP B-Plan Competition at IIT Kanpur. We represented Shree Sanatan Dharm Education Centre and walked away with the Best Elevator Pitch award and a INR 10,000 prize. The pitch had to land in under a minute, so it led with the customer and the number.',
+    detail: 'On 4 February 2024 my team, Gully Mart, pitched at the TYE-UP B-Plan Competition at IIT Kanpur. We represented Shree Sanatan Dharm Education Centre and walked away with the Best Elevator Pitch award and an INR 10,000 prize. The pitch had to land in under a minute, so it led with the customer and the number.',
     images: [
       { src: 'assets/wins/tie-up-team.jpg', alt: 'Team Gully Mart at the TYE-UP B-Plan Competition, IIT Kanpur', caption: 'Team Gully Mart at IIT Kanpur' },
       { src: 'assets/wins/tie-up-certificate.jpg', alt: 'Best Elevator Pitch certificate from the TYE-UP B-Plan Competition', caption: 'The Best Elevator Pitch certificate' },
@@ -27,7 +27,7 @@ window.WINS = [
     date: '2024',
     category: 'Competition',
     summary: 'First position, with a go-to-market strategy for an EdTech brand.',
-    detail: 'The Inter Campus Case Competition was organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting and Research Centre. Our team took first position with a go-to-market strategy for an EdTech brand. The team built it from market sizing, segment choice and pricing.',
+    detail: 'The Inter Campus Case Competition was organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting and Research Centre. Our team took first position with a go-to-market strategy for an EdTech brand.',
     images: [
       { src: 'assets/cert-case-competition.png', alt: 'Certificate of achievement for 1st position in the Inter Campus Case Competition', caption: 'First position certificate' }
     ]
@@ -39,7 +39,7 @@ window.WINS = [
     date: '16 Apr to 31 May 2025',
     category: 'Client work',
     summary: 'A 45-day live engagement for a D2C brand, closed with a Certificate of Completion.',
-    detail: 'StillFresh was a live research and marketing engagement for Goodception Consumer Products LLP, a D2C brand, run through MAXMIN. It lasted 45 days, from 16 April to 31 May 2025, and closed with a Certificate of Completion dated 2 June 2025, signed by Manprit Singh, Partner. I worked in a team of four with Ansh Sharma, Kumar Aryan and Taranpreet Singh.',
+    detail: 'StillFresh was a live research and marketing engagement for Goodception Consumer Products LLP, a D2C brand, run through MAXMIN. It lasted 45 days, from 16 April to 31 May 2025, and closed with a Certificate of Completion dated 2 June 2025, signed by a partner of the firm. I worked in a four-member team.',
     images: [
       { src: 'assets/wins/stillfresh-completion.png', alt: 'Certificate of Completion for the StillFresh project from Goodception Consumer Products LLP', caption: 'Certificate of Completion, 2 June 2025' }
     ]
@@ -114,7 +114,7 @@ window.WINS = [
     date: '2025',
     category: 'Competition',
     summary: 'Made the finals of the DTU marketing case competition.',
-    detail: 'In 2025 I reached the finals of the Marketing Maestro Case Competition at Delhi Technological University. Case competitions are where I practise the client format: a brief, a deadline and a clear recommendation.',
+    detail: 'In 2025 I reached the finals of the Marketing Maestro Case Competition at Delhi Technological University.',
     images: []
   }
 ];

@@ -142,7 +142,7 @@
   });
 
   /* ---------- modal ---------- */
-  let current = null, opener = null, closing = false;
+  let current = null, opener = null, closing = false, closeTimer = null;
   const inerted = [];
   function setBackgroundInert(on) {
     if (on) {
@@ -185,6 +185,7 @@
   function open(id, from) {
     const w = byId[id]; if (!w) return;
     if (!current) opener = from || document.activeElement;
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
     current = id; closing = false;
     render(w);
     modal.classList.add('open');
@@ -205,12 +206,13 @@
       modal.setAttribute('aria-hidden', 'true');
       document.documentElement.classList.remove('wn-lock');
       setBackgroundInert(false);
+      closeTimer = null;
       content.innerHTML = '';
       current = null; closing = false;
       if (opener && opener.focus) { try { opener.focus({ preventScroll: true }); } catch (e) {} }
       opener = null;
     };
-    if (reduce()) done(); else setTimeout(done, 200);
+    if (reduce()) done(); else closeTimer = setTimeout(done, 200);
   }
 
   document.addEventListener('click', e => {
