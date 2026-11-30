@@ -14,7 +14,8 @@ css/
   tokens.css          Design tokens and the three theme palettes
   base.css            Reset, body, fonts
   layout.css          Header, hero (route graphic), marquee, section headers, dividers
-  content.css         About, work cards, experience, leadership, skills, education, certificates, notes, ask, contact
+  content.css         About, work cards, experience, clients process, leadership, skills, education, certificates, ask, contact
+  wins.css            Wins carousel, grid, modal, placeholders, education showcase
   casestudy.css       Case-study modal and every simulation widget
   utilities.css       Toast, reveal on scroll, responsive rules, reduced motion
 js/
@@ -25,17 +26,22 @@ js/
   config.js           SITE_CONFIG: EmailJS switch and keys, contact links
   contact.js          Contact form handler (EmailJS, with LinkedIn/email fallback)
   ask.js              "Ask my work" preview (front end only, ASK_CONFIG.endpoint is empty)
+  charts.js           Dependency-free SVG chart builders (window.CHARTS), theme-aware via CSS variables
   cases.js            Case-study content, one object per project (window.CASES)
+  wins.js             All wins as data (window.WINS)
+  wins-ui.js          Wins carousel, grid, modal and missing-image placeholders
   casestudy.js        Modal renderer, #case-<slug> deep links, focus trap
   sims/kit.js         Shared helpers for simulations
   sims/<slug>.js      One simulation per case study
   easter.js           Console greeting and Konami code
-assets/               Resume, certificates, diagrams, screenshots, favicon, OG image
+assets/wins/          Owner-supplied win and campus photos (exact names in docs/OWNER-TODO.md and assets/wins/README.txt)
+assets/               Resume, certificates, screenshots, favicon, OG image
+assets/thumbs/        16:9 project thumbnails (WebP, 1280x720), one per case study; they are also the case-study hero image
 docs/planning/        Old briefs, conversations and the old resume PDF (kept in git, not deployed)
 docs/design-references/  The two reference sites the visual style came from
 ```
 
-Load order matters: scripts are plain globals. `ui.js` and `config.js` before `contact.js`, `cases.js` and `sims/kit.js` before `casestudy.js`. CSS order: `tokens, base, layout, content, casestudy, utilities`.
+Load order matters: scripts are plain globals. `ui.js` and `config.js` before `contact.js`, `cases.js` and `sims/kit.js` before `casestudy.js`. `wins.js` before `wins-ui.js`. CSS order: `tokens, base, layout, content, wins, casestudy, utilities`.
 
 ## Editing
 

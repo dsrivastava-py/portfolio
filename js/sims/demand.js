@@ -125,7 +125,7 @@
     ]));
     host.appendChild(K.el('h4', { class: 'sim-sub' }, 'What the ad rules say right now'));
     host.appendChild(list);
-    host.appendChild(K.note('Widen the radius and two neighbouring zones merge into one. Raise the minimum and small groups turn into noise. One honest limit: the app has a time-weight slider, but the clustering only reads location, so time does not change these zones. I would fix that before showing it to anyone as a feature.'));
+    host.appendChild(K.note('Widen the radius and two neighbouring zones merge into one. Raise the minimum and small groups turn into noise. Next up is clustering by hour of day, so the zones move through the day the way real demand does.'));
     draw();
     const off = K.onTheme(draw);
     return { destroy() { cv.destroy(); off(); } };

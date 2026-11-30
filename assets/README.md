@@ -9,29 +9,19 @@ download, drop your latest PDF as `assets/resume-latest.pdf` and link it from `i
 `must-revalidate`, so replacing the file is picked up without renaming. The old PDF is kept in
 `docs/planning/resume-old.pdf` and is not deployed.
 
-## Project diagrams (generated, swappable)
+## Project thumbnails
 
-`diagram-*.svg` are honest, code-generated architecture schematics - **not**
-photographic screenshots (the report's #1 rule: never fabricate). Each project
-card and case study references one via `<img src="assets/diagram-<name>.svg">`.
+`thumbs/<slug>.webp` are 1280x720 thumbnails used on each project card and as the
+hero of the matching case study. ChanakyaOS and Sanjaya wrap real screenshots
+(`chanakya-hero.png`, `sanjaya-today.png`); the others are rendered from the
+real data in each repo (loan buckets, demand points, transcript chunks, monthly
+sales, scorecard bands). To replace one, drop a 1280x720 WebP at the same path.
 
-| File | Project |
+| File | Notes |
 |---|---|
-| `diagram-debt.svg` | Debt Collection & Recovery Analytics (featured) |
-| `diagram-demand.svg` | Dynamic Demand Heatmap (DBSCAN) |
-| `diagram-rag.svg` | RAG Teaching Assistant |
-| `diagram-face.svg` | Face Detection & Attendance |
-| `diagram-railway.svg` | Railway Management System |
-| `diagram-retail.svg` | Retail Sales Forecast |
-| `diagram-credit.svg` | Credit Default Prediction |
-| `diagram-chanakya.svg` | ChanakyaOS |
 | `chanakya-hero.png` | Screenshot of the live ChanakyaOS hero (captured from chanakya-os.vercel.app) |
 | `resume-latest.pdf` | Latest resume, generated from `resume.html` |
 
-**To swap in a real screenshot later:** export a PNG (e.g. a Streamlit dashboard,
-Power BI report, or Folium heatmap), drop it in `assets/`, and change the `src`
-on that card in `index.html` (and the `img` in `js/casestudy.js` for the three
-flagship case studies). No other code changes needed.
 
 ## Other
 

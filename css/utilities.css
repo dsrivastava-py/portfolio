@@ -28,24 +28,30 @@
   .hero-inner { grid-template-columns: 1fr; gap: 40px; }
   .hero-viz { max-width: 380px; margin: 0 auto; }
   .stat-strip { grid-template-columns: repeat(2, 1fr); gap: 20px; }
-  .about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-grid { grid-template-columns: 1fr; gap: 28px; }
+  .deliver-row { grid-template-columns: repeat(2, 1fr); }
+  .facts-bar { grid-template-columns: 1fr 1fr; }
+  .facts-bar > div:nth-child(odd) { border-left: none; padding-left: 0; }
+  .facts-bar > div:nth-child(n+3) { border-top: 1px solid var(--border); }
+  .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  .gets-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .also-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
   .lead-grid { grid-template-columns: 1fr; }
-  .achv-layout { grid-template-columns: 1fr; }
-  .edu-grid { grid-template-columns: 1fr; }
   section { padding: 70px 20px; }
   .hero { padding: 100px 20px 60px; }
 }
 @media (max-width: 900px) {
   /* featured project card stacks like a regular card */
   .project-card.featured { flex-direction: column; gap: 0; }
-  .project-card.featured .project-media { margin: -28px -28px 20px; width: auto; min-width: 0; border-radius: 14px 14px 0 0; border-right: none; border-bottom: 1px solid var(--border); }
-  .project-card.featured .project-media img { height: auto; }
-  .cs-content { padding: 24px 20px; }
+  .project-card.featured .project-media { margin: -28px -28px 20px; width: calc(100% + 56px); min-width: 0; aspect-ratio: 16 / 9; border-radius: 14px 14px 0 0; border-right: none; border-bottom: 1px solid var(--border); }
+  .project-card.featured .project-media img { position: static; }
 }
 @media (max-width: 560px) {
   .stat-strip { grid-template-columns: 1fr 1fr; gap: 16px; }
   .header-actions .icon-link { display: none; }
+  .deliver-row, .steps-grid, .skills-grid { grid-template-columns: 1fr; }
   .header-actions .theme-toggle { display: flex; }
   .hero h1 { font-size: 44px; }
   .cf-row { flex-direction: column; }
