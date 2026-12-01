@@ -26,10 +26,11 @@ window.WINS = [
     org: '180 Degrees Consulting KMC, Hindu Consulting Group and SRCC',
     date: '2024',
     category: 'Competition',
-    summary: 'First position, with a go-to-market strategy for an EdTech brand.',
-    detail: 'The Inter Campus Case Competition was organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting and Research Centre. Our team took first position with a go-to-market strategy for an EdTech brand.',
+    summary: 'First position across SRCC, Hindu and KMC with a full GTM for LearnMAX EdTech.',
+    detail: 'We were given LearnMAX, an EdTech brand trying to find its footing in a post-Byju\u2019s market. We built a full GTM strategy \u2014 age-wise product bifurcation, gamification engine, B2B/B2C hyper-segmentation, revenue channels, PESTLE and Porter\u2019s analysis. The pitch won first place across SRCC, Hindu and KMC. The competition was organised by 180 Degrees Consulting KMC, Hindu Consulting Group and Shri Ram Consulting. Team: Ansh Sharma, Ansh Mahajan, Devansh Srivastava.',
     images: [
-      { src: 'assets/cert-case-competition.png', alt: 'Certificate of achievement for 1st position in the Inter Campus Case Competition', caption: 'First position certificate' }
+      { src: 'assets/cert-case-competition.png', alt: 'Certificate of achievement for 1st position in the Inter Campus Case Competition', caption: 'First position certificate' },
+      { src: 'assets/wins/learnmax-case.svg', alt: 'LearnMAX EdTech case competition branding', caption: 'LearnMAX \u2014 EdTech GTM challenge' }
     ]
   },
   {
@@ -39,7 +40,7 @@ window.WINS = [
     date: '16 Apr to 31 May 2025',
     category: 'Client work',
     summary: 'A 45-day live engagement for a D2C brand, closed with a Certificate of Completion.',
-    detail: 'StillFresh was a live research and marketing engagement for Goodception Consumer Products LLP, a D2C brand, run through MAXMIN. It lasted 45 days, from 16 April to 31 May 2025, and closed with a Certificate of Completion dated 2 June 2025, signed by a partner of the firm. I worked in a four-member team.',
+    detail: 'StillFresh was a live research and marketing engagement for Goodception Consumer Products LLP, a D2C brand, run through MAXMIN. It lasted 45 days, from 16 April to 31 May 2025, and closed with a Certificate of Completion dated 2 June 2025, signed by a partner of the firm. Team: Ansh Sharma, Kumar Aryan, Taranpreet Singh, Devansh Srivastava.',
     images: [
       { src: 'assets/wins/stillfresh-completion.png', alt: 'Certificate of Completion for the StillFresh project from Goodception Consumer Products LLP', caption: 'Certificate of Completion, 2 June 2025' }
     ]
@@ -97,11 +98,11 @@ window.WINS = [
   {
     id: 'computer-carnival',
     title: '2x first place, Computer Carnival',
-    org: 'Pixeyes and Photo Alchemy',
+    org: 'PCVN School and Dainik Jagran',
     date: '2022 and 2023',
     category: 'Competition',
     summary: 'First in Pixeyes and first in Photo Alchemy.',
-    detail: 'I took first place in Pixeyes at Computer Carnival on 24 September 2022. I came first again in Photo Alchemy, in the Class XII category, hosted by PITS and Jagran. Two first places, two years running.',
+    detail: 'I took first place in Pixeyes at Computer Carnival on 24 September 2022. I came first again in Photo Alchemy, in the Class XII category, hosted by PCVN School and Dainik Jagran. Two first places, two years running.',
     images: [
       { src: 'assets/wins/computer-carnival-2022.jpg', alt: 'First place certificate for Pixeyes at Computer Carnival, 24 September 2022', caption: 'First in Pixeyes, 24 Sep 2022' },
       { src: 'assets/wins/computer-carnival-photo-alchemy.jpg', alt: 'First position certificate for Photo Alchemy, Class XII', caption: 'First position, Photo Alchemy' }
@@ -109,12 +110,26 @@ window.WINS = [
   },
   {
     id: 'marketing-maestro',
-    title: 'Finalist, Marketing Maestro Case Competition',
-    org: 'Delhi Technological University (DTU)',
+    title: 'Finalist, Marketing Maestro — DTU Bizmark\'25',
+    org: 'DTU Consulting Group, Delhi Technological University',
     date: '2025',
     category: 'Competition',
-    summary: 'Made the finals of the DTU marketing case competition.',
-    detail: 'In 2025 I reached the finals of the Marketing Maestro Case Competition at Delhi Technological University.',
-    images: []
+    summary: 'Built a full brand strategy for TACX organic skincare, made the final round.',
+    detail: 'TACX was a skincare brief \u2014 build a brand for the INR 83bn organic personal care market. Our team (The Strategy Syndicate, KMC) built the full brand: AI-powered skin device Auris, hormone wellness companion Harmoni, blockchain loyalty program, circular zero-waste supply chain, and a 36-month GTM. We made the final round. Team: Shantanu Pandey, Mahi Bhatia, Ketan Pandey, Lovish Sharma, Devansh Srivastava. Competition: DTU Bizmark\u201925, organised by DTU Consulting Group.',
+    images: [
+      { src: 'assets/wins/tacx-marketing-maestro.svg', alt: 'TACX organic skincare brand identity from the Marketing Maestro case competition', caption: 'TACX \u2014 organic skincare brand' }
+    ]
+  },
+  {
+    id: 'sanrakshak-ai',
+    title: 'AI Sanrakshak \u2014 B-Plan Competition',
+    org: 'Inter-college B-Plan Competition',
+    date: '2024',
+    category: 'Competition',
+    summary: 'Built and pitched an AI-powered crowd safety startup. Predict. Prevent. Protect.',
+    detail: 'Built an AI-powered crowd safety and stampede prevention startup with two friends from different colleges. Sanrakshak AI was \u2018Google Maps for crowds\u2019 \u2014 thermal sensors, LiDAR, motion tracking, and predictive analytics to flag a stampede before it happens. We pitched the full business: Lean Canvas, 5-year P&L, GTM roadmap, go-to-market phases. The idea came after Hathras. Team Re-Union: Devansh Srivastava (KMC), Devansh Ojha (GU), Shaurya Singh (BVCOE).',
+    images: [
+      { src: 'assets/wins/sanrakshak-ai.svg', alt: 'Sanrakshak AI brand identity \u2014 AI crowd safety startup', caption: 'Sanrakshak AI \u2014 Predict. Prevent. Protect.' }
+    ]
   }
 ];

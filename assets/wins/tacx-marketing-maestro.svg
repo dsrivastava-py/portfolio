@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf4ff"/>
+      <stop offset="100%" style="stop-color:#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="mauve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a855f7"/>
+      <stop offset="100%" style="stop-color:#d946ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- Botanical decorative elements -->
+  <ellipse cx="200" cy="200" rx="120" ry="60" fill="#d8b4fe" opacity="0.4" transform="rotate(-30 200 200)"/>
+  <ellipse cx="1400" cy="700" rx="120" ry="60" fill="#f0abfc" opacity="0.4" transform="rotate(30 1400 700)"/>
+  <ellipse cx="150" cy="750" rx="80" ry="40" fill="#c084fc" opacity="0.3" transform="rotate(-45 150 750)"/>
+  <ellipse cx="1450" cy="150" rx="80" ry="40" fill="#e879f9" opacity="0.3" transform="rotate(45 1450 150)"/>
+  <!-- Leaf shapes -->
+  <path d="M 300 400 Q 200 300 350 250 Q 400 350 300 400" fill="#c084fc" opacity="0.5"/>
+  <path d="M 1300 500 Q 1400 400 1250 350 Q 1200 450 1300 500" fill="#e879f9" opacity="0.5"/>
+  <!-- Brand text -->
+  <text x="800" y="300" font-family="Georgia, serif" font-size="100" font-weight="bold" fill="#7e22ce" text-anchor="middle">TACX</text>
+  <text x="800" y="380" font-family="Arial, sans-serif" font-size="30" fill="#9333ea" text-anchor="middle" letter-spacing="8">ORGANIC SKINCARE</text>
+  <rect x="300" y="420" width="1000" height="4" fill="url(#mauve)" rx="2"/>
+  <text x="800" y="500" font-family="Arial, sans-serif" font-size="28" fill="#6b21a8" text-anchor="middle">INR 83bn organic personal care market</text>
+  <text x="800" y="570" font-family="Arial, sans-serif" font-size="24" fill="#7c3aed" text-anchor="middle">Auris AI skin device · Harmoni wellness · Blockchain loyalty</text>
+  <text x="800" y="640" font-family="Arial, sans-serif" font-size="24" fill="#7c3aed" text-anchor="middle">Zero-waste supply chain · 36-month GTM</text>
+  <rect x="400" y="690" width="800" height="80" rx="40" fill="url(#mauve)" opacity="0.15"/>
+  <text x="800" y="742" font-family="Georgia, serif" font-size="28" fill="#6b21a8" text-anchor="middle">DTU Bizmark'25 · Marketing Maestro · Finalist</text>
+  <text x="800" y="840" font-family="Arial, sans-serif" font-size="20" fill="#9333ea" text-anchor="middle">The Strategy Syndicate, KMC</text>
+</svg>
