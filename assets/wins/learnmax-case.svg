@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#eff6ff"/>
+      <stop offset="100%" style="stop-color:#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1d4ed8"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- EdTech visual elements -->
+  <rect x="100" y="100" width="300" height="220" rx="16" fill="#bfdbfe" opacity="0.6"/>
+  <text x="250" y="200" font-family="Arial, sans-serif" font-size="18" fill="#1e40af" text-anchor="middle">B2B Segment</text>
+  <text x="250" y="240" font-family="Arial, sans-serif" font-size="14" fill="#3b82f6" text-anchor="middle">Schools · Coaching</text>
+  <text x="250" y="280" font-family="Arial, sans-serif" font-size="14" fill="#3b82f6" text-anchor="middle">Institutions</text>
+  <rect x="1200" y="100" width="300" height="220" rx="16" fill="#bfdbfe" opacity="0.6"/>
+  <text x="1350" y="200" font-family="Arial, sans-serif" font-size="18" fill="#1e40af" text-anchor="middle">B2C Segment</text>
+  <text x="1350" y="240" font-family="Arial, sans-serif" font-size="14" fill="#3b82f6" text-anchor="middle">K-12 · College</text>
+  <text x="1350" y="280" font-family="Arial, sans-serif" font-size="14" fill="#3b82f6" text-anchor="middle">Competitive Prep</text>
+  <!-- Gamification icon -->
+  <rect x="720" y="100" width="160" height="160" rx="20" fill="#2563eb" opacity="0.8"/>
+  <text x="800" y="200" font-family="Arial, sans-serif" font-size="60" fill="white" text-anchor="middle">🎮</text>
+  <!-- Main brand -->
+  <text x="800" y="380" font-family="Georgia, serif" font-size="90" font-weight="bold" fill="#1d4ed8" text-anchor="middle">LearnMAX</text>
+  <text x="800" y="450" font-family="Arial, sans-serif" font-size="30" fill="#3b82f6" text-anchor="middle" letter-spacing="4">EDTECH · POST-BYJU'S MARKET</text>
+  <rect x="250" y="480" width="1100" height="4" fill="url(#blue)" rx="2"/>
+  <text x="800" y="540" font-family="Arial, sans-serif" font-size="26" fill="#1e40af" text-anchor="middle">Age-wise product bifurcation · Gamification engine · Hyper-segmentation</text>
+  <text x="800" y="600" font-family="Arial, sans-serif" font-size="26" fill="#1e40af" text-anchor="middle">PESTLE &amp; Porter's analysis · Multi-channel revenue model</text>
+  <rect x="350" y="650" width="900" height="90" rx="12" fill="#1d4ed8" opacity="0.1"/>
+  <text x="800" y="700" font-family="Georgia, serif" font-size="28" fill="#1e40af" text-anchor="middle">Inter Campus Case Competition · 1st Place</text>
+  <text x="800" y="740" font-family="Arial, sans-serif" font-size="22" fill="#2563eb" text-anchor="middle">180DC KMC · Hindu Consulting Group · SRCC</text>
+  <text x="800" y="840" font-family="Arial, sans-serif" font-size="20" fill="#3b82f6" text-anchor="middle">Team: Ansh Sharma · Ansh Mahajan · Devansh Srivastava</text>
+</svg>

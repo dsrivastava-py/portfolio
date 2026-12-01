@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1d4ed8"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- Stage representation -->
+  <rect x="200" y="560" width="1200" height="40" fill="url(#stage)" rx="4"/>
+  <rect x="200" y="600" width="1200" height="200" fill="#1e293b"/>
+  <!-- Stage lights -->
+  <circle cx="400" cy="200" r="80" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+  <circle cx="800" cy="160" r="100" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.4"/>
+  <circle cx="1200" cy="200" r="80" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+  <text x="800" y="380" font-family="Georgia, serif" font-size="68" font-weight="bold" fill="#38bdf8" text-anchor="middle">TECHNOFAIR 2023</text>
+  <text x="800" y="460" font-family="Arial, sans-serif" font-size="38" fill="#94a3b8" text-anchor="middle">On Stage</text>
+  <text x="800" y="530" font-family="Arial, sans-serif" font-size="28" fill="#64748b" text-anchor="middle">Shree Sanatan Dharm Education Centre · Kanpur · August 2023</text>
+  <text x="800" y="850" font-family="Arial, sans-serif" font-size="20" fill="#334155" text-anchor="middle">Stage photo placeholder — replace with actual photo</text>
+</svg>

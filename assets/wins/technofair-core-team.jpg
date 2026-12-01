@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1480" height="780" fill="none" stroke="#38bdf8" stroke-width="3" rx="12"/>
+  <text x="800" y="320" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#38bdf8" text-anchor="middle">TECHNOFAIR 2023</text>
+  <text x="800" y="410" font-family="Georgia, serif" font-size="52" fill="#94a3b8" text-anchor="middle">Core Team</text>
+  <text x="800" y="500" font-family="Arial, sans-serif" font-size="34" fill="#64748b" text-anchor="middle">Shree Sanatan Dharm Education Centre, Kanpur</text>
+  <text x="800" y="570" font-family="Arial, sans-serif" font-size="30" fill="#64748b" text-anchor="middle">4 &amp; 5 August 2023</text>
+  <text x="800" y="660" font-family="Arial, sans-serif" font-size="26" fill="#475569" text-anchor="middle">Inter-school tech fest · 500+ participants · 100+ volunteers · 16 events</text>
+  <text x="800" y="790" font-family="Arial, sans-serif" font-size="22" fill="#334155" text-anchor="middle">TTF Head: Devansh Srivastava</text>
+</svg>
